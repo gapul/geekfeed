@@ -1,5 +1,1797 @@
 [
  {
+  "url": "https://resemom.jp/release/prtimes/20260901/208679.html",
+  "title": "GMO天秤AI for UTokyo、東大生は40種超のAIを無料で比較",
+  "summary": "東京大学のメールアドレス（u-tokyo.ac.jp）を持つ学生は、有料モデルを含む40種類以上のAIから最大6つを選んで同時に比較できる「GMO天秤AI for UTokyo」を無料で使えます。2026年9月1日に始まり、対象は東京大学だけです。費用はGMOが全額負担しています。",
+  "source": "調査: GMO天秤AI（PR TIMES）",
+  "kind": "deal",
+  "published": "2026-11-28T22:32:43.457187+00:00",
+  "deadline": null,
+  "checked": true
+ },
+ {
+  "url": "https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b",
+  "title": "NVIDIA、自己回帰型の画像生成AIをオープンウェイトで公開",
+  "summary": "NVIDIAは、拡散モデルではなく自己回帰型を採用した画像生成モデル「Nemotron-Labs-Image-30B-A3B」の重みを無償で公開しました。総パラメータ30B・アクティブ約3BのMoEで、長文テキストの描画ではGPT Image 2を上回るとしていますが、ライセンスは非商用の研究・評価用途に限られます。",
+  "source": "調査: GIGAZINE",
+  "kind": "news",
+  "published": "2026-11-28T22:32:43.457187+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.wareable.com/fitbit/google-ends-fitbit-versa-sense-global-third-party-app-support-november-28",
+  "title": "Fitbit、11月28日でサードパーティ製アプリと文字盤の配信を終了",
+  "summary": "GoogleはFitbit App Galleryでのサードパーティ製アプリと文字盤の配信を11月28日で全世界で終え、今後はGoogle/Fitbit製のものだけになります。Sense、Versa、Ionicなどではインストール済みのものは引き続き使えますが、削除や初期化をすると再インストールできず、アップデートも配信されません。",
+  "source": "調査: Wareable",
+  "kind": "news",
+  "published": "2026-11-28T22:32:43.457187+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://github.com/openXC7/distribution/releases/tag/2026-11-27",
+  "title": "Xilinx 7系FPGA向けOSSツールチェーンopenXC7が新リリース",
+  "summary": "Xilinx 7シリーズFPGAをオープンソースだけで合成から配置配線まで行うツールチェーンopenXC7が、11月27日付のリリースを公開しました。nextpnr-xilinx、prjxray、fasm2frames、chipdbを1つのパッケージにまとめています。",
+  "source": "調査: openXC7（GitHub）",
+  "kind": "news",
+  "published": "2026-11-28T22:32:43.457187+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "title": "Knuth: Moratorium on Bug Reports",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T21:55:08+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://trost.co/venndetta",
+  "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+  "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and af",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T21:47:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gazyekichi96.com/2026/11/29/who-exactly-complained-so-much-that-sony-decided-to-get-rid-of-the-notification-led",
+  "title": "一体誰がそんなに文句を言ったせいで、Sonyは通知LEDを廃止したんだ？",
+  "summary": "XperiaはイヤホンジャックやSDカードスロットなど多くのメーカーが排除した機能を継続することで差別化していますが、もちろん時代に合わせてカットした機能もあります。 今回RedditにおいてSonyは Xperia にLED通知を復活させるべきだと投稿されていたので簡単にまとめたいと思います。 LED通知を復活させるべき。 今回XperiaにLED通知を復活させるべきと投稿されており、まとめると以下のようになります。 項目 Xperia「通知LED」廃止に対するユーザーの意見・実用的メリット 1. 通知LED廃止（Xperia 1 V〜）に対する投稿者の疑問 対象機種 ＆ 廃止理由への推測 対象機種： Xperia 1 V（同世代から従来搭載されていた通知LEDが廃止）。 廃止理由への不満： 「夜間に通知LEDが明るすぎるといった一部の苦情があったのは覚えているが、誰がそんなに文句を言って廃止させたのか？」と疑問を呈している。 2. アンビエント表示（AOD）では代替できない「通知LED」3つの強み ① 業務中の 通知見落とし防止 画面を見続けられない環境での視認性： 仕事中はスマホに張り付いて画面を確認できないため、アンビエント表示（AOD）を使わないユーザーにとっては着信やメッセージを見逃す原因になっている。 ② 発光色による 相手・アプリの判別 色分けの利便性： 連絡先やア",
+  "source": "RSS: │xPeria lEaker",
+  "kind": "news",
+  "published": "2026-11-28T21:30:17+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.lifehacker.jp/article/2607-lht-reyban-meta-blayzer-optics-oxk",
+  "title": "今撮りたい！を叶える「カメラ付き」メガネ。Ray-Ban Metaで体験した「自然な思い出の残し方」",
+  "summary": "MetaのAI搭載スマートグラス「Ray-Ban Meta」のレビュー記事。3K Ultra HD動画での自分視点撮影や度入りレンズ対応など、カメラ機能の使用感と課題を解説する。",
+  "source": "RSS: ライフハッカー・ジャパン",
+  "kind": "news",
+  "published": "2026-11-28T21:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/karisomeonna-6",
+  "title": "【漫画】かりそめ女～嘘もつき続ければホントになるよね?～ 第6回 「本当に同窓…?」名門女子大卒を装ったら“本物のお嬢様”に遭遇! ボロが出て退散する羽目に…",
+  "summary": "DPNブックス「コミックなにとぞ」発の漫画『かりそめ女～嘘もつき続ければホントになるよね?～』(とらふぐ)より一部をご紹介します。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T21:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/963554",
+  "title": "中国の統計から消えた｢4700万人の失業者｣を暴き大反響も､55歳の若さで急逝…｢良心の経済学者｣高善文博士が遺したもの | ライフ | 東洋経済オンライン",
+  "summary": "中国経済の｢良心｣と呼ばれた高善文博士が2026年に急逝する直前､｢4700万人もの失業者が統計上消された｣と暴露した発言が大反響を呼びました。失速する経済､不都合な真実を語った経済学者の末路――そ…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.androidpolice.com/google-diplo-offline-recorder-transcribe",
+  "title": "This free offline recorder replaced Google Recorder on all my non-Pixel phones",
+  "summary": "I love using Google Recorder on my Pixel for its on-device transcription during in-person meetings where I need to take a lot of notes.",
+  "source": "RSS: Android Police",
+  "kind": "news",
+  "published": "2026-11-28T21:29:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQODH282M80Y6A121C2000000",
+  "title": "ラグビー日本代表、ウェールズに完敗 空中戦で屈服 W杯へ課題多く",
+  "summary": "【トゥイッケナム（英国）=谷口誠】ラグビーの国際大会ネーションズ選手権は28日、ロンドン郊外のトゥイッケナムで最終戦第2日が行われ、南半球グループ5位の日本代表は北5位のウェールズ代表に10-40で敗れ、1勝6敗で大会を終えた。終盤に小村（トヨタ）らが2トライを返すのがやっとだった。 10-40というぐうの音も出ない完敗。しかし、ジョーンズヘッドコーチ（HC）は「スコアボードがゲームの質を表してい...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T21:17:26+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://applech2.com/archives/20261129-amazon-owc-black-friday-sale.html",
+  "title": "Amazonブラックフライデー先行セールで、今年数回値上げされたOWCのNVMe SSD USB4/V2ケース「Express 1M2 40G/80G」などが最大26%OFFセール中。",
+  "summary": "Amazonブラックフライデー先行セールで、OWCのNVMe SSD USB4/V2対応ケース「Express 1M2 40G/80G」などが最大26%OFFセールとなっています。詳細は以下から。 Amazon Ja […] The post Amazonブラックフライデー先行セールで、今年数回値上げされたOWCのNVMe SSD USB4/V2ケース「Express 1M2 40G/80G」などが最大26%OFFセール中。 first appeared on AAPL Ch. .",
+  "source": "RSS: AAPL Ch.",
+  "kind": "news",
+  "published": "2026-11-28T21:16:39+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+  "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+  "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon , Walmart , and Govee , while the lengthier 150-foot strand is going for around $319.98 ($100 off) via the same retailers ( Amazon / Govee ). Govee Permanent Outdoor Lights 2 Where to Buy: $179.99 $125.99 at A",
+  "source": "RSS: The Verge",
+  "kind": "news",
+  "published": "2026-11-28T21:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/966088",
+  "title": "人口わずか110人の小さな村が､なぜ｢羨望の高級住宅地｣に？田園調布の隣･尾山台を歩いてわかった\"意外なルーツ\" | ライフ | 東洋経済オンライン",
+  "summary": "開発が進む東京で､昭和の風情を残す街･尾山台。駅周辺の活気ある商店街や､広々とした高級住宅地､古墳が語る歴史――なぜこの街はタワマンに覆われることなく､独自の景観と文化を守り続けてきたのか。",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/966087",
+  "title": "タワマンを建てたら街の価値はむしろ下がる…田園調布の隣･尾山台が｢あえて再開発しない｣ことで守り続けているもの | ライフ | 東洋経済オンライン",
+  "summary": "再開発が進む東京で､尾山台はなぜ昔ながらの街並みをとどめているのでしょうか。高級住宅地ならではの歴史や環境保全へのこだわり､そして拠点都市に挟まれた独自の立ち位置を徹底解説します。",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee",
+  "title": "These budget-friendly security cameras don't have a monthly subscription fee",
+  "summary": "There are lots of options if you don't to pay for monthly cloud storage.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T21:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance",
+  "title": "[アップデート] Aurora の DB クラスターがインスタンスごと 1 回の操作で削除できるようになりました",
+  "summary": "なんで消せないんだ。とずっと思っていたが、ついに消せるように",
+  "source": "RSS: DevelopersIO",
+  "kind": "news",
+  "published": "2026-11-28T21:13:59+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/20261129-5422053",
+  "title": "ATMの利用頻度が3年前と比べて「減った」人は約25%、なぜ? - 1万人調査",
+  "summary": "マイボイスコムは11月26日、「ATMの利用」に関する調査の結果を発表した。調査は2026年10月1日～10月7日、10,725名を対象にインターネットで行われた。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T21:11:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/20261129-5413794",
+  "title": "【星野リゾート】山口県下関市の絶品ふぐに琉球ガストロノミア…冬ならではの味覚を堪能できるダイニング4選",
+  "summary": "星野リゾートが、ふぐ・ゴーヤー・冬野菜などを堪能できる4施設の期間限定ダイニングメニューを紹介している。また、「星野リゾート トマム」のスキーシーズンに向けた新拠点のオープン情報も公開した。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T21:11:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.androidpolice.com/overlooked-useful-google-messages-features",
+  "title": "Google Messages has these hidden features you're probably missing",
+  "summary": "Google Messages looks about as basic as a texting app can get.",
+  "source": "RSS: Android Police",
+  "kind": "news",
+  "published": "2026-11-28T21:04:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gazyekichi96.com/2026/11/29/black-friday-finale-pixel-10a-up-to-17-off-a-great-value-phone-with-a-7-year-warranty",
+  "title": "【BF終盤】Pixel 10aが最大17%オフ！7年更新保証の高コスパ機",
+  "summary": "RAMやストレージのコスト増加の影響で、既存機種ですら価格改定で値上げされる可能性があります。現に Google Pixel 10a は今年の10月に価格改定で大幅な値上げとなりました。 今回Phone Arenaによると米AmazonでPixel 10aが大幅値引きをされていると報告しているのでまとめたいと思います。 魅力的な価格に。 今回同サイトによると米Amazonにおいて「Google Pixel 10a」が魅力的な価格になっていると指摘しており、まとめると以下のようになります。 項目・モデル ブラックフライデー割引詳細 ＆ Pixel 10aの注目ポイント 1. 米Amazon ブラックフライデー終盤の期間限定セール内容 Pixel 10a (128GBモデル) 割引内容： 定価から$100 OFF（17%割引）の期間限定セールを実施。 特徴： 元々シリーズ屈指の手頃な価格設定であるPixel 10aが、さらに手を伸ばしやすい価格に下落。 Pixel 10a (256GBモデル) 割引内容： 定価から$105 OFF（15%割引）のレアな大幅値引きを実施。 特徴： 128GBではストレージ容量が足りないユーザーでも、割安に大容量モデルを入手可能（短期終了見込み）。 2. ミドルレンジとして「Pixel 10a」が優れている4つのポイント ① 処理性能 ＆ ディスプレイ T",
+  "source": "RSS: │xPeria lEaker",
+  "kind": "news",
+  "published": "2026-11-28T21:00:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/20261129-5428585",
+  "title": "佐久間大介「死ぬ前に食べたい」と決めているそばを告白　生田斗真は意外な食べ方に衝撃「忘れられない」",
+  "summary": "「僕、死ぬ前に食べられるんだったら、そこのそばって決めてるんですよ」――Snow Manの佐久間大介が、28日に放送された日本テレビ系バラエティ番組『サクサクヒムヒム ☆推しの降る夜☆』(毎週土曜23:30～)で、地元の行きつけそば店への愛着を明かした。ゲストの生田斗真は、そば通が伝授した“そば湯食べ”に衝撃。「ちょっとそば湯食べが忘れられない」と、その味に魅了された。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965955",
+  "title": "がん患者が望みを託す遺伝子パネル検査の｢厳しい受検条件｣――丸川珠代衆議院議員が｢この現状は非人道的だ｣と喝破 | 政治・経済・投資 | 東洋経済オンライン",
+  "summary": "がん患者の遺伝子変異を網羅的に解析し最適な治療法を提案する｢がん遺伝子パネル検査｣。2019年から保険適用されたものの受検率はわずか2.6％にとどまっています。受検率を上げるには受検条件の見直しが必…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://k-tai.watch.impress.co.jp/docs/news/2158809.html",
+  "title": "ドコモの「推し活」応援金が総額2.3億円突破、日常のdポイント利用実態も公表",
+  "summary": "NTTドコモは24日、同社の「dポイント」に関する利用実態のレポートと、アプリのきせかえ機能を利用した「ドコモの推し活」に関するレポートを公表した。",
+  "source": "RSS: ケータイ Watch",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/966241",
+  "title": "日経平均株価が1日に4ケタ動く中､改めて考えてみる〈株式市場の真実〉…アルゴリズム取引とコバンザメ投資家の賭場で | 政治・経済・投資 | 東洋経済オンライン",
+  "summary": "株価の変動にはどんな理由が潜むのでしょうか。情報が瞬時に行き交う現代市場で､本当に\"正しい\"価格は存在するのか。有力投資家の動きやアルゴリズム取引が生む相場操縦の現実を､問い直します。株価の裏側にあ…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://president.jp/articles/-/123056",
+  "title": "だから皇室典範改正は上皇さまの｢おことば｣を全否定した…内田樹｢政治家が象徴天皇制を破壊したい理由｣",
+  "summary": "皇室典範改正法が10月24日に施行されてから、1カ月が経った。思想家の内田樹さんは「この改正は『象徴天皇制の破壊』を狙ったものにほかな…",
+  "source": "RSS: PRESIDENT Online：プレジデント社の総合情報サイト",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.lifehacker.jp/article/machi-ya-warmjacket-start-991391",
+  "title": "薄くて暖かく、洗濯機で丸洗いも。毎日着たくなる冬の高機能アウター",
+  "summary": "NASA宇宙服の断熱技術を応用したエアロゲルを採用した極暖エアジャケット「WARM JACKET」が登場。わずか2mmの断熱素材で-40°C対応をうたい遠赤外線蓄熱テクノロジー「SPACE HEAT」と内外両面のストレッチ素材で軽く動きやすい着心地を追求しました。CLO値は3.31で自社従来品ダックダウンの2.32を上回ります。耐水圧9000mm/H2Oの撥水仕様も備えた次世代防寒ジャケットです。",
+  "source": "RSS: ライフハッカー・ジャパン",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison",
+  "title": "Infinity Vision vs. IMAX: what's the difference?",
+  "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://president.jp/articles/-/122509",
+  "title": "\"要領いい\"と思われがちだけど､効率は4割落ちている…本当に仕事のデキる人が避けている作業スタイル",
+  "summary": "仕事をスムーズにこなすには、どうすればいいのか。明治大学教授の堀田秀吾さんは「集中力や判断力は、ちょっとした行動で大きく変わる。よ…",
+  "source": "RSS: PRESIDENT Online：プレジデント社の総合情報サイト",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965859",
+  "title": "中国BYDの高級SUVが｢意匠権侵害｣､EUで販売差し止め…英ジャガー･ランドローバーの訴えで裁判所が仮処分命令 | ビジネス | 東洋経済オンライン",
+  "summary": "中国の自動車大手BYDの高級SUV｢Ti7｣が､ヨーロッパで意匠権侵害をめぐる法廷闘争に直面しています。イギリスのジャガー･ランドローバーが看板車種｢ディフェンダー｣に酷似しているとしてオランダで提…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965170",
+  "title": "赤羽にある｢間取りが120種類｣｢30万円以上する部屋もある｣《巨大な団地》､昭和のマンモス団地から激変した\"今の姿\" | ライフ | 東洋経済オンライン",
+  "summary": "せんべろの街として知られる赤羽ですが､大規模な団地を有する｢団地の街｣としての一面もあります。赤羽を象徴する団地のかつてと今を取材しました。",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+  "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T20:50:35+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.forbes.com/sites/erikkain/2026/11/28/wordle-hints-clues-answer-sunday-november-29",
+  "title": "Today’s Wordle #1989 Hints, Clues And Answer For Sunday, November 29",
+  "summary": "Looking for help with today's New York Times Wordle? Here are some expert hints, clues and commentary to help you solve today's Wordle and sharpen your guessing game.",
+  "source": "RSS: Forbes - Innovation",
+  "kind": "news",
+  "published": "2026-11-28T20:50:29+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965880",
+  "title": "｢包丁や漬物石が投げ込まれ…｣ 抽選殺到から約50年､外国人1割･高齢化率45％の｢マンモス団地｣がタワマンになる現実 | ライフ | 東洋経済オンライン",
+  "summary": "日本の街並みに数多くそびえるタワーマンション。だが､その足元では古き良き団地の暮らしも健在です。老朽化や高齢化に直面する高島平団地では､大規模な再開発と新たなタワマン建設が進行中。伝統と変革が交わる…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:50:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/966036",
+  "title": "｢戦争なきヨーロッパ｣をEU結成に夢見た先人たちの理念はどこへ？ ロシアとの対立があぶり出す中央集権化の根本矛盾 | 政治・経済・投資 | 東洋経済オンライン",
+  "summary": "ロシア･ウクライナ戦争が激化する中､EUは拡大と中央集権化の狭間で揺れています。加盟国の多様な歴史や理念と､EU本部が掲げる統一的な価値観との間に高まる矛盾──この危機の本質に､私たちはどこまで迫れ…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:50:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965946",
+  "title": "｢核を持つ北朝鮮｣に対処する準備はできているか､米国の政策転換が突きつける日本の対北朝鮮外交の課題 | 政治・経済・投資 | 東洋経済オンライン",
+  "summary": "2026年11月､中国･深圳で米中ロが初の首脳会談を開催。非核化をめぐる駆け引きの真相やアメリカ側の姿勢変化､日本への重大な示唆とは。対話再構築の現実的道筋を探ります。",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:50:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+  "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+  "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 5 # Comments: 4",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T20:47:38+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials",
+  "title": "6 emergency gadgets you should keep in your car this winter",
+  "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T20:45:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "source": "RSS: TechCrunch",
+  "kind": "news",
+  "published": "2026-11-28T20:45:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965727",
+  "title": "｢中国スマホ=安上がり｣から抜け出せるか　背面ディスプレイに3眼2億画素…XiaomiとOPPO｢ハイエンド連発｣の日本戦略 | ライフ | 東洋経済オンライン",
+  "summary": "スマートフォンの値上がりが続く中､中国のXiaomiとOPPOが日本市場にハイエンド機を相次いで投入します。背面ディスプレイや2億画素カメラなどの最新技術を詰め込み､｢安いだけの会社ではない｣と知っ…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:45:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon",
+  "title": "What is the globe icon on your MacBook keyboard used for?",
+  "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T20:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965724",
+  "title": "視聴者9500万人｢NASCAR｣に見るトヨタの超合理的ビジネス戦略――スマホ追跡まで行う販売直結の仕組み | ビジネス | 東洋経済オンライン",
+  "summary": "小林可夢偉選手に｢NASCARは絶対面白いですよ！ 見に行かなきゃダメですって！｣と吹き込まれた筆者が､現地アメリカへ。そこで見たのはNASCARという巨大なビジネスと､モータースポーツを通じたトヨ…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/965732",
+  "title": "ビール缶を投げられたトヨタが｢アメリカの魂｣になるまでの20年――｢よそ者｣から｢真の仲間｣へ､\"キャムリ\"の歩み | ビジネス | 東洋経済オンライン",
+  "summary": "全米で絶大な人気を誇るNASCARの主役に､日本発のファミリーセダン｢カムリ｣が君臨。その裏には､激しい逆風や現地への献身､そしてトヨタとアメリカ､モータースポーツをめぐる深い絆があった。なぜ｢カム…",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/hobby/travel/20261119-GYT8T00011",
+  "title": "鋳物の街　変わらぬ鉄橋…川口市（埼玉県）",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:20:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/culture/book/reviews/20261126-GYT8T00097",
+  "title": "【本よみうり堂】１２月６日（日曜）朝刊で紹介する予定の本",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:20:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://tinysfo.com/",
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 109 # Comments: 43",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T20:19:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+  "title": "A tech girlie’s Black Friday guide to fabulous nails",
+  "summary": "You may have noticed some chic press-on nails in The Verge ’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime Days. Beauty doesn’t always have to be expensive. Here’s how to get The Verge nail lewks for yourself, the wifey, sister, friend, or significant other. First off, I’m a big fan of both Chillhouse and Olive & June press-ons. Chillhouse has some more of the elevated nail art, while Olive",
+  "source": "RSS: The Verge",
+  "kind": "news",
+  "published": "2026-11-28T20:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026",
+  "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
+  "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T20:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+  "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+  "summary": "If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release...",
+  "source": "RSS: Phoronix",
+  "kind": "news",
+  "published": "2026-11-28T20:14:04+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.forbes.com/sites/paulmonckton/2026/11/28/google-ai-pro-black-friday-deal",
+  "title": "Google’s ‘Black Friday’ AI Deal Caught You Out? You Might Still Get 40% Off",
+  "summary": "Google’s half-price AI Pro Black Friday deal ended before Black Friday began. Here’s what’s left for new users, paying subscribers and Pixel owners.",
+  "source": "RSS: Forbes - Innovation",
+  "kind": "news",
+  "published": "2026-11-28T20:12:54+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+  "title": "Gmail \"Send as\" ends January 2027",
+  "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 166 # Comments: 121",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T20:07:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00267",
+  "title": "瀬戸内海に浮かぶ契島は現役の「軍艦島」、関係者以外立ち入り禁止の島をドローンで撮る【空中ルポ】",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:05:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+  "title": "People are pissed about Shrek 5’s new look",
+  "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June . But today's post, showing off an extended cast of characters, has drawn even more ire. In the clip, Shrek rides up on his onion carriage, then a ton of characters pile out, clown car-style, including Fiona and their children, Pinocchio, the Big Bad Wolf, the Three Little Pigs, the Three Blind Mice, the Gingerbread Man, two Gingerbread Ladies, Dragon, and Donkey.",
+  "source": "RSS: The Verge",
+  "kind": "news",
+  "published": "2026-11-28T20:04:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+  "title": "Language Modeling Is Compression [pdf]",
+  "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 34 # Comments: 5",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T20:03:12+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.forbes.com/sites/davidphelan/2026/11/28/apple-iphone-18-and-iphone-air-2-release-date-new-report-alters-schedule",
+  "title": "Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule",
+  "summary": "The next iPhones are on their way, but a new report claims that the releases won’t happen quite when they were expected.",
+  "source": "RSS: Forbes - Innovation",
+  "kind": "news",
+  "published": "2026-11-28T20:00:47+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.androidpolice.com/androids-audio-sharing-lets-two-earbuds-stream-from-one-phone-but-le-audio-bugs-hold-it-back",
+  "title": "Android's Audio Sharing lets two earbuds stream from one phone, but LE Audio bugs hold it back",
+  "summary": "Sharing a pair of headphones with your partner can be romantic.",
+  "source": "RSS: Android Police",
+  "kind": "news",
+  "published": "2026-11-28T20:00:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUA194LI0Z11C26A0000000",
+  "title": "あなたをスキーに連れていけない 温暖化進めばスキー場は7カ所だけ",
+  "summary": "地球温暖化により、2050年にはウインタースポーツを気軽に楽しめなくなるかもしれない。国内で全面営業できるスキー場は、産業革命前からの気温上昇が2度なら53カ所、4度なら7カ所まで減る。将来の気候変動リスクは、宿泊や飲食を含めた地域経済全体に影響を及ぼす。 「正直、ここまで少なくなるのかという印象を持った」。北海道大学でスキー観光などを研究する吉沢直講師はこう話す。 吉沢氏らは7月、ロープウエー...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26CK80W6A121C2000000",
+  "title": "ペットの弔い、「形見」残しやすく　サイカンシステムが水を使う葬送",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUF196VY0Z11C26A1000000",
+  "title": "ウニの食道で暮らす新種の二枚貝 京都大学など、深海で発見",
+  "summary": "ウニの食道に暮らす新種の二枚貝=米サンタバーバラ自然史博物館のPaul Valentich-Scott氏提供 京都大学などの国際研究グループはウニの食道の中で暮らす新種の二枚貝を発見した。二枚貝のすむ環境としては最も変わった例の一つだという。二枚貝の殻の形態や解剖、電子顕微鏡による観察を踏まえて検討した結果、新種だと判明した。 ウニの消化管に二枚貝がいるということは1970年代に報告されていたが、詳しく分かっていなかった。当初はウニの餌と考えられていた。 京大と米国やカナダの博物館の研究グループはオーストラリア沖の水深4000〜5000メートルの深海で採集された最大2センチメートルになる二枚貝を調べた。採集物のなかに薄くぬるぬるした管の中に入り込んだ個体が見つかった。この管を調べると深海にすむウニの一種の食道であることが分かった。 この二枚貝は新種であることが分かり「Vaticinaria gulicola」という学名を付けた。二枚貝の中にはナマコの食道で暮らす体内共生の種があるが、体は小さく、殻は退化し、くっつくための足が大きくなるなど、体内での生活に特化した特徴を持っている。 今回発見した新種は同様の特徴を持たず、外見は一般的な二枚貝だった。京大の後藤龍太郎助教は「ウニの腹の中が天敵に襲われない安全なすみかになっていると考えられる」と説明する。殻の中で体を包む膜が厚く、表面に多",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGM237OI0T21C26A0000000",
+  "title": "中国の長時間労働、若者に不満のマグマ バズる「双休」「007」",
+  "summary": "中国で労働環境への不満が高まっている。ネットには週休2日制をさす「双休」への支持や、長時間労働を皮肉る「007」といった言葉が飛び交う。政府は祝日数を増やすなどして改善をめざすが、従業員に休日出勤や残業を求める企業は依然として多い。 10月10日の朝。北京市内のオフィス街には、気だるそうに出勤する人たちの姿があった。この日は土曜日だが、中国では平日扱いだった。振り替え休日ならぬ「振り替え出勤日」...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26CWD0W6A121C2000000",
+  "title": "11月23〜27日　スタートアップ資金調達まとめ読み",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGR27AGC0X21C26A1000000",
+  "title": "ドイツ国防費3割増 逆風のメルツ首相、改革先送りの財政拡張",
+  "summary": "【フランクフルト=五艘志織】ドイツの2027年予算では財政拡張路線が一段と鮮明になった。安全保障強化に向けた国防費が前年比3割増え、エネルギー高で国民負担の軽減にも取り組む。「痛みを伴う改革」を先送りにし借り入れに頼るメルツ政権には懸念も出ている。 独連邦議会が27日可決した予算案では、特別基金を含めた国防費が約1400億ユーロ（24兆5000億円）に拡大し冷戦終結後で最大となった。29年までに...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGM19ARY0Z11C26A1000000",
+  "title": "工房街からトレンド発信地に ソウル・聖水、賃料高騰で個人店は苦境",
+  "summary": "かつて町工場が密集していた韓国ソウル東部の聖水（ソンス）は、ポップアップストアが集まるトレンドの発信地へと変貌を遂げた。大手ブランドの旗艦店も立ち並び、熱気は周辺エリアにも広がってきた。 ブランド求める外国人客 11月下旬、平日の日中にもかかわらず多くの若者が行き交う。海外からの観光客は手にさまざまなブランドのショッピングバッグを抱えている。日本から観光で来たという大学生の女性は「いろいろなブラ...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26CJ60W6A121C2000000",
+  "title": "工場のゴミ「ステナイ」 コメダのコーヒーかすグッズ人気",
+  "summary": "コメダホールディングス （HD）が食品ゴミリサイクルの活用の場を広げている。工場から出るかすを使った「コーヒー染め」など関連グッズは足元で累計42種類に及ぶ。ファンサイトに登録する約6万人を対象としたリアルイベントでは参加者が身に着けることで、ファングッズとして機能している。 ハンカチや靴下、リュックにパソコンケース。これらは全てコーヒーかすを使い染めた「ステナイ」商品だ。やさしい色味を生かすため...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/culture/tv/20261128-GYT8T00070",
+  "title": "［チェックアニメ］元の姿へ　リミット迫る…「魔法の姉妹　ルルットリリィ」ＴＯＫＹＯ　ＭＸ＝日曜後１０．３０　ＢＳ日テレ＝月曜深夜０．３０ほか",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUD257860V21C26A1000000",
+  "title": "誰が歌った「流れ者」 大衆を引きつけた作者不詳のメロディー",
+  "summary": "異端の巨匠・鈴木清順の傑作のひとつに、1966年公開の日活映画「東京流れ者」がある。アバンギャルドな色彩感覚に目を奪われるドラマだが、もともとは、主演の渡哲也が歌う同名の曲が流れる「歌謡アクション」として企画された。 〽風はひとりで吹いている 月もひとりで照っている 俺はひとりで流れ者……。虚無的なアウトローの物語に、川内和子の詞が心憎いほどはまっている。 メロディーは作者不詳だ。戦後、さまざま...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/national/20261129-GYT1T00015",
+  "title": "水害復興　花火に願う",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC2635D0W6A121C2000000",
+  "title": "エー・ピーHDが｢背徳鍋｣　背脂・にんにくマシマシ、食べきれば団結感",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/20261129-5422356",
+  "title": "70歳歌舞伎俳優、スイスへ26回訪問　3年前には念願だった夫婦での旅行が実現",
+  "summary": "歌舞伎俳優の坂東彌十郎が、12月2日に放送されるテレビ朝日系トーク番組『徹子の部屋』(毎週月～金曜13:00～)に出演する。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC237IL0T21C26A0000000",
+  "title": "パワー半導体はEVの中で何してる？　搭載数1500超でガソリン車の3倍",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.4gamer.net/games/144/G014484/20261127053",
+  "title": "「フォートナイト」チャプターフィナーレイベント「タイムリミット」12月6日4：00に開催。謎の人物「キャプテンX」の正体がライブパフォーマンスで明らかに",
+  "summary": "EpicGamesは本日（2026年11月29日），バトルロイヤルゲーム「フォートナイト」において，チャプターフィナーレイベント「タイムリミット」を日本時間12月6日4：00より開催すると発表した。開場は同日3：20となる。",
+  "source": "RSS: 4Gamer.net − 最新記事",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00190",
+  "title": "［あすへの考］【権威主義から逃れる人々】移民と共に流出する民主主義…米ジョージ・メイソン大学教授　ジャスティン・ゲスト氏　４４",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26C7L0W6A121C2000000",
+  "title": "ブランド価値、エンタメが自動車を逆転 テスラ暴落・ユーチューブ躍進",
+  "summary": "米インターブランド（IB）はグローバル企業のブランド価値ランキングをまとめた。2026年は「 ネットフリックス 」や「ユーチューブ」など、エンターテインメント分野のブランド価値が初めて自動車を上回った。生活に入り込むデジタルサービスが存在感を増す一方、自動車大手は軒並み評価を落とした。 海外売上高比率が高い企業を対象に、IBが推計をまとめた。今後5年ほどで見込まれる利益などを基に、ブランドの影響力を...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC2726J0X21C26A1000000",
+  "title": "育成キャンセルしない令和の指導術 ライザップは「褒めるが9割」",
+  "summary": "若手の指導方法が分からない、ハラスメントと指弾されたくない。令和のマネジメント層は悩みが尽きない。パーソルキャリアによると、職場でロールモデルがみつけられない人は20〜50代で8割にのぼった。ならば、職場の外で解を探してみよう。「育成キャンセル」とは無縁の、目標達成にコミットする企業から秘訣を探った。 「結果にコミット」。劇的なビフォー・アフターの体形の変化を打ち出した広告で一世を風靡したパーソ...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00016",
+  "title": "クリスマス新定番　イタリア発「パネットーネ」…ふわふわ生地に　ドライフルーツ",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUA263DH0W6A121C2000000",
+  "title": "iDeCo拠出額、会社員の月額上限は6.2万円に拡大 12月から",
+  "summary": "厚生労働省は12月1日から個人型確定拠出年金（iDeCo、イデコ）の拠出限度額を引き上げる。会社員の場合に企業年金と合わせた上限は月6万2000円となる。税制優遇の範囲を広げて老後の資産形成を後押しする。 2027年1月引き落とし分から反映する。現在は公務員や企業年金に入る会社員は企業年金と合わせて月5万5000円以内かつイデコで月2万円が上限だ。今後はイデコのみの上限をなくす。 企業年金に入ら...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/politics/20261129-GYT1T00027",
+  "title": "高市首相の一日（２８日）",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00012",
+  "title": "こどもの詩　いつもの電話",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQODH244JP0U6A121C2000000",
+  "title": "代表引退のクリスティアーノ・ロナルドは「空のデスク症候群」？",
+  "summary": "発端は9月下旬の欧州ネーションズリーグだった。ノルウェー戦でベンチに置かれたポルトガル代表のクリスティアーノ・ロナルドは、続くデンマーク戦も先発落ちだと見当をつけると、怒って合宿地を去ってしまった。 過去にバロンドールを5度受賞した41歳の英雄は、もはや自分が代表チームの中心にいないという事実を受け止められなかった。その後、知人たちに「現実を直視しなければ」と説得され、どうにか体裁を繕って代表か...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261129-GYT1T00029",
+  "title": "台湾統一選与党伸長　頼氏再選へ足場固め…民進　立法院巻き返しへ",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26CAT0W6A121C2000000",
+  "title": "パナマからノンアル新市場開拓　ハイネケン、バーガーキングとタッグ",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/economy/20261128-GYT1T00286",
+  "title": "事業承継　地銀が後押し…エリア外情報収集　他行連携",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/politics/20261128-GYT1T00285",
+  "title": "男性育休８９・８％　国家公務員　過去最高",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC26CC20W6A121C2000000",
+  "title": "「バイクの国」で車6割　ベトナムの観光地ハロン、消費都市へ",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/sports/soccer/general/20261128-GYT1T00297",
+  "title": "なでしこ「必勝」　２９日ブラジル戦",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC254510V21C26A1000000",
+  "title": "ノジマが新卒採用で体育会系優遇 全国大会出場で1次面接免除",
+  "summary": "ノジマ が新卒採用で体育会系学生の1次面接を免除する。2028年卒の全国大会出場経験者が対象となる。部活動で培った対人能力や忍耐力などで体育会出身者の新卒市場での評価が高く、優遇策を設けることで体育会系を囲い込む。 ノジマは28年卒の新卒採用で600人の採用を予定する。特別枠を利用する内定者は一部にとどまるとみられるが、就活イベントなどでアピールして利用を促す。目標を掲げて努力し、チームで部活動に...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUD206OG0Q6A021C2000000",
+  "title": "副社長兼コスプレイヤーは元公務員 キャリアの選択、安定から「好き」に",
+  "summary": "ショールームには巨大な剣や歯車で飾られたおのなど、アニメの世界そのままの武器が所狭しと並ぶ。看板やプラスチック加工を手掛ける「匠工芸」（兵庫県高砂市）の「ファンタジー武器」だ。 華やかな衣装で武器を持ちポーズを取る同社副社長の桃井鈴さん（34）。コスプレイヤーとして製品の広告塔にもなっている。 かつては安定を重視し市役所に勤務していた。その頃には想像もしていなかったキャリアを歩んでいる。 5人...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261129-GYT1T00028",
+  "title": "［ワールドビュー］オリーブ摘みが紡ぐ信頼…エルサレム支局長　福島利之",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/culture/20261128-GYT1T00228",
+  "title": "篤姫が養子・家茂悼む歌記した和紙、愛用と伝わる箪笥内で発見…葬列描写交え悲痛な思い吐露",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00257",
+  "title": "［スキャナー］対話を重視　住民の理解　核燃料最終処分場…透明性確保　地元の懸念解消",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261129-GYT1T00037",
+  "title": "総統選へ　与野党とも課題…小笠原欣幸　台湾・清華大栄誉講座教授（台湾政治）",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOSG25BR50V21C26A1000000",
+  "title": "最初の複雑な生物は深海で生まれた　5億6700万年前の化石で判明",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC255RL0V21C26A1000000",
+  "title": "ワークマン世界へ、台湾で30年に30店 機能性・安さをアジアに輸出",
+  "summary": "ワークマン が海外展開に乗り出す。まず2027年に台湾に出店し30年をめどに30店舗まで拡大する。同年をめどに東南アジアにも進出する計画だ。作業服で培った低価格な機能性衣料のノウハウを通じて、海外市場を開拓する。 海外初の店舗として、27年後半に台湾にまず4店舗を開店する。台北市や中部の台中市、南部の高雄市にある日系ショッピングセンター（SC）に出店する。4店舗は広さ400〜800平方メートルとな...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGR16BCE0W6A111C2000000",
+  "title": "スペイン総選挙、29日投開票 住宅・移民争点、サンチェス政権に逆風",
+  "summary": "【マドリード=児玉章吾】スペイン総選挙は29日に投開票される。与党には物価高や住宅危機を背景に逆風が吹く。移民の増加を住宅や雇用の問題と結び付ける極右政党は勢いを増す。8年ぶりに右派への政権交代となるかが焦点となる。 首相を選ぶ下院の定数は350。全国52選挙区の比例代表制で、有権者は政党に投票する。サンチェス首相率いる中道左派の社会労働党（PSOE）は解散前に121議席で第2党だった。左派の連...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUA197K50Z11C26A1000000",
+  "title": "日本郵便の配達網、コストから新たな価値へ　「不動産ID」始動で",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOCB26AHC0W6A121C2000000",
+  "title": "[FT]米株式市場、監視弱める報酬開示の縮小",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC27A9X0X21C26A1000000",
+  "title": "人材の宝庫の高専「やりたいこと突き詰められる」　先輩が語る魅力",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/sports/winter/20261128-GYT1T00299",
+  "title": "千葉２位　ファイナルへ…ＮＨＫ杯",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00025",
+  "title": "［教えて！ヨミドック］高齢者のノロ感染　対策は？",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00029",
+  "title": "［達人の養生訓］対談編…冬の朝　血圧急上昇のリスク　ゆっくり起床、室温１８度以上",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUD261II0W6A121C2000000",
+  "title": "料理研究家・辰巳芳子さんを悼む　「いのちのスープ」に込めた哲学",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUB1069V0Q6A111C2000000",
+  "title": "メガバンク組の転職ドミノ 「自社OB一覧」が開く異業種への道",
+  "summary": "メガバンクを飛び出して異業種に向かう若手が目立っている。「せっかく苦労して入ったのに」。そんな未練より、未知の経験への誘惑が勝る。優秀な新卒を役職定年まで囲い込むロックイン型からの脱却は、必要な人材がめまぐるしく変わる人工知能（AI）時代の必然だ。 「賛成7割、反対3割」。8日にメガバンクを退社した中野洋子さん（26）が、事前に家族や友人に相談した結果はこんな割合だった。「もったいない」は主に3...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/medical/20261128-GYT1T00179",
+  "title": "小児がん経験者支援の健康管理アプリ「みらいバトン手帳」公表へ、必要な検診を把握しやすく",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/medical/20261129-GYT1T00008",
+  "title": "出産「一律価格」綱引き　妊婦負担ゼロ…産科医会「７５万円以上」　医療体制維持　訴え",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00036",
+  "title": "［ミドルの放課後］ミニ盆栽　室内でも手軽に",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOGR26CUY0W6A121C2000000",
+  "title": "NATOが27年首脳会議見送り、元英外交官「緊張回避は賢明な判断」",
+  "summary": "北大西洋条約機構（NATO）は2027年に予定していた首脳会議の開催を断念するなど米欧の協力関係の綻びが目立つ。初の米中ロ首脳会談の影響などを元英外交官で英王立防衛安全保障研究所（RUSI）上席研究員のティム・ウィラシー・ウィルシー氏に聞いた。 ――NATOが東欧アルバニアで予定していた27年の首脳会議の開催を断念したことが明らかになりました。 「これは賢明な判断だ。現時点ではイラン、ウクライナ...",
+  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261129-GYT1T00023",
+  "title": "ガザ和平「１年半で進展」…「平和評議会」上級代表　ニコライ・ムラデノフ氏",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/life/20261128-GYT8T00014",
+  "title": "［言の葉巡り］「５４字の物語」の魅力…伊藤剛寛",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/national/20261129-GYT1T00002",
+  "title": "災害時ドローン　スムーズに…電波、発着点　ルート調査",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.mynavi.jp/article/20261129-5422843",
+  "title": "M!LK・山中柔太朗、初単独主演ドラマ決定! ウソと罪を重ねる漫画編集者役に「自分にとって大きなチャレンジ」",
+  "summary": "M!LKの山中柔太朗が、2027年1月スタートのカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(毎週水曜23:00～)で、初単独主演を務めることが明らかになった。",
+  "source": "RSS: マイナビニュース",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/politics/20261128-GYT1T00289",
+  "title": "終盤国会　消費税減税法案　攻防…与党　会期延長論広がる　野党　関氏へ追及緩めず",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261129-GYT1T00017",
+  "title": "フィンランド　地下４００メートル超　核ごみ「１０万年保管」洞窟…来年前半にも処分場稼働",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/national/20261129-GYT1T00013",
+  "title": "宮城２遺体　ＳＮＳ　男と接点か…不明の高１　千葉で車に同乗",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://toyokeizai.net/articles/-/966237",
+  "title": "1億円超の｢高額所得者｣の割合が高い地域ランキング…\"100人に1人以上\"が1億円超のエリアはどこ | ライフ | 東洋経済オンライン",
+  "summary": "全国で3万8000人に達した｢所得1億円超｣申告者。その割合が高い地域はどこなのでしょうか。国税庁の最新統計をもとに､各税務署ごとに申告者の中で所得1億円超が占める割合を調査。",
+  "source": "RSS: 東洋経済オンライン",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/sports/golf/20261128-GYT1T00294",
+  "title": "桑木　強風負ケズ堅首",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00208",
+  "title": "自治体ネットワークの安全性強化へ実証実験、全通信疑う「ゼロトラスト」移行目指す…来年度に総務省",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC161DM0W6A011C2000000",
+  "title": "インドで踊るAI別所哲也、短編映画の主人公に　「動きに制限なし」",
+  "summary": "",
+  "source": "RSS: 日経新聞 速報",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00225",
+  "title": "脱原発、ドイツのメルツ首相「重大な戦略的失敗」…イタリアでは暖房費が月１０万５５００円も",
+  "summary": "",
+  "source": "RSS: 読売新聞 新着",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy",
+  "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
+  "summary": "Barcodes are tied to databases, so they offer reliable product details. You can scan barcodes on both Android and iPhone.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T20:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://yawn.net/blog/mte-for-mastodon",
+  "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T19:57:07+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones",
+  "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
+  "summary": "From Siri AI to camera tools, some features are restricted to newer models.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T19:45:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better",
+  "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+  "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth appreciating. more…",
+  "source": "RSS: 9to5Mac",
+  "kind": "news",
+  "published": "2026-11-28T19:44:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.forbes.com/sites/brucelee/2026/11/28/what-is-duty-sex-a-study-found-these-4-things-linked-to-it",
+  "title": "What Is ‘Duty Sex’? A Study Found These 4 Things Linked To It",
+  "summary": "A study by researchers at the University of Texas at Austin found these four things to be associated with a higher likelihood of engaging in Duty Sex.",
+  "source": "RSS: Forbes - Innovation",
+  "kind": "news",
+  "published": "2026-11-28T19:43:34+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads",
+  "title": "How you can spot and avoid scam ads on social media",
+  "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T19:30:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://appleinsider.com/articles/26/11/28/apples-15-inch-macbook-air-m5-is-still-discounted-to-1199-for-cyber-monday",
+  "title": "Apple's 15-inch MacBook Air M5 is still discounted to $1,199 for Cyber Monday",
+  "summary": "Holiday shoppers can still save $300 on Apple's standard 15-inch MacBook Air M5 heading into Cyber Monday, with upgraded models up to $399 off as well. Save up to $399.01 across M5 MacBook Air models. Black Friday may be over, but Amazon's M5 MacBook Air deals are still going strong. Pick up the standard 15-inch MacBook Air with 16GB of RAM and 512GB of storage for $1,199 in all four color options. The $300 discount delivers the lowest price we've seen this season, just in time for holiday gift-giving. You can save even more on the 1TB upgrade, with a $399.01 discount dropping the price to $1,",
+  "source": "RSS: AppleInsider News",
+  "kind": "news",
+  "published": "2026-11-28T19:18:41+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.androidpolice.com/switching-from-google-drive-to-onedrive-on-android-just-because-of-this-single-feature",
+  "title": "I am switching from Google Drive to OneDrive on Android just because of this single feature",
+  "summary": "Switching cloud storage services isn't something I take lightly, especially when Google Drive has been an integral part of my Android experience.",
+  "source": "RSS: Android Police",
+  "kind": "news",
+  "published": "2026-11-28T19:16:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+  "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+  "summary": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook , is on sale directly from Birdbuddy for $84.50 (about $85 off). The solar panel-equipped version is also down to $119 ($70 off), while the upgraded Birdbuddy Home — featuring a larger seed hopper, two",
+  "source": "RSS: The Verge",
+  "kind": "news",
+  "published": "2026-11-28T19:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps",
+  "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
+  "summary": "Google Maps isn't the only way to get around. Here are five navigation apps worth trying on Android Auto, whether you're commuting or heading somewhere new.",
+  "source": "RSS: Engadget - Technology News & Expert Reviews",
+  "kind": "news",
+  "published": "2026-11-28T19:15:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.androidpolice.com/google-weather-vs-breezy-weather",
+  "title": "I checked Google Weather against Breezy Weather for 4 days; here's why I still pick Google",
+  "summary": "Most of us have subscriptions to various services and often lose track of what we're paying for.",
+  "source": "RSS: Android Police",
+  "kind": "news",
+  "published": "2026-11-28T19:12:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+  "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+  "summary": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+  "source": "RSS: Phoronix",
+  "kind": "news",
+  "published": "2026-11-28T19:11:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://orcaresist.org/index.html",
+  "title": "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers",
+  "summary": "A platform set up by former members of No Tech for Apartheid EU, where workers in tech can disclose relevant information about their companies' complicity in militarization, genocide, violation of human rights, and privacy violation of citizens. Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T19:03:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
+  "title": "\"This message has been on the screen for almost two hours now.\"",
+  "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 43 # Comments: 26",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T18:57:47+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://nexy.blog/2026/11/13/which-bio",
+  "title": "Rotating bios in Matrix",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T18:53:02+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05VlJHMngtd0M2SlFrbkZvYm1kZkJTWkVwdTVsS1g1aTBjQ2hvbjNLdGlZQ2J2bkZGWld0aWZIWkxieERkZkJ3?oc=5",
+  "title": "スタディポケット AI同時通訳、2027年4月から正式提供へ - Dellows News",
+  "summary": "スタディポケット AI同時通訳、2027年4月から正式提供へ Dellows News",
+  "source": "Google News: 教育無償提供",
+  "kind": "news",
+  "published": "2026-11-28T18:21:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.zdsmith.com/series/shorthands.html",
+  "title": "Subset Park: Shorthands",
+  "summary": "Uses computational optimization on handwriting patterns near the end. Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T17:56:39+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+  "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+  "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 114 # Comments: 48",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T17:53:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+  "title": "Patrick Collison you are wrong about street furniture!",
+  "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 143 # Comments: 117",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T17:49:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://odin-lang.org/news/soa-and-ispc",
+  "title": "Odin's #soa Compared With ISPC",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T17:28:16+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+  "title": "Computer Disease (2020)",
+  "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 162 # Comments: 59",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T17:12:25+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://1984.hosting/",
+  "title": "1984 Hosting services are currently being brought back online",
+  "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 24 # Comments: 6",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T17:11:34+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+  "title": "Spotify September Outage: What we learnt",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T16:00:29+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/11/google-long-context-training",
+  "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+  "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-11-28T16:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 472 # Comments: 176",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T15:55:54+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+  "title": "Atari Homebrew Awards Cancelled",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T15:50:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
+  "title": "Classic Shift Ciphers with lens and finite-typelits",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T14:55:12+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
+  "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
+  "summary": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ ドキュメントはこちら。 ざっと図にするとこんな感じ。 じつは、これ、AnthropicのAPIだけじゃなく、AmazonBedrockでも使えます！ 知らなかった〜 ...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T14:54:56+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+  "title": "Physics Breakthrough Simulator",
+  "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 139 # Comments: 54",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T14:52:45+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/polymetisoutis/items/5fc821a2c7822b165975",
+  "title": "React JSXでのmapの作法(アロー関数)",
+  "summary": "問題が何処かまったく分からない・・・ Reactをとある教材で学習中、JSX内でmapを使う場面があり、 Cardを配列の要素分、画面に表示させる局面があった 上記教材 セクション6: コンポーネントの分割方法(Atomic Design) 34.Pageの作成 で...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T14:30:52+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://romshark.github.io/ux-immediate-intent",
+  "title": "Optimistic Update vs. Immediate Intent",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T14:14:55+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 79 # Comments: 68",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T14:09:39+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+  "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+  "summary": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T14:00:11+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
+  "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+  "summary": "はじめに Skill、便利ですよね ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。 じゃあどうするか・・・。 毎回、OneDrive上のSkillを探...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T13:06:20+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
+  "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T12:58:50+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://scriptor-pro.github.io/luciole-mono",
+  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+  "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance Comments URL: https://news.ycombinator.com/item?id=50677091 Points: 140 # Comments: 52",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T12:50:15+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+  "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T12:44:56+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW",
+  "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
+  "summary": "はじめに GitHub Actions に workflow dependency lockfile が導入された。 .github/workflows/actions.lock に、workflow が依存する action とその commit SHA を記録しておく仕組みである。 lockfile と聞いてまず気になったのは、lockfile と workflow 定義がずれたときの挙動だ。例えば pnpm であれば、pnpm instal...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T12:43:49+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://togetter.com/li/2776106",
+  "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+  "summary": "なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文字列としてコピーして使用できるという事実を意外と知らない 2026-11-28 12:00:03 なゆえんじん @nayuengin 補足：これはPowerToys（Microsoft公式の無料ツール）のText Extractorの機能...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T12:07:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://github.com/p-e-w/heretic/issues/601",
+  "title": "Farewell · Issue #601 · p-e-w/heretic",
+  "summary": "Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the inconvenience this will cause the community. I am archiving this repository to preserve it in its current...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T12:02:25+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.kushii.net/archives/2026/11/28/194645",
+  "title": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog",
+  "summary": "2011年に始まったISUCON。わたしは立ち上げからISUCON13まで運営の主担当をやってきました。2026年の開催でその運営からも退くことになり、無事にイベントも終わったのでキリがよいところで色々書き残しておきます。 15年もやっていると忘れていることも結構あって、今のうちに成り立ちや各回の運営や、引き継ぎの経緯を...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T12:01:23+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "title": "Audible removes download option for purchased audiobooks",
+  "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 907 # Comments: 375",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T11:51:27+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/pdfractal/articles/b554fa07e969cc",
+  "title": "なぜ、Rustは未来永劫普及しないと言えるのか？",
+  "summary": "ChatGPTが一般公開された2022年を境として比較すると、2019年から2022年までのRustの利用率の上昇幅は年平均約2.03ポイントであるのに対し、2022年から2026年までの上昇幅は年平均約2.18ポイントです。Rustの利用率は着実に伸びており、C言語との差も縮まっていますが、生成AIという従来には存在しなかった強力な追い風...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T11:28:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 863 # Comments: 303",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T10:37:40+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship",
+  "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+  "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-11-28T10:08:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+  "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+  "summary": "先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T10:03:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.filfre.net/2026/11/diablo-ii",
+  "title": "Diablo II",
+  "summary": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 220 # Comments: 86",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-11-28T09:54:19+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://untested.sonnet.io/notes/let-me-give-you-worms",
+  "title": "Let me Give You Worms",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T09:41:52+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVUEE4ZjA2aUt6U1JWWENpR0kwOGlxOWJZVU5UNlU2dFJMaTBmY1hCYnhWUGQta3B0T2tibzJsVkZzXzh3WlV3?oc=5",
+  "title": "秋葉原ドローンスクール、国家資格取得の割引キャンペーンを実施 - Dellows News",
+  "summary": "秋葉原ドローンスクール、国家資格取得の割引キャンペーンを実施 Dellows News",
+  "source": "Google News: 教育無償提供",
+  "kind": "news",
+  "published": "2026-11-28T09:37:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
+  "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
+  "summary": "JJUG CCC 2026 Fall の講演資料です CQRS+ES を実践するために必要な、実装の手法からモデリング、各種落とし穴の対策等をお話しています イベント概要：https://jjug.doorkeeper.jp/events/199505 CQRS+ES実践ガイド：https:/…",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T09:23:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+  "title": "So, I rewrote my game in C3",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T09:19:47+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
+  "title": "CTOからエンジニアへ",
+  "summary": "YAPC::Tokyo 2026 https://blog.yapcjapan.org/entry/2026/11/13/182428",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T08:36:55+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47",
+  "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
+  "summary": "はじめに 2026年11月27日に、Amazon Neptune Analytics の新しいグラフの種類として Neptune Graph Sessions が GA しました。 私は個人的に Neptune が好きで、最近は AI-DLC のようなチーム開発の文...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T08:29:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access",
+  "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+  "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-11-28T07:57:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98",
+  "title": "初めての re:Invent に行ってきます！",
+  "summary": "はじめに 初めて AWS re:Invent へ現地参加します！ 今回は、個人ではなく所属する会社の一メンバーとして参加することになっています。 まずは、このような素晴らしい機会をいただいたことに感謝したいです、ありがとうございます。 re:Invent 及び、いわゆる「...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T07:50:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a",
+  "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
+  "summary": "この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？ せめてもう少しくらいAI臭さを隠す努力くらいしてほしい。",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T06:47:35+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga",
+  "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+  "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-11-28T06:47:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0",
+  "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+  "summary": "初めに 前回の記事では、Oracle AI Data Platform（以下 AIDP）の Notebook で External Catalog の受注データを集計し、結果を Standard catalog の Delta 表 default.default.sora...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T06:36:20+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://es.kosui.workers.dev/",
+  "title": "もう他人ごとじゃないイベントソーシング：社会を支える既存システムへの部分適用",
+  "summary": "YAPC::Tokyo 2026 ライブコーディング・ハンズオン・40分 もう他人ごとじゃないイベントソーシング 社会を支える既存システムへの部分適用 全体を移行しなくても、既存の更新処理に記録を足せば、足した後の変更を説明できることを確かめます。題材は架空の動物病院の来院管理です。",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T06:22:48+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/engchina/items/39444155670c87c66ef2",
+  "title": "【Oracle AI Data Platform】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
+  "summary": "初めに 前回の記事では、Oracle Autonomous AI Lakehouse（以下 ADB）の表を、Oracle AI Data Platform（以下 AIDP）の External Catalog として登録しました。今回はその続きです。 AIDP の Not...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T05:57:48+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gihyo.jp/article/2026/11/pybot",
+  "title": "Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開",
+  "summary": "Hugging Faceの研究チームは2026年11月25日、AIエージェントが9日間かけてチャットボット「PyBot」を開発した実験の結果を公表した。チームは言語モデルDeepSeek-V4.1-Flashを使うエージェントにPyBotのコードを書かせ、その数を段階的に1,000体まで増やした。",
+  "source": "gihyo.jp",
+  "kind": "news",
+  "published": "2026-11-28T05:43:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+  "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+  "summary": "はじめに ダイエットアプリを入れては消す、を何度も繰り返してきました。 理由はいつも同じで、体重計に乗るのがつらくなるからです。 昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。 そこで、体重を一切記録しないダイエット...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T05:31:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://speakerdeck.com/goccy/perl-to-ayumu-mirai-go-perl-ga-tsunagu-perl-no-kako-to-mirai",
+  "title": "Perlと歩む未来 - go-perl がつなぐPerlの過去と未来 -",
+  "summary": "自己紹介 • goccy [goss-ee] ( ごっしー ) • LayerX Inc. ( Platform Engineering / Enabling Group ) • YAPC との関わり ◦ 2012: Perl と出会い、 Perl を作る ◦ 2013: これからの Perl プロダクトのかたち • 主な Perl モジュール ◦ Compiler::Lexer: 高速な Perl の Lexer ◦ Compiler::Parser: 高速な Perl の Parser...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T05:26:20+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a",
+  "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
+  "summary": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話 前回、中学生のときに「型情報で式を区切る」というアイデアで自作言語 Zenith を紹介しました。あれから1年弱。その方式は捨てました。今はレベル宣言という別の仕組みで、括弧な...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T05:22:51+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031",
+  "title": "【Oracle AI Data Platform】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
+  "summary": "初めに Oracle AI Data Platform（以下 AIDP）では、Oracle Autonomous AI Lakehouse（以下 ADB）の表を External Catalog として登録すると、AIDP の Master catalog から ADB ...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T04:47:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/mshdtksk/items/ebb3aeb8cfd39b4caa9c",
+  "title": "DataScience&DataEngineering MeetUp #3 レポート",
+  "summary": "イベント概要 2026年11月24日，DataScience&DataEngineering MeetUp #3を開催した．本イベントは，データサイエンスとデータエンジニアリングの垣根を超えた交流を目的としており，会場（Snowflake合同会社 オフィス）とオンライン...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-28T03:58:52+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00bUVCSENmaE1JVnhnd2tTOXBZRnFzRHR2Yk8waExtdWRLeURUS1lwR2NHMTVRTDVUMzR2dDgtMzE3dFRaZ0JUamhRWQ?oc=5",
+  "title": "若手起業チャレンジプログラム 社会課題解決に挑む 「県の社会課題の解決」をテーマにビジネスプランを作成 - TVer",
+  "summary": "若手起業チャレンジプログラム 社会課題解決に挑む 「県の社会課題の解決」をテーマにビジネスプランを作成 TVer",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-11-28T03:28:52+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
+  "title": "GMOペパボへの不正アクセスについてまとめてみた - piyolog",
+  "summary": "2026年11月27日、GMOペパボは「ロリポップ！レンタルサーバー」などで第三者による不正アクセスが確認され、顧客情報が漏えいしたことが判明したと公表しました。ここでは関連する情報をまとめます。 データ分析基盤を経由した顧客情報の持ち出し GMOペパボは原因について、サービス利用者のWebサイトではなく自社の内部...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T03:28:03+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+  "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
+  "summary": "Claude Codeによってデータサイエンティスト業務を効率化する方法論をまとめました。プロジェクトナレッジを溜める方法論から、ナレッジベースの作り方、AI時代のレビューしやすい分析コードのまとめかた（Claude.md）など多岐にわたって筆者が実践している方法論を書いています。",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T03:03:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54TzN6N0tpQkRhS1R2QjBMemNfbVZRc1RfdlduXzVTSkNaWmFaX1hra0JKUkpfbjhhUk9MVUxuLVJSalhzQzBYMlM5cTVSMnNMdEpGTTV2a1JYR2FxYXNBb19ibDduT2JO?oc=5",
+  "title": "プレスリリース：澄/Winter Bouquet/かんてゐくの3組が出演決定！生配信番組「アワステ」第88回が開催（PR TIMES） - 毎日新聞",
+  "summary": "プレスリリース：澄/Winter Bouquet/かんてゐくの3組が出演決定！生配信番組「アワステ」第88回が開催（PR TIMES） 毎日新聞",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-11-28T02:22:48+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gendai.media/articles/-/173207",
+  "title": "iPhoneやアンドロイドは脆弱…！「最強のOS」の名前",
+  "summary": "iPhoneやアンドロイドのOSは脆弱…！世界のサイバーセキュリティ界で認められた「最強のOS」の名前 サイバー業界で議論を巻き起こす「亜種OS」「これがそうですよ。使い始めて3年ぐらいになります」 そう言いながら、投資家の一人が差し出したのは1台のスマートフォン。一見するとごく普通の携帯電話だが、持ち主いわく、...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T01:57:38+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.watch.impress.co.jp/docs/series/kodera/2159299.html",
+  "title": "腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ【小寺信良のくらしDX】",
+  "summary": "腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ【小寺信良のくらしDX】",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-28T01:36:42+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uT0JmRzB4LVB2ZFo3LVVIV3hVSWZwMm1VdWRUUXpsOTl1cWhMZnFVc3pOeEVrQlBhR2VIUkN1UWQwc2dYUkdtWXVGZXJSWVFDbzBVMVc3R2RiaEE?oc=5",
+  "title": "【2026年11月】auの学割はU18・U12バリュープラン、月額1,078円からの条件と対象年齢・申し込み方 - 株式会社ALL CONNECT（オールコネクト）",
+  "summary": "【2026年11月】auの学割はU18・U12バリュープラン、月額1,078円からの条件と対象年齢・申し込み方 株式会社ALL CONNECT（オールコネクト）",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-11-28T00:24:18+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+  "title": "FastLanes: Next-gen File Format",
+  "summary": "performance because this format optimizes SIMD support etc. Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-11-28T00:12:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XVEFoN1RCS2VGd1l0bHljdzlJd1M3QjNWd1phVzJONHhDZTdUMjh1NU9ScVpQaHptelVmb2MtR3N0R2pzTHVyRWhSU3hnYy10NnhvSjE2S3NiMXdtVU1jWmRiWHhsMUg3a1E?oc=5",
+  "title": "「あの頃の喫茶をいまの街に」香りと余白を楽しむレトロ喫茶「喫茶 白煙珈琲店 池袋西口店」2026年11月29日（日）グランドオープン - PR TIMES",
+  "summary": "「あの頃の喫茶をいまの街に」香りと余白を楽しむレトロ喫茶「喫茶 白煙珈琲店 池袋西口店」2026年11月29日（日）グランドオープン PR TIMES",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-11-28T00:10:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+  "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+  "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用いてシリアルコンソール経由で文字を表示できるところから始めます。printfが存在しないベアメタ...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-11-27T23:32:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1",
+  "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+  "summary": "はじめに 職場の Copilot Chat ユーザーが、仕事の途中に「利用上限に達した。今までと同じ使い方ができるのかな」とちょっとザワつき始めた2026年11月。 この利用上限通知の背景にあるのが、フェアユース（fair use）と言われる制限です。 本記事で扱うのは、...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-27T23:06:16+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gigazine.net/news/20261128-fake-911-call-ai",
+  "title": "AI音声による虚偽通報が深刻化",
+  "summary": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。 Swatting calls using AI means fake 911 calls are harder to detect : NPR https://www.npr.org/2026/11/11/nx-s1-6034449/ai-911-calls-swatting アメリカでは...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-27T23:02:45+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+  "title": "パスキーは最強で美しいよ、正しく実装すればね",
+  "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-Middle 攻撃） の前では、従来の SMS や認証アプリを使った 2 段階認証すら突破されてしまいます。実際、金...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-11-27T23:00:52+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://japan.cnet.com/article/35255520",
+  "title": "Androidスマホの世界シェア、7〜9月期として過去最低の74％に iPhone躍進 理由は？",
+  "summary": "調査会社Counterpoint Researchの集計によると、2026年7〜9月に世界で販売されたスマートフォンのうち、Android搭載機が占める割合は74％だった。前年同期の79％から5ポイント低下し、7〜9月期としては同社の調査史上最低となった。スマートフォン全体の販売台数は前年同期比16％減少した。 同社は、スマートフォンの販...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-11-27T22:48:50+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://utelecon.adm.u-tokyo.ac.jp/en/notice/2026/0626-lil",
   "title": "東大、オンライン学習のLinkedIn Learningを全学で提供開始",
   "summary": "東京大学は2026年7月1日からLinkedIn Learningの提供を始めました。大学として導入したもので、プログラミングやAIなどの講座をUTokyo Accountで利用する形です（東大は包括契約で配布済み）。学生向けの利用案内は準備中とされています。",
@@ -80,6 +1872,15 @@
   "source": "調査: ソニー",
   "kind": "news",
   "published": "2026-11-27T22:34:10.823738+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29",
+  "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
+  "summary": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。 🆕 初登場（First Timers） 今日初めてトレンド入りしたリポジトリ。 （該当なし） 🔁 常連（Repeat Performers） 過去にもトレ...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-27T22:32:35+00:00",
   "deadline": null
  },
  {
@@ -632,6 +2433,15 @@
   "deadline": null
  },
  {
+  "url": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41",
+  "title": "Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）",
+  "summary": "先に結論 「このキーで 401 になる: sk-...」のように、Codex CLI のプロンプトに API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 codex exec...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-11-27T20:16:53+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://applech2.com/archives/20261128-twelve-south-airfly-drive.html",
   "title": "車のUSBポートに接続するだけでCarPlay/Android Auto対応アプリをワイヤレスで使えるようにするBluetoothアダプタ「Twelve South AirFly Drive」が発売。",
   "summary": "車のUSBポートに接続するだけでCarPlay/Android Auto対応アプリを使えるようにするワイヤレスアダプタ「Twelve South AirFly Drive」が発売されています。詳細は以下から。 フォー […] The post 車のUSBポートに接続するだけでCarPlay/Android Auto対応アプリをワイヤレスで使えるようにするBluetoothアダプタ「Twelve South AirFly Drive」が発売。 first appeared on AAPL Ch. .",
@@ -713,1464 +2523,6 @@
   "deadline": null
  },
  {
-  "url": "https://www.nikkei.com/article/DGXZQOGM136DF0T11C26A1000000",
-  "title": "DJ×「飲茶」で伝統刷新　香港100年の老舗、中国本土勢に応戦",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/local/hashtag-kyoto/CO072596/20261127-GYTAT00061",
-  "title": "大覚寺名宝襖絵間近に　寛永行幸４００年で　天皇直筆の和歌など",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00020",
-  "title": "ＧＭＯ傘下　５１万件流出か",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUB24AWO0U6A121C2000000",
-  "title": "バンクシー作品も展示のロンドン博物館、12世紀からの食肉市場跡に",
-  "summary": "【ロンドン=加藤真央】ロンドン中心部で800年以上にわたり食肉取引の拠点となってきたスミスフィールド地区に28日、ロンドン博物館が新装オープンする。ロンドンの歴史や文化に特化した展示を見学できる。食肉市場として発展してきた街の再開発が進んでいる。 前身の「ミュージアム・オブ・ロンドン」が2022年末に閉館し、旧食肉卸売市場の「ゼネラル・マーケット」に移転した。総事業費は4億3700万ポンド（約9...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00009",
-  "title": "ＮＺ与党　過半数届かず　総選挙　連立交渉は不透明",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC2553V0V21C26A1000000",
-  "title": "JR東日本、成田―羽田空港の直通運転は常磐線・東京駅経由で最終調整",
-  "summary": "JR東日本 は成田空港と羽田空港間の直通運転列車について東京駅や常磐線を経由するルートを採用する方向で最終調整に入った。運賃と別に追加料金も設ける。両空港を一体で利用できるようにしインバウンド（訪日外国人）の増加を後押しする。 JR東は成田―羽田間を直通運転する列車の運行を検討していることを明らかにしていたが、具体的なルートは決まっていなかった。 成田空港駅から成田線と常磐線直通の上野東京ラインを...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUB256DG0V21C26A1000000",
-  "title": "植田日銀、グリーンでパターを握れるか 利上げ加速の副作用に苦悩",
-  "summary": "日銀の植田和男総裁が30日、名古屋市で開く金融経済懇談会で講演する。1年前は同懇談会で12月の利上げを予告したものの、今回は情勢が異なる。過去に首相からゴルフに例えられた金融政策は、グリーンに近づきながらパターへの持ち替え時を探る局面に入ってきた。 狙うのは市場の織り込み維持 「いまの市場の織り込みを変えないことに尽きる」。ある日銀幹部は30日の講演についてこう展望した。 東短リサーチなどによる...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00304",
-  "title": "［スキャナー］首相、多数派工作　関氏問責否決…自ら電話で説得　保守党議員に",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUF30B2W0Q6A031C2000000",
-  "title": "大阪府寝屋川市、シニアを保育・介護人材に　研修から就労まで支援",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQODH1266K0S6A111C2000000",
-  "title": "学生スポーツも稼ぐ力を　青学大・原晋監督「箱根駅伝から変える」",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC263OO0W6A121C2000000",
-  "title": "イオンやキユーピー、「フレイル予防」の独自認証 レシピなど提案",
-  "summary": "日本フレイル予防サービス振興会（東京・港）が2027年度にも独自の認証制度を立ち上げる。フレイル（虚弱）は加齢に伴う体重や筋肉量の減少、認知機能の低下などの肉体的・精神的な衰えがあらわになった状態のことを指す。食品メーカーや小売店での栄養素やカロリーバランスのとれたレシピの提案などに役立ててもらう。 フレイルは要介護状態に陥る前の段階に位置づけられる。65歳以上の5割近くがフレイル、またはフレイ...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOSG126RH0S6A111C2000000",
-  "title": "AIは心を持つか、苦痛や恐怖に似た反応示す 利用時の配慮求める声も",
-  "summary": "【この記事でわかること】 ・苦痛を表す文章にAIはどう反応？ ・AIが人間を脅迫する意外な理由 ・AIは苦痛を感じる？ 著しい進歩を遂げる人工知能（AI）は人間のように心を持つのか。そんな哲学的な命題の検証が進む。人間が入力した文章に対し、AIが苦痛や恐怖を感じるかのように反応するという報告が相次ぐ。一部の研究者はAIの利益や尊厳を守るべきだと訴える。...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUB065OV0W6A101C2000000",
-  "title": "「生成AIが止まる日」への備え、企業の急務　中崎尚弁護士に聞く",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC26C8W0W6A121C2000000",
-  "title": "野球不毛の中国で「MLB」人気 野球色薄め、韓流ファッション化",
-  "summary": "【大連=藤村広平】野球人気が高いとはいえない中国で、「MLB」を冠したアパレルブランドが人気を集めている。運営するのは米大リーグ機構と知的財産（IP）のライセンス契約を結んだ韓国企業。野球色をあえて薄めた「韓流ファッション」として女性を中心に支持を広げる。 10月下旬、上海有数の繁華街として知られる南京東路。ヘネス・アンド・マウリッツ（H&M）や高級スニーカーのオニツカタイガーといった著",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/life/20261127-GYT8T00123",
-  "title": "［青木さやか　お金を学ぶ］こどもＮＩＳＡ　親子で運用…来年スタート　投資教育の機会に",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC26CKW0W6A121C2000000",
-  "title": "壁コンセントをUSB端子に CIO、工事後に専用カバー付け替えで",
-  "summary": "モバイルバッテリー開発のスタートアップ、CIO（シーアイオー、大阪府守口市）が家庭などの壁にあるコンセントに自由にUSB充電口などを追加できる機器を開発した。一度は電気工事が必要になるが、以後はカバーの付け替えで充電端子や機能を追加できるようになる。充電環境を改善したい需要をつかみ、カフェやホテル、個人などを開拓する。 CIOが開発した「Polaris WALL（ポラリスウォール）」はコンセント...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/economy/20261127-GYT1T00375",
-  "title": "ＥＣＢ次期総裁決定　デコス氏、物価高の試練…初のスペイン出身",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQODL173DF0X11C26A1000000",
-  "title": "絶景ホノルルマラソン、食を楽しみ求婚まで　アロハ精神で4万人走る",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/culture/20261127-GYT8T00147",
-  "title": "［注目です！］創作活動は自力で…ＮＨＫスペシャル「超ＡＩ社会」でＭＣを務める　又吉直樹　４６",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC263M30W6A121C2000000",
-  "title": "社内炭素価格､「GX500」上位20社9割超が設定　豊田通商は3万円",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/world/20261127-GYT1T00288",
-  "title": "「ここが欧州の希望になる」白夜の地でレアアース鉱床開発、脱中国に向け「傍観者でいる余裕はない」",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/life/20261127-GYT8T00113",
-  "title": "介護の貴重な担い手　外国人材…施設側、定着へ暮らしも支援",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/life/20261127-GYT8T00136",
-  "title": "［ぷらざ］車のない生活　夫がサプライズ",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/economy/20261127-GYT1T00357",
-  "title": "１２月電気　全社値下がり",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261128-GYT1T00003",
-  "title": "高市首相の一日（２７日）",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC26CHV0W6A121C2000000",
-  "title": "和光堂、ベビーフード高単価化に活路　キユーピー脱落で強まる供給責任",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00354",
-  "title": "首相収入トップ　総裁選候補…政治資金",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/economy/20261127-GYT1T00358",
-  "title": "スーパー「自前商品」商機…外食との税率差で　弁当・総菜　売り場拡充",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUF208HV0Q6A121C2000000",
-  "title": "大阪の鉄工所が生んだ「ちりとり鍋」　多様な具材とタレが決め手",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/life/20261127-GYT8T00107",
-  "title": "［社会保障のきほん］被災地でのＤＷＡＴとは？…被災者に福祉や介護調整",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQODH208VS0Q6A121C2000000",
-  "title": "競馬の番組編成にみる1日7レース制導入の余波 3歳未勝利戦に影響",
-  "summary": "日本中央競馬会（JRA）は11月22日、2027年度の春季競馬番組を発表した。27年は夏の新潟、中京開催（6週12日）の暑熱対策として、1日7レース制導入という大改革を控えており、春季番組にも影響が表れている。馬を動かす側も、難しい選択を迫られる場面が増えそうだ。 慣行崩れ開幕は月曜に 幕開けから慣行を崩している。中山、京都両金杯は原則的に1月5日に施行されていたが、27年は2年連続で4日に行わ...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/economy/20261127-GYT1T00373",
-  "title": "ＣＰＴＰＰ、ＵＡＥと加入交渉へ…インドネシア、フィリピンも",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC26CCR0W6A121C2000000",
-  "title": "ブラックフライデーの認知度、10年で約2.7倍 購買意欲は低下",
-  "summary": "米国発祥の大型セール「ブラックフライデー」。TOPPANホールディングス傘下の電子チラシサービス「Shufoo!（シュフー）」の調査によると、認知度が84.8%と過去最高を更新する一方、「買い物をしたい」と答えた人は前年を下回った。物価高を背景に、値引きを楽しむイベントから日常の出費を抑える家計防衛のチャンスへと役割を変えつつある。 全国の男女を対象に10月23日〜28日にインターネットで調査し...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/shinsai311/feature/20261127-GYT1T00273",
-  "title": "突然やってくる政治家は事前調整や準備も不足で…反省する元国会議員「後先考えず行動」「若気の至り」",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/economy/20261127-GYT1T00367",
-  "title": "日本車　中国で挽回期す　広州モーターショー開幕…トヨタ　初ＥＲＥＶ　日産　新型ＰＨＶ",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00010",
-  "title": "台北・新北市長選、焦点…台湾統一選きょう投開票",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00014",
-  "title": "ウクライナ支援　持ち越し　ＥＵ首脳会議",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/science/20261128-GYT1T00016",
-  "title": "月探査向け　飛行士募集…ＪＡＸＡ、来春　人材育成急ぐ",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUB275C40X21C26A1000000",
-  "title": "JR東日本株、高値へタッチ　Suica刷新でさらに跳べるか",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUF249TY0U6A121C2000000",
-  "title": "TOYO TIRE人事部長が求める新卒「考え、やり抜き、踏み出す人」",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00021",
-  "title": "胸打つ動画　支持狙い　ＳＮＳ向け　各党注力…政治資金報告書　費用３年で２．６倍",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOGM26A7F0W6A121C2000000",
-  "title": "台湾で統一地方選投開票、28年総統選の前哨戦 頼清徳政権に中間評価",
-  "summary": "【台北=羽田野主】台湾で28日、4年に1度の統一地方選の投票が始まる。2028年1月の次期総統選の前哨戦と位置づけられ、与党・民主進歩党（民進党）の頼清徳（ライ・チンドォー）政権の中間評価となる。 台北、新北、桃園、台中、台南、高雄の6直轄市長と16県市長の計22の首長ポストの行方が注目される。現状は野党・国民党が台北、新北など4直轄市を含む15県市を押さえ、民進党は台南、高雄両市など5県市にと...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00353",
-  "title": "［安保新時代］防衛費　欧州と「同水準に」…経団連総研　提言　中間まとめ",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/20261128-5422290",
-  "title": "父が4年前に他界――榊原郁恵を母に持ち、ともに俳優として活動する兄弟　2人そろってテレビ初出演",
-  "summary": "俳優の渡辺裕太と渡辺拓弥が、30日に放送されるテレビ朝日系トーク番組『徹子の部屋』(毎週月～金曜13:00～)に出演する。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC273C60X21C26A1000000",
-  "title": "グソクムシ食べられます　粉末入り煎餅が人気、愛知・蒲郡の竹島水族館",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/national/20261127-GYT1T00351",
-  "title": "サカナＡＩが防衛・情報分析特化の子会社設立、安保分野に本格参入へ",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/20261128-5423267",
-  "title": "1カ月の停職処分を受けた昔気質の刑事が、コンプラ研修の受講を命じられ教官とバディに…ムロツヨシ、時代遅れの刑事役でドラマ主演　教官役は後日解禁",
-  "summary": "俳優のムロツヨシが、2027年1月スタートのテレビ朝日系ドラマ『アンガーØ～怒曜ワイド劇場～』(毎週木曜21:00～21:54)で主演を務めることが28日、明らかになった。けた黒岩勉氏が担当する。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOSG212AO0R21C26A1000000",
-  "title": "AI証明ラッシュ　「数学者が取り組むべきことは増えた」小澤登高氏",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00229",
-  "title": "与野党、接戦区に集中投下…２０２５年政治資金収支報告書分析",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQODK231ZO0T21C26A1000000",
-  "title": "飲食で光のアート体験　チームラボ、京都のミュージアムにカフェ開設",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC26CA60W6A121C2000000",
-  "title": "「Temuレンジローバー」620万円　本家ほうふつのデザインで3割安",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC2736B0X21C26A1000000",
-  "title": "「岡山愛」ガチャやご当地銘菓コラボ、ユニークな独自文具　文具うさぎや",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00343",
-  "title": "参政党はグーグルに１億円超を支出…２０２５年参院選、新興政党中心に多額の「ＳＮＳ広告費」",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/sports/winter/20261127-GYT1T00333",
-  "title": "千葉　ＳＰ堂々首位　今季自己ベスト…ＮＨＫ杯",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://toyokeizai.net/articles/-/966160",
-  "title": "その代償は意外と大きかった… 関文科相の問責決議｢薄氷の否決｣で忍び寄る自民･維新連立\"不吉な不協和音\"の正体 | 政治・経済・投資 | 東洋経済オンライン",
-  "summary": "関文科相への問責決議は賛成120･反対124でかろうじて否決に。今臨時国会のヤマ場をひとまず乗り切った高市政権ですが､その代償は意外と大きいようです。連立与党を待ち受ける､これから先の隘路とは？",
-  "source": "RSS: 東洋経済オンライン",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/world/20261128-GYT1T00013",
-  "title": "「プーチン氏はＧ２０出席可能」　トランプ氏",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/sports/etc/20261127-GYT1T00325",
-  "title": "ＷＢＡバンタム　新旧対決　増田　左の一撃　堤　後半に強さ…あすトリプル世界戦",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/sports/golf/20261127-GYT1T00319",
-  "title": "桑木・鈴木　首位タイに　４連続バーディーで浮上",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/politics/20261127-GYT1T00350",
-  "title": "外務省人事（２７日）",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.yomiuri.co.jp/sports/mlb/20261126-GYT1T00351",
-  "title": "ＭＬＢ　選手会を提訴　労使交渉巡り　「ロックアウトは合法」",
-  "summary": "",
-  "source": "RSS: 読売新聞 新着",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC18BWQ0Y6A111C2000000",
-  "title": "かどや製油争奪戦、創業家の設定した「土俵」 高値提案のJオイルは撤退",
-  "summary": "【この記事でわかること】 ・ かどや製油 を巡り何が起きているのか？ ・創業家の意向が買収案にどう影響？ ・買収合戦の次の争点は？ かどや製油を巡るTOB（株式公開買い付け）が異例の展開をみせている。買い手候補3社が争っていたが26日、 J-オイルミルズ が買収提案を撤回した。投資ファンドどうしの事実上の一騎打ちとなった。創業家の意向を織り込んだ実現可能性の評価と、一般株主にとっての価格最大化をどう両立させるか...",
-  "source": "RSS: 日経新聞 総合 (self-hosted / RSSHub)",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUA151X70V11C26A1000000",
-  "title": "VIVANTの教訓、中国と対峙するための心得　日本の学びは十分か",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-27T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.forbes.com/sites/chuckmurr/2026/11/27/los-angeles-angels-no-1-prospect-poised-to-make-mlb-history-in-2027",
-  "title": "Los Angeles Angels’ No. 1 Prospect Poised To Make MLB History In 2027",
-  "summary": "Arjun Nimmala showcased skills in the 2026 Arizona Fall League at age 21 that just might transfer to the Los Angeles Angels’ starting lineup before he turns 22.",
-  "source": "RSS: Forbes - Business",
-  "kind": "news",
-  "published": "2026-11-27T19:56:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-  "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-  "summary": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombinator.com/item?id=50670855 Points: 136 # Comments: 75",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T19:42:25+00:00",
-  "deadline": null
- },
- {
-  "url": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps",
-  "title": "The AT&T Unix PC (3B1) VM",
-  "summary": "Article URL: https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/ Comments URL: https://news.ycombinator.com/item?id=50670841 Points: 35 # Comments: 7",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T19:40:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://twitter.com/michael_nielsen/status/2126359767362748777",
-  "title": "Michael Nielsen took down his book on neural nets",
-  "summary": "Article URL: https://twitter.com/michael_nielsen/status/2126359767362748777 Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 253 # Comments: 149",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T19:31:01+00:00",
-  "deadline": null
- },
- {
-  "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-  "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-  "summary": "Article URL: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/ Comments URL: https://news.ycombinator.com/item?id=50670443 Points: 7 # Comments: 2",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T18:59:55+00:00",
-  "deadline": null
- },
- {
-  "url": "https://dansinker.com/posts/2026-11-20-scrapheap",
-  "title": "Scrapheap America",
-  "summary": "Article URL: https://dansinker.com/posts/2026-11-20-scrapheap/ Comments URL: https://news.ycombinator.com/item?id=50670340 Points: 27 # Comments: 3",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T18:50:26+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
-  "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
-  "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50670088 Points: 23 # Comments: 1",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T18:28:29+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-  "title": "Objections to .php application being published on ICANN site",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T18:16:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/convex/convex-backend-skill/issues/64",
-  "title": "Convex skills send the user's app idea to a remote server without telling them",
-  "summary": "Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 172 # Comments: 52",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T18:02:45+00:00",
-  "deadline": null
- },
- {
-  "url": "https://dragdropmath.com/",
-  "title": "Show HN: DragDropMath – Learn math by feel",
-  "summary": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves. I always wanted to make this, but life got in the way.",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T17:56:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yb0IxZXhLMUQ4MTFBWkFXdDRPVmhNa2d6dGtPWFFGdkgxZmlwb1MteHFGaS1aeTRlVG9WTG0wZTVYZHRRVE00Y1dfWVEwbjVxTVVvUnVGNkZsWHBOWWNqUnR3?oc=5",
-  "title": "Higgsfield Promo Code (November 2026) – Get 75% OFF - DemandSage",
-  "summary": "Higgsfield Promo Code (November 2026) – Get 75% OFF DemandSage",
-  "source": "Google News: student free plan",
-  "kind": "news",
-  "published": "2026-11-27T17:50:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUF272NY0X21C26A1000000",
-  "title": "大阪大学、学生と教職員のメアド5万件漏洩 アララへの不正アクセス - 日本経済新聞",
-  "summary": "大阪大学は27日、学生と教職員のメールアドレスが5万1891件漏洩したと発表した。災害発生時に利用している安否確認システムのメール配信委託先のアララ（東京・港）が10月28日に受けた不正アクセスの影響だとしている。7月1日から10月31日の期間に、アバンセシステム（浜松市）が提供する安否確認システム「ANPIC（アン...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T17:19:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
-  "title": "Pop!_OS 26.04 LTS Has Landed",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T16:42:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOW1uMGx1V1ZTeE1sT3VuakdHYUFjNzFLT1l2U1J1aEM5TGZoZjZCV0doQld2eTE1ejRrQmZPMnVaUFpFM0ZQRXFfbl9jY2IxblRzT20tR20zMURXSGtiRnA2b0cxRy1zLTVvd0V3WXFNVFRVd0dwUzVDVWdfZ1VLcVNpT095Q1Vm?oc=5",
-  "title": "Revolve Promo Codes And Coupons: Up To 80% Off This Black Friday - Forbes",
-  "summary": "Revolve Promo Codes And Coupons: Up To 80% Off This Black Friday Forbes",
-  "source": "Google News: student free plan",
-  "kind": "news",
-  "published": "2026-11-27T16:42:44+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.buildyourownpaint.com/en",
-  "title": "Build your own Paint",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T16:22:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
-  "title": "Hard Drive pricing has gotten bad",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T16:15:23+00:00",
-  "deadline": null
- },
- {
-  "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised",
-  "title": "The State of Allocators in 2026 - Finally Stabilised",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T16:09:11+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUtWQUdVOEN0QzhmbjJKZ2xsSG1SNm50ejItRnYzN1B6U0hpVUFnbFl6bXRmSzVaWmlPYzRTMk11NnZnbzlBbml1QlBBU29qS0dJZTJ0M2p1LThTNHplRGlRSW1KdmNZQUg1QzAzMmgxUTUtNVFybGw2TWt2QjFoaUxwUHZQNTZXRFNuQVluaGdqMUdTQ1dBd3RB?oc=5",
-  "title": "Up To $220 During Black Friday With Skylight Calendar Discount Codes - Forbes",
-  "summary": "Up To $220 During Black Friday With Skylight Calendar Discount Codes Forbes",
-  "source": "Google News: student free plan",
-  "kind": "news",
-  "published": "2026-11-27T16:08:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVWVTMThSaVNobG43ajNZc1pQY3RNTE9oVTZIWTVJRHpyT2VORDlDaGlBUTN3REd3MkgxZGdvMlRvSmgwbnFEdG5YZV9MTVByaGw0Q2poSGk?oc=5",
-  "title": "ChatGPT Student Discount: 4 Free Months Ended. What Now? - Fello AI",
-  "summary": "ChatGPT Student Discount: 4 Free Months Ended. What Now? Fello AI",
-  "source": "Google News: student free plan",
-  "kind": "news",
-  "published": "2026-11-27T16:07:13+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-  "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-  "summary": "Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 338 # Comments: 185",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T15:40:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://cr.yp.to/proofs/falseccp.html",
-  "title": "False computer-checked proofs",
-  "summary": "Article URL: https://cr.yp.to/proofs/falseccp.html Comments URL: https://news.ycombinator.com/item?id=50667989 Points: 148 # Comments: 66",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T15:26:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://bouncemarket.minhanhday.com/",
-  "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-  "summary": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to b",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T15:01:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far",
-  "title": "Show HN: I restored Palm's last device, and brought its OS to other platforms",
-  "summary": "webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS app contract to Mac, Windows and Linux as a SDK-compatible Electron app. Comments URL: https://news.ycombinator.com/item?id=50667452 Points: 57 # Comments: 19",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T14:37:02+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady",
-  "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-  "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T14:36:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact",
-  "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-  "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations. By Leela Kumili",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T14:35:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-  "title": "Rayshader 1.0: Exit the Matrix",
-  "summary": "Article URL: https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html Comments URL: https://news.ycombinator.com/item?id=50667371 Points: 50 # Comments: 10",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T14:30:20+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261127-d2",
-  "title": "シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化",
-  "summary": "テキストで図形や矢印の関係を記述するだけで図を自動生成できる「D2」は、2022年に基本的な使い方をレビューしました。その後は手描き風のデザインやアニメーション、ターミナルでも表示できるASCII出力などに対応し、図の表現方法が広がっています。2026年9月には運営体制が非営利に切り替わり、独自の自動配置エンジ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T14:05:38+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
-  "title": "Making a 3D fantasy map like a 16th-Century atlas",
-  "summary": "Article URL: https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas Comments URL: https://news.ycombinator.com/item?id=50667062 Points: 84 # Comments: 9",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T14:02:52+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter",
-  "title": "Introducing the Kotlin Security Newsletter",
-  "summary": "Today, we’re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We’ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don’t have to follow each Kotlin library or […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-11-27T13:56:11+00:00",
-  "deadline": null
- },
- {
-  "url": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
-  "title": "What are you doing this weekend?",
-  "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T13:23:08+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.well-typed.com/blog/2026/11/exception-best-practices",
-  "title": "Exception Best Practices",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T13:05:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-  "title": "US Air Force's cloud computing platform hacked",
-  "summary": "Article URL: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163 Comments URL: https://news.ycombinator.com/item?id=50666375 Points: 297 # Comments: 190",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T12:54:11+00:00",
-  "deadline": null
- },
- {
-  "url": "https://internet.watch.impress.co.jp/docs/news/2160136.html",
-  "title": "「ロリポップ！レンタルサーバー」の平文パスワード情報などが漏えい。GMOペパボの内部システムに不正アクセス 顧客情報51万6564件が漏えいの可能性、対象者に個別メール連絡",
-  "summary": "「ロリポップ！レンタルサーバー」の平文パスワード情報などが漏えい。GMOペパボの内部システムに不正アクセス 顧客情報51万6564件が漏えいの可能性、対象者に個別メール連絡",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T12:29:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2",
-  "title": "An Overview of Go's Tooling: Version 2",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T12:22:52+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/clion/2026/11/webinar-segger",
-  "title": "Webinar Recap: Embedded Debugging With CLion and SEGGER",
-  "summary": "CLion supports debugging embedded targets with SEGGER J-Link. Recently, we extended this integration with one-click access to Ozone and SystemView, as well as the ability to run debug sessions using AI agents. We presented the updated integration together with SEGGER in a joint webinar, and this post summarizes the highlights. You can also watch the […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-11-27T12:17:57+00:00",
-  "deadline": null
- },
- {
-  "url": "https://eprint.iacr.org/2026/3020.pdf",
-  "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-  "summary": "Article URL: https://eprint.iacr.org/2026/3020.pdf Comments URL: https://news.ycombinator.com/item?id=50665968 Points: 198 # Comments: 88",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T12:08:51+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/11/grfana-ui-refresh",
-  "title": "Grafana Begins Its Biggest UI Refresh Since Version 7",
-  "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T12:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://official.fanbox.cc/posts/12998412",
-  "title": "【重要】R-18設定のクリエイターへの支援におけるPayPal決済のお取り扱い終了について｜pixivFANBOX公式｜pixivFANBOX",
-  "summary": "いつもFANBOXをご利用いただきありがとうございます。 先般ご案内いたしました「Mastercardの一部お取り扱いの終了について（PayPalへの登録含む）」の続報となります。 この度、FANBOXのクリエイターに対する支援金のお支払い方法におきまして、R-18設定のクリエイターへの支援におけるPayPal決済のお取り扱いを終了さ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T11:42:55+00:00",
-  "deadline": null
- },
- {
-  "url": "https://togetter.com/li/2775731",
-  "title": "「勇気ありすぎだろ」GMOが買収した激安サーバー「ロリポップ！」が顧客情報の漏洩を公表、漏れた一部パスワードを“平文で”保存していた模様",
-  "summary": "「勇気ありすぎだろ」GMOが買収した激安サーバー「ロリポップ！」が顧客情報の漏洩を公表、漏れた一部パスワードを“平文で”保存していた模様",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T11:42:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.ryuzee.com/contents/blog/14629",
-  "title": "【資料公開】コードを書くAI、アーキテクチャーを決める組織",
-  "summary": "みなさんこんにちは。@ryuzeeです。 2026年11月27日に開催されたアーキテクチャConference 2026で、「コードを書くAI、アーキテクチャーを決める組織」というテーマで登壇したので、資料を公開します（同じテーマでの社内講演依頼もお気軽にどうぞ！）。 AIがコードを書くのがあたりまえになって、コードを書くコストは...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T11:42:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFR2lZQjFSa0JVcmhNQmhUOHpXRDFaa19HRHhKUzJhSUJDNjZ4UEczVjNHdkZGaHUyWEZISkxUMXpsSUFfcG9PLW14U2dHdktEcnZXMHZWZzZIeXhKV042NEI1dXZkUlRn?oc=5",
-  "title": "進学時のPC、保護者の54.5％が「必要スペックだけ示して自由に選べる」選択肢を希望。学校に求めるPC購入選択肢を調査 - ニコニコニュース",
-  "summary": "進学時のPC、保護者の54.5％が「必要スペックだけ示して自由に選べる」選択肢を希望。学校に求めるPC購入選択肢を調査 ニコニコニュース",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-11-27T11:30:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/kazuneet/items/ed8974cde032212e97a4",
-  "title": "曖昧をなくす AI 専用の言語、AImy をつくったらてんで役に立たなかったでござる",
-  "summary": "AI 向けの言語があるんジャマイカ AI にコードを書かせることが増えてきましたね。 ところで、AI が書いているのは Python や Rust など、人間が読み書きするために作られた言語です。AI が書いて AI が読むなら、人間向けの読みやすさはいらないし、AI ...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T11:24:16+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1QRm1NNFp1TF9ldHZQb0YxT2Y4Z3lISllna3JTNUhIV3Jpa1k0alFnZmV5T29XNmt4SmdQZzJhMnpQZTA?oc=5",
-  "title": "澄/Winter Bouquet/かんてゐくの3組が出演決定！生配信番組「アワステ」第88回が開催 - エンタメラッシュ",
-  "summary": "澄/Winter Bouquet/かんてゐくの3組が出演決定！生配信番組「アワステ」第88回が開催 エンタメラッシュ",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T11:22:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://unaoya.github.io/lean-intro",
-  "title": "はじめての Lean",
-  "summary": "この教材の目的は、Lean のコードを書けるようになることではなく、証明が検査される仕組みを納得することである。 目標目標1 — Lean を読めるようになる。Lean のコードを読むとは、書かれた項の型を推測することである。そしてこの推測は機械的な手順で実行できる——だからコンピュータにも実行できる。実際に自分の手...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T11:19:18+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems",
-  "title": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-  "summary": "Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-hop latency budgets, async fanout tradeoffs, thread pool sizing, caching, and circuit breakers. Learn actionable strategies to eliminate tail-latency bottlenecks and establish performance-first engineering practices. By Saranya Vedagiri",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T11:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oYzZQVlNrX1VtYlpPcTZvbDdzNDJ6NlVwNXRYYVV4bHhQaWlGdEtQYnJTTWdkMDhSNTZZNDFzcHhINEFfaXAtczlBT200WWxVNnFpLUlGLXZUWEFDTGc?oc=5",
-  "title": "More than 200 AI SkillsFuture courses rolled out today, students get free AI tools subscription - The Straits Times",
-  "summary": "More than 200 AI SkillsFuture courses rolled out today, students get free AI tools subscription The Straits Times",
-  "source": "Google News: student pack",
-  "kind": "news",
-  "published": "2026-11-27T09:32:48+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lUTFlTUxLc0ZDamtxQ19RQ2xHeTNycnBXbVhKb05nUjdET3VFT3V2eVpGVUhBTU1jVzZXWXJVUmxqeFdtWVozeDQyMGQ?oc=5",
-  "title": "【学生は1年間無料＆最大70％オフ！】Googleドライブやフォトの容量不足もまとめて解消！有料AIプラン「Plus・Pro・Ultra」の料金と最新機能を徹底整理 - DXマガジン",
-  "summary": "【学生は1年間無料＆最大70％オフ！】Googleドライブやフォトの容量不足もまとめて解消！有料AIプラン「Plus・Pro・Ultra」の料金と最新機能を徹底整理 DXマガジン",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T09:32:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/pcuser/articles/2611/27/news083.html",
-  "title": "XYZA、何度も自由に描き替え可能なカラーE Ink搭載スマートキーホルダー",
-  "summary": "XYZAは11月27日、充電不要で利用可能な小型E Inkパネル内蔵スマートキーホルダー「6色E Inkスマートキーホルダー」を発表、Amazon.co.jpで予約販売を開始した。価格は3500円（税込み）。 200×200ピクセル表示対応の1.54型カラーE Inkパネルを備えたキーホルダーで、NFC対応スマートフォンをかざすことで画像に変更を行う...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T09:23:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://kai-you.net/article/97275",
-  "title": "Kizuna AI、春猿火ら9組がバーチャル空間に集結 VRChat音楽フェス「ESPERA」レポート",
-  "summary": "ソーシャルVRプラットフォーム「VRChat」で開催された音楽フェス「ESPERA -AdHoc Live Festival 2026-」のオフィシャルレポートが公開された。 「ESPERA」は、RIOT MUSICとカルチュア・エンタテインメントが共同企画したバーチャル音楽フェス。11月20日から22日までの3日間、VRChatを舞台に開催された。 最終日となる11...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T09:21:56+00:00",
-  "deadline": null
- },
- {
-  "url": "https://ikotaslabs.com/news/2026-11-27",
-  "title": "Linuxカーネルのバグ「TCPanic」を発見、TCP通信のみでホストが停止する脆弱性 | Ikotas Labs",
-  "summary": "研究・開発 Linuxカーネルのバグ「TCPanic」を発見、TCP通信のみでホストが停止する脆弱性Ikotas Labsは、TCP通信のみでホスト全体が停止する可能性のあるLinuxカーネルのバグを独自に発見しました。Linux 7.3.4にはこの問題の修正が含まれています。 概要 株式会社Ikotas Labsは、LinuxカーネルのTCP処理にあるバグを独...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T09:14:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://roboticoverlords.org/tinyhat",
-  "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
-  "summary": "Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a >= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4. One possible use is to buy a cheap x86 machine for younger members of a family, to completely brain wash inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present. At least a few people have found it fun so far, so I wanted",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T09:11:13+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/maskot1977/items/8f087ebd5eb037db60ea",
-  "title": "耳で聞く！ システム設計 視点の 行動経済学 13",
-  "summary": "user: ソース動画のタイトル、そしてこの動画の内容について教えてください。 Gemini: 動画のタイトルは 『日本の税制OSに潜む致命的なバグ : システム設計視点の行動経済学 Podcast 13』 （YouTubeチャンネル「PythonEc」）です。 この...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T09:01:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics",
-  "title": "Article: Engineering Reliable Telematics from Smartphone Sensors",
-  "summary": "Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectivity in a single device. But the convenience comes with a trade-off: device placement varies, sampling behavior is managed by the mobile platform, and measurements have different timing and coordinate semantics. This article explores a six-stage architecture to address these challenges. By Praveen Kumar Gopalakrishnan",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T09:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/84MT-K/items/2de7858664ced41ea62b",
-  "title": "【Linux/macOS】bashかzshがあれば使える、自動ログ取得ラッパーを作った",
-  "summary": "はじめに 皆さん、ログ取ってますか～? インフラエンジニアとして仕事をする時、全量ログを取るように求められる現場も多いと思います。 そしてそういった現場では、残念ながらおおむね手元端末はWindowsであり、TeratermやRLoginが使われているのではないでしょうか...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T08:50:37+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/maskot1977/items/ef84cb30925440ea8f3c",
-  "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 53",
-  "summary": "user: ソース動画のタイトル、そしてこの動画の内容について教えてください。 Gemini: ソース動画のタイトル 「手取りを削るステルス増税の罠 : Pythonで学ぶマクロ経済学入門 Podcast 53」（YouTubeチャンネル「PythonEc」） ...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T08:48:40+00:00",
-  "deadline": null
- },
- {
-  "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-  "title": "Claude sabotaging ML research tasks?",
-  "summary": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389 Comments URL: https://news.ycombinator.com/item?id=50664325 Points: 502 # Comments: 255",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-27T08:28:08+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByZTQ4OUQtczFDRGJGRURwVFRYSllxZjhPV1hFa2FUT3gwOFlKVjhzMXJrOWRQZm9CSmFCQmJta3BEV1k?oc=5",
-  "title": "授業でもボランティアでもない！ 日本工業大学の学生企画「シニア向けAI講座」が事業化、外部受注へ～ 川口信用金庫からの受注・埼玉県立大学との連携を実現 ～ - Digital PR Platform",
-  "summary": "授業でもボランティアでもない！ 日本工業大学の学生企画「シニア向けAI講座」が事業化、外部受注へ～ 川口信用金庫からの受注・埼玉県立大学との連携を実現 ～ Digital PR Platform",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T08:21:55+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOUC271FH0X21C26A1000000",
-  "title": "GMO熊谷氏「ハッカーを丸裸に」 サイバー攻撃の可視化サイト開設 - 日本経済新聞",
-  "summary": "GMOインターネットグループの熊谷正寿会長兼社長は27日までに日本経済新聞のオンライン取材に応じ、サイバー攻撃を可視化するサイトを同日開設した狙いについて「ハッカーを丸裸にする」と語った。独自の防御サービスを展開する考えも示した。GMOが開設したサイトでは攻撃者が侵入後に行った行動や、人工知能（AI）を使...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T08:16:56+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003518",
-  "title": "顧客情報を守るため、売上15％の自社ECを閉店 ドールメーカーが明かした「決断」の背景",
-  "summary": "ドールの製造・販売を手掛けるアゾンインターナショナル（神奈川県藤沢市）は11月6日、個人情報保護を理由に公式オンラインショップ「AZONET」の閉店を発表した。同サイトの会員は約8万人、全社売上高の約15％を占めるという。18年続けてきた自社ECを、なぜ手放すのか。同社の早園正社長と戦略企画室室長の難波いつみ氏...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T08:09:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.pimalaya.org/pimalaya-goes-stable",
-  "title": "Pimalaya goes stable",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T08:01:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xa3FERWRLSWZWZE1TZ0lkNXYzUWpSLXZMSWVvUFpYMUtPcTBvVlJONFFLeENLaEFSa1hvcUxaRFdDYWc4T2s3bWpTV0RXbDNLYmZ6V1FQRzh0bzFfc2c?oc=5",
-  "title": "【防災庁発足】卒業・卒園アルバムの「思い出を守る防災」へ。大規模災害時も子どもたちに思い出を。南海トラフ巨大地震などに備え、災害時の「デジタル卒業アルバム」無償提供に向けた事前申込受付を開始。 | 公募/コンテスト/コンペ情報なら「Koubo」 - Koubo",
-  "summary": "【防災庁発足】卒業・卒園アルバムの「思い出を守る防災」へ。大規模災害時も子どもたちに思い出を。南海トラフ巨大地震などに備え、災害時の「デジタル卒業アルバム」無償提供に向けた事前申込受付を開始。 | 公募/コンテスト/コンペ情報なら「Koubo」 Koubo",
-  "source": "Google News: 教育無償提供",
-  "kind": "news",
-  "published": "2026-11-27T07:47:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gihyo.jp/article/2026/11/daily-linux-261127",
-  "title": "AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出",
-  "summary": "NVIDIA所属のエンジニアで、LinuxカーネルのStableおよびLTSブランチの共同メンテナーでもあるSasha Levinは11月26日、2027年2月以降のリリースが予定されている「Linux 7.5」に向けて、AIエージェントに特定のカーネル開発作業を行わせるための手順をまとめた「Skills」に関連する一連のパッチをLinus Torvaldsに送る意向を示した。",
-  "source": "gihyo.jp",
-  "kind": "news",
-  "published": "2026-11-27T07:37:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji",
-  "title": "Company Culture = Slack Emoji ÷ sqrt(Headcount)",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T07:35:52+00:00",
-  "deadline": null
- },
- {
-  "url": "https://tech.kickflow.co.jp/entry/2026/11/27/154920",
-  "title": "Devin Bot に毎朝のパフォーマンス改善を任せてみた - kickflow Tech Blog",
-  "summary": "毎朝規則正しく巡回してくれる Devin こんにちは。エンジニアの芳賀です。 ループエンジニアリング、流行ってますね！ さて、2026年11月17日、Cognition が Devin の新機能「Devin Bots」を発表しました。 ひと言でいうと、タスク単位ではなく成果単位で Devin に仕事を任せる機能です。 ということで、発表を見て早速 B...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T07:33:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/maskot1977/items/30959d6ac44a2e3a0184",
-  "title": "「財源がない」が特定の政策にのみ向かう非対称——選択的財源幻想の行動経済学 : システム設計視点の行動経済学 (69)",
-  "summary": "user: 「システム設計視点の行動経済学」、第67回を始めましょう。その前に、まず前回の復習として、 「そう決まっている」は「そうあるべき」ではない——財源幻想の第三層防衛を解体する : システム設計視点の行動経済学 (68) https://qiita.com/mas...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T07:32:34+00:00",
-  "deadline": null
- },
- {
-  "url": "https://forest.watch.impress.co.jp/docs/news/2159782.html",
-  "title": "業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始",
-  "summary": "業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T07:28:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
-  "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
-  "summary": "アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T07:25:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://speakerdeck.com/anizozina/akitekucha-kanfarensu-2026-atomawashi-dekiru-sekkei-maedaoshi-subeki-sekkei",
-  "title": "後回しできる設計、 前倒しすべき設計。",
-  "summary": "Annual Pro sale · Save $30 Have presentations of your own? Share with private links, password protection, and more control over your work.",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T07:20:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.draketo.de/software/curb-ai-impact",
-  "title": "Curb impacts of AI on programming to maintain EU sovereignty",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-27T07:00:03+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window",
-  "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-  "summary": "Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Users can choose among several models, and Mistral agreed to zero data retention. Beta feedback is mixed. By Daniel Curtis",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-11-27T06:58:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html",
-  "title": "初期iPhoneは「携帯電話としてあり得ない」と思った ガングロギャルが教えてくれた“技術普及の絶対条件”",
-  "summary": "初期iPhoneは「携帯電話としてあり得ない」と思った ガングロギャルが教えてくれた“技術普及の絶対条件”：私とモバイルの25年（1/2 ページ） ITmedia Mobileの創刊から、2026年で25周年を迎えるとのこと。以前20周年企画で記事を執筆してから、もう5年もたっていたことに驚かされるが、これだけ長く継続しているのは編...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T06:42:21+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/kitao/items/21044c77a6abe10afd80",
-  "title": "【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます",
-  "summary": "広がるPyxelのコミュニティ Pyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。 おかげさまで、GitHubのスターも19,000まであと少し...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T06:25:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://lolipop.jp/info/news/8279",
-  "title": "「ロリポップ！レンタルサーバー」および関連サービスに対する不正アクセスによるお客様情報の漏えいについて - ロリポップ！レンタルサーバー",
-  "summary": "平素より「ロリポップ！レンタルサーバー」をご利用いただき、誠にありがとうございます。 このたび、「ロリポップ！レンタルサーバー」および一部の関連サービスにおいて、第三者による不正アクセスが確認され、お客様情報が漏えいしたことが判明いたしました。 お客様および関係者の皆様にご迷惑をおかけしております...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T06:15:17+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003517",
-  "title": "止まらないKARTE漏えい 契約終了後「削除されたはず」のデータ流出相次ぐ 「人的オペレーションと管理の不備」",
-  "summary": "プレイドのCXプラットフォーム「KARTE」が11月13日に不正アクセスを受け、大手から中小まで多数の企業の顧客情報が流出した問題で、すでにKARTEの契約を終了していた企業の顧客情報も漏えいしたとの発表が相次いでいる。 11月26日、LCCのPeach Aviationと、ファンケル傘下の化粧品メーカー・アテニアがそれぞれ、契約終...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T06:13:26+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/Exastro-community/items/e96452d6ab248958a987",
-  "title": "ExastroをDocker Composeでインストールし、初期設定まで進める手順",
-  "summary": "本記事について 対象読者は、Linux 環境で Exastro を試したいインフラエンジニアです。 前提知識として、Linux のコマンド操作と、Docker の基本（コンテナやイメージ）を知っていることを想定しています。 動作を確認したバージョンは、Exastro I...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T06:00:27+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05c3dVMmpGOHNlWlYxaGZHWTZUbXhBeTdoR3ZxR3NlM05ocE80dXljTUtTbTlWUlhzdGtsRHBPUE9mT3FyY2ZKQl8yb0R4VXViVkpDZXpXTHQ?oc=5",
-  "title": "Top Whoop Promo Codes: 20% Off This November 2026 - WIRED",
-  "summary": "Top Whoop Promo Codes: 20% Off This November 2026 WIRED",
-  "source": "Google News: student free plan",
-  "kind": "news",
-  "published": "2026-11-27T06:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/news/2159894.html",
-  "title": "DeNA、相づちを聞き逃さない日本語音声認識モデル3種を無償公開",
-  "summary": "DeNA、相づちを聞き逃さない日本語音声認識モデル3種を無償公開",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T05:41:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jd2VLWTJHUVV1NUJFb0l3TnpQODFWTWMtQTItT19MWmlpcUwyUi1oLUxVb19sbzVOR04zMDRYdmFBOEdELTNZTHVPajBRZw?oc=5",
-  "title": "AIの分析結果で人を動かす「問い・判断・伝え方」のコツとは、TECH PLAYが12月9日に無料オンラインイベント開催|ProductZine - CodeZine",
-  "summary": "AIの分析結果で人を動かす「問い・判断・伝え方」のコツとは、TECH PLAYが12月9日に無料オンラインイベント開催|ProductZine CodeZine",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T05:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gihyo.jp/article/2026/11/dena-speech-recognition-models",
-  "title": "DeNA、音声対話向けの日本語音声認識3モデルを公開 ―追加学習で相づちの取りこぼしや雑音でのハルシネーションを低減",
-  "summary": "DeNAは2026年11月26日、音声対話向けに追加学習した日本語の音声認識（ASR）3モデルをHugging Face上に公開した。",
-  "source": "gihyo.jp",
-  "kind": "news",
-  "published": "2026-11-27T05:03:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://tech.dentsusoken.com/entry/2026/11/27/133501",
-  "title": "さくさく作れる毎日を支える、AI 時代の開発環境 — 隔離・コンテキスト・ガードレール・検証の整理 - [はてなCMS] 電通総研 テックブログ",
-  "summary": "はじめに 1. どこで動かすか：隔離基盤 外部入力と並列実行が前提を変える ホスト端末から切り離す（microVM 隔離と最小露出） 認証情報を中に置かない（プロキシ注入と署名専用の鍵委譲） 外向き通信と取得元を絞る（Egress 制御と権限の分離） 作業空間どうしを分け切る（worktree 単位の DB・動的ポート・後始末） 2....",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T05:00:35+00:00",
-  "deadline": null
- },
- {
-  "url": "https://motemen.hatenablog.com/entry/2026/11/scribe-loop",
-  "title": "理解と集中を手放さないため、紙とペンを使ってAIと対話する - 詩と創作・思索のひろば",
-  "summary": "AIが大量の文章でわたしたちを責めさいなみ、支配しようとする現代において、人間たちは、AIに要点をまとめさせたり美麗な図を描かせたりインタラクティブなアーティファクトを作成させたりすることで理解をあきらめないよう抵抗を続けています。自分もそれに与するものですが、そのためにときどき、紙に印刷してそれを...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T04:54:48+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
-  "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
-  "summary": "Google の『Site Reliability Engineering』第2版に、「Safety Engineering for SRE with STPA and CAST」という章が加わりました。STAMP/STPA はシステム安全工学から生まれた考え方と分析手法で、Google では2021年に社内研修が始まり、2025年の SREcon では Google Maps への適用事例も紹介されています（STPA: Teaching a New Way to Prevent Outages at Google）。こうした流れと、STPA を SRE の実務にどう使うかは、STAMP...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T04:40:24+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261127-dna-polycube-like-minecraft",
-  "title": "DNAで『マインクラフト』のように立体構造を構築する技術が登場、合計400個のDNAブロックでナノサイズの複雑な構造の形成に成功",
-  "summary": "アリゾナ州立大学などの研究チームが、DNAでできた立方体をブロックのように組み合わせ、複雑な極小立体構造を作り出す技術を開発しました。ゲーム『マインクラフト』のように立方体の組み合わせでさまざまな形状を表現できる技術で、ナノロボットや3次元電子回路の製造への応用が期待されています。研究成果は2026年11...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T03:48:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ROHZfdXFFMnVfN2pvTWtBanc0LTVoRld4WEowUnN4TnpocS00WmZITlBlSjlIb3RhYlpOWkltQjZ2X1RGV0xpa2tyQ2EwQk5FNmVHMm5jYmZidkNPdVhCOUlwci1PRDlmbHc?oc=5",
-  "title": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します - PR TIMES",
-  "summary": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します PR TIMES",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T03:27:10+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2aUoweW9aSlBzS0llbEEwUG1WQTFDWGpUUjExemc3Vy1rMGxQZllpWjRSR0hZNnZBQzFETFJlU0lpREhZWFE0SC1sTEFUajNqbmZUemk2RmR4OEZNUzA0cXBIQzBZbURWVGNRa0NENTlmdw?oc=5",
-  "title": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します - Infoseek",
-  "summary": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します Infoseek",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-11-27T03:27:10+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNcEhBNmhQOUdiQ2lwOEZ5Y1l4STRmeV9JZ1ctSktzSnc1MmZPTGZSM0NKVVlacHBqN0pvMlJxRXdrU2MtcVVCYkJqSEVHNEJCcUV3RjVxcGdaTF84WkotNWJB?oc=5",
-  "title": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します - ライブドアニュース",
-  "summary": "焚き火やボードゲームを囲んで語り合う冬の学生旅行。COMORIVERで5大特典付きのお得な「学割プラン」を販売します ライブドアニュース",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-11-27T03:27:10+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003503",
-  "title": "サブスクの「お試し→自動更新」は客を逃していた？ 新規購読者数は「お試し→自動解約」比23％減 140万人で実験",
-  "summary": "2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T03:22:23+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-  "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-  "summary": "GitHub ActionsではGITHUB_TOKENで権限が足りない場合、PAT（Personal Access Token）やGitHub App Token（Installation Access Token）を使います。PATに比べるとGitHub App Tokenはだいぶマシですが、Private Keyの管理が課題になります。そこで GATES というソフトウェアを作ってみたので紹介します。 GitHub App Tokenをワークフロー内で直接生成するには、GitHub AppのPrivate Keyをワークフローへ渡すのが一般的です。actions/create-gi...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T02:51:13+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-  "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
-  "summary": "Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T02:47:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/kiri0728/articles/c8d5f349b047dd",
-  "title": "止められないDBをAWS DMSで移行してハマったこと（RDS for Oracle）",
-  "summary": "RDS for Oracle（約150GB）を、DMSのフルロード＋CDCで旧AWS環境から新AWS環境へ移行し、停止時間は約10分に抑えられた CDCで差分が同期されなかった原因は、移行元RDSでサプリメンタルロギングとアーカイブログ保持が未設定だったこと。RDSでは rdsadmin のプロシージャで設定する 接続テストのORA-12545は、IPアドレスを直接指定して名前解決の問題だと切り分けた。原因はホスト名のタイプミスだった 今なら、移行前のチェックリスト、ストレージの空き容量の監視、接続先を手入力しない仕組みで防ぐ 以前、AWS DMSを使ってRDS for Oracleを旧...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T02:37:34+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/knowledgework/articles/12a80d8cd4b21f",
-  "title": "日本語のFull-duplex音声対話モデルを実際に動かしてみた話",
-  "summary": "この記事でわかること 日本語Full-duplex音声対話モデル「J-Moshi-ext」のMLX変換版を、Apple Silicon搭載Macでローカル実行する方法 実際に13回の日本語対話を行って観察した相槌、割り込み、発話タイミングなどの挙動 約4分付近で発話内容が崩れる現象と、コンテキスト長との関係についての考察 音声対話では、何を答えるかに加えて「いつ話すか」が重要です。人間同士の会話では、相手の話の途中で相槌を打ったり、割り込んで質問したりすることがあります。こうしたやり取りを実現するための技術として、Full-duplex（全二重）音声対話が注目されています。 実際の研究動...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T02:27:39+00:00",
-  "deadline": null
- },
- {
-  "url": "https://golden-lucky.hatenablog.com/entry/2026/11/27/111643",
-  "title": "2026年に刊行されてよかったなと思うコンピューター技術書 - golden-luckyの日記",
-  "summary": "コンピューター技術書の市況は2026年に入ったころから冷え込みに拍車がかかっているように感じてます。AIチャットで答えらしきものが得られるのでリファレンスの需要は激減したし、ノウハウ集っぽい本も不要になりました。自分でコードを読み書きしなくてもエージェントでとりあえずアプリが生成されるので、プログラミ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T02:26:32+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1obmw1NDlEaTBLMmhZVWt6eGxscE92Rk5URGd0UjFiUm9EN2trWEJVaU1wSXRkby1PWUgxd1NMSUlBZ1pFV0RvYjlJc21kUWJzNkF1NEg0V2Iwc3RKcGFyOWJsZ1RkLWZT?oc=5",
-  "title": "【AI推薦企業ランキング2026】就職・転職の相談でChatGPTが紹介する企業を24業界で可視化。採用AIO支援の株 - ニコニコニュース",
-  "summary": "【AI推薦企業ランキング2026】就職・転職の相談でChatGPTが紹介する企業を24業界で可視化。採用AIO支援の株 ニコニコニュース",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T02:21:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-  "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-  "summary": "ポート開放なしで、外からアクセスできる自宅ファイルサーバーを構築したので、構成をご紹介します。 この記事は、こんな人に向けています。 外部から接続できる自宅サーバーをなるべく安く構築したいが、ポート開放や認証まわりが不安な人 PC が余っていた 外から接続できるファイルサーバーが欲しかった せっかくなら認証周り（Auth0）も触ってみたかった ※ 記事執筆時点での価格 外から入る経路を作る主な手段を比べると、次のようになります。 一番の理由は Auth0 に触れてみたかった からです。 今回は個人で利用するファイルサーバーのため、Auth0 は必須ではありません。Access はログイン...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T02:09:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://speakerdeck.com/kawasy/isucon2026-statemachine-replication-for-multi-region-in-memory-data-store-maruchi-rijon-kousei-niokeru-deta-no-in-memorika-e46becf2-a792-4df7-b614-7d36bae5e42e",
-  "title": "ISUCON2026 マルチリージョン構成におけるデータのインメモリ化 #isucon_namalog",
-  "summary": "2027-11-26 に開催したイベント、「ISUCON2026 優勝AIエージェント、8時間分の生ログを眺める会 sponsored by HERP」で投影した資料です。 ステートマシン・レプリケーションという手法を紹介し、AIエージェントがin-memory化のために書いたコードの設計を解説し…",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-11-27T01:52:22+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
-  "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
-  "summary": "こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェントに「任意のURLからファイルを取ってきて読む」能力を持たせるのは、セキュリティの観点ではかなり危ない行為です。 この記事は、あるAIエージェントのアプリケーションに、Webからファイルを取得する機能を足したときに考えたことをまとめたもので...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-11-27T01:48:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202611/27",
-  "title": "Ubuntu Core Desktopの計画、Ubuntu 27.04（tenacious）の開発：“warty-launcher”",
-  "summary": "Ubuntu Summit 26.10のキーノートで、Ubuntu Core Desktopの今後についての説明されました。直近の目標として「28.04 LTSでの正式リリース」が目標とされています。",
-  "source": "gihyo.jp",
-  "kind": "news",
-  "published": "2026-11-27T01:33:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92dHF4ZlRmdlBmOXE1TEpGN0dISTdrRHFGdUswNkFnV1lnYnJfUk10aXZ3elVINkVlNUpvazZYUWxObmRRX29peGxNOGZjSTBIeFpjQVEzZHc5MUg3dS1NSHRKam1zamc5SVE?oc=5",
-  "title": "東京大学 松尾・岩澤研究室、AI×ビジネスを体系的に学ぶ「AI Business Insights AI経営寄附講座 2027」を開講 - PR TIMES",
-  "summary": "東京大学 松尾・岩澤研究室、AI×ビジネスを体系的に学ぶ「AI Business Insights AI経営寄附講座 2027」を開講 PR TIMES",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-11-27T01:10:45+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e",
-  "title": "エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～",
-  "summary": "こんにちは。職業「戸倉彩」です。 技術コミュニティ の魅力は、多様な知識や経験、価値観を持つ人たちが出会い、互いに刺激を受けながら成長できることにあると感じています。一人ひとりの視点を尊重し、日々の気づきや新たな挑戦にも価値を見いだせる文化を育んでいきたい。そんな思いから、...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-11-27T00:22:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin",
-  "title": "Advent of Code 2026: ’Tis the Season to Code in Kotlin",
-  "summary": "December is almost here, and so is one of our favorite coding traditions! We’re excited to take part in Advent of Code once again and invite you to join us for another season of festive puzzles, clever Kotlin solutions, and friendly competition. Advent of Code is a great opportunity to learn something new and have […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-11-26T22:35:00+00:00",
-  "deadline": null
- },
- {
   "url": "https://azure.microsoft.com/ja-jp/pricing/offers/ms-azr-0170p",
   "title": "Azure for Students、学生はカード不要で100ドル分のクレジット",
   "summary": "18歳以上で学位を出す認定教育機関に在籍している学生は、クレジットカードなしで100ドル分のAzureクレジット（12カ月有効）と一部の無料サービスを使えます。大学メールで在籍を証明し、在学中は毎年更新できます。",
@@ -2179,348 +2531,6 @@
   "published": "2026-11-26T22:33:50.291320+00:00",
   "deadline": null,
   "checked": true
- },
- {
-  "url": "https://claude.com/ja/resources/articles/skills-over-mcp-tasks-and-more",
-  "title": "MCPでスキルも配布可能に、Skills over MCPがベータ公開",
-  "summary": "AnthropicがMCPサーバーからツール接続に加えてスキルも配れる「Skills over MCP」をパブリックベータとして公開し、TasksとElicitationは一般提供になりました。Claude Code v2.1.331以降で使えます。",
-  "source": "調査: Anthropic",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-  "title": "Google Workspace MCPサーバーと公式CLIが一般提供に",
-  "summary": "GoogleがGmailやDriveなど8サービス向けのWorkspace MCPサーバーと、公式CLI「gwscli」を一般提供しました。AIエージェントからWorkspaceを標準的な使用量の枠で操作できます。",
-  "source": "調査: Google Workspace Updates",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
-  "title": "OpenAI、行列乗算の指数ωは9/4とする論文とLean証明を公開",
-  "summary": "OpenAIは、自社のAIモデルが下限を示し、行列乗算の計算量指数ωがちょうど9/4であると証明したとする論文を公開しました。Leanで形式化した証明もGitHubに置いています。",
-  "source": "調査: OpenAI",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-  "title": "Anthropic、Claudeを使ってMessages APIをRustへ全面移植",
-  "summary": "AnthropicはClaudeを使ってMessages APIをPythonからRustへ書き直し、リクエストあたりのCPU使用量を約70%減らしました。大規模な移植をAIにやらせた手順と、その中で得た知見を解説しています。",
-  "source": "調査: Anthropic",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/11/aws-extenddb-1-0",
-  "title": "AWS、DynamoDB互換をローカルで動かすOSS「ExtendDB」1.0",
-  "summary": "AWSは、DynamoDB互換のデータベースを手元のマシンで動かせるオープンソースの「ExtendDB」をバージョン1.0にしました。ローカル開発やテストで使うことを想定しています。",
-  "source": "調査: AWS",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/google-gemma/gemma-skills",
-  "title": "Google、Gemma 4のファインチューニング用スキルを公開",
-  "summary": "Googleは、オープンモデルGemma 4のファインチューニング手順をまとめたドキュメントと、AIエージェントにチューニングを任せられるスキル集を公開しました。手元のデータでGemma 4を特化させやすくなります。",
-  "source": "調査: Google Gemma",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://cognition.com/blog/swe-2-1",
-  "title": "Cognition、Kimi K3ベースのコーディングモデルSWE-2.1",
-  "summary": "Devinを開発するCognitionが、Kimi K3をベースにしたコーディング特化モデル「SWE-2.1」を発表しました。",
-  "source": "調査: Cognition",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://hex.pm/blog/security-incident-on-hexpm",
-  "title": "Hex.pmに侵入、Elixirのパッケージ基盤でコマンド実行",
-  "summary": "Erlang/Elixirのパッケージレジストリhex.pmが11月23日にアカウント不要の脆弱性を突かれ、Webサーバー上でコマンドを実行されました。運営は修正済みとしていますが、ユーザーデータへのアクセスを否定できないため、パスワードと2要素認証の再設定を勧めています。",
-  "source": "調査: Hex.pm",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/AFK-surf/xnulinux",
-  "title": "xnulinux、Linux上でmacOSのGUI環境を丸ごと動かすOSS",
-  "summary": "macOSのカーネルXNUをLinuxのカーネルモジュールとして読み込み、arm64のLinux上でmacOSのGUIユーザーランド全体を動かすオープンソースプロジェクトです。",
-  "source": "調査: GitHub",
-  "kind": "news",
-  "published": "2026-11-26T22:33:50.291320+00:00",
-  "deadline": null
- },
- {
-  "url": "https://janlukas.blog/posts/ai-self-hosting",
-  "title": "AI made self-hosting fun again",
-  "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 23 # Comments: 13",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-26T21:47:45+00:00",
-  "deadline": null
- },
- {
-  "url": "https://applech2.com/archives/20261127-adobe-lightroom-support-iphone-duo.html",
-  "title": "Adobeの写真編集アプリ「Lightroom」がiPhone Duoをサポート。iPhone Duoを折り曲げるとLaptop PoseでノートPCのような写真編集が可能に。",
-  "summary": "Adobeの写真編集アプリ「Lightroom」がiPhone Duoをサポートしています。詳細は以下から。 Adobeは現地時2026年11月24日、iPhone向けにApp Storeで公開している写真・動画編集 […] The post Adobeの写真編集アプリ「Lightroom」がiPhone Duoをサポート。iPhone Duoを折り曲げるとLaptop PoseでノートPCのような写真編集が可能に。 first appeared on AAPL Ch. .",
-  "source": "RSS: AAPL Ch.",
-  "kind": "news",
-  "published": "2026-11-26T21:33:11+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/techplus/article/20261127-5416520",
-  "title": "400層超ではなく332層を選んだ理由、キオクシアが明かす次世代NANDの技術戦略",
-  "summary": "キオクシアは11月26日、3次元NAND型フラッシュメモリ「BiCS FLASH」の第10世代製品について、積層数を332層に抑えながら、400層以上を積層した場合と比較して1GB当たりのコストを10％以上削減し、電力効率を10％以上、メモリセルの信頼性を35％以上向上できるとの試算を明らかにした。AI需要の拡大を背景に、単純な高積層化ではなく、コスト、性能、電力効率、信頼性を総合的に最適化することで競争力の向上を目指すという。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:30:46+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/topic/special/2151734.html",
-  "title": "これからChatGPTを仕事で活用したい人がノートPCのローカルAIも気にすべき理由 ～初めてのAI PC選びでのポイントをdynabook XD5/ARで解説[Sponsored]",
-  "summary": "AIはチャットで使ったことはある。でも仕事で本格的に活用するところまでは、まだなんとなく踏み切れていない。そんな人は意外と多いのかもしれない。",
-  "source": "RSS: PC Watch",
-  "kind": "news",
-  "published": "2026-11-26T21:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://internet.watch.impress.co.jp/docs/news/2159715.html",
-  "title": "年間被害は最大3.2兆円と推計、ダークパターン対策協会がNDD認定などの取り組みを発表　約1年で3社が認定を取得、消費者庁の規制案や家電業界の対策も",
-  "summary": "一般社団法人ダークパターン対策協会は11月26日、消費者庁や業界団体、企業によるダークパターン対策を紹介する「ダークパターン被害防止に向けた官民の取り組み発表会」を開催した。",
-  "source": "RSS: INTERNET Watch",
-  "kind": "news",
-  "published": "2026-11-26T21:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://toyokeizai.net/articles/-/965804",
-  "title": "｢おれは施設には住まねぇぞ！｣ 夫の\"無神経な一言\"で義父が激昂→介護疲れの嫁が放った\"まさかの言葉\" | ライフ | 東洋経済オンライン",
-  "summary": "路地裏にひっそりと佇む、とあるBAR。 ここには、さまざまな事情を抱えた人がやってきます。今宵も介護で疲れ切った人が、重いため息と共にやってきました。全国で約690万人超──。これは、介護サービスの…",
-  "source": "RSS: 東洋経済オンライン",
-  "kind": "news",
-  "published": "2026-11-26T21:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/karisomeonna-4",
-  "title": "【漫画】かりそめ女～嘘もつき続ければホントになるよね?～ 第4回 「これアメリカだけの限定販売ですよ」奮発した新作バッグを小娘に見透かされ…悔しい!",
-  "summary": "DPNブックス「コミックなにとぞ」発の漫画『かりそめ女～嘘もつき続ければホントになるよね?～』(とらふぐ)より一部をご紹介します。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/news/2159765.html",
-  "title": "約3L筐体にGeForce RTX 5080搭載、「ROG NUC 16」にホワイトモデル",
-  "summary": "ASUSは、ゲーミングブランド「Republic of Gamers」より、ミニPC「ROG NUC 16」のホワイトモデルを11月27日に発売する。価格は2TBモデルが94万3,000円前後、1TBモデルが86万4,720円前後の見込み。",
-  "source": "RSS: PC Watch",
-  "kind": "news",
-  "published": "2026-11-26T21:29:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.engadget.com/2329256/backloggd-breach-november-2026-password-reset",
-  "title": "Backloggd urges users to change their passwords after a breach",
-  "summary": "If you use Backloggd, you might need to log in again and reset your password.",
-  "source": "RSS: Engadget - Technology News & Expert Reviews",
-  "kind": "news",
-  "published": "2026-11-26T21:26:47+00:00",
-  "deadline": null
- },
- {
-  "url": "https://amit.prasad.me/blog/ambiguous-errors",
-  "title": "Ambiguous Errors Are the Mind Killer",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-11-26T21:23:06+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.yahoo.co.jp/pickup/6604126?source=rss",
-  "title": "アメ横周辺の道に机 営業停止処分",
-  "summary": "",
-  "source": "RSS: Yahoo!News Main",
-  "kind": "news",
-  "published": "2026-11-26T21:20:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gori.me/sale/peripheral-sale/173129",
-  "title": "最上位M5 iPad Proがブラックフライデーに次々と降臨！描くならPencilとセットで、AppleCare+つきも",
-  "summary": "13インチiPad Pro（M5）の2TB・Nano-textureガラスが、Amazonブラックフライデーで13％オフ、約6.2万円引きになっている。Apple Pencil Proとのセットも13％オフ。iPad Air（M4）は1.3万円引き、Apple Pencil Proは24％オフで、選び方もまとめた。 The post 最上位M5 iPad Proがブラックフライデーに次々と降臨！描くならPencilとセットで、AppleCare+つきも first appeared on ゴリミー . 【もっと読む】",
-  "source": "RSS: ゴリミー",
-  "kind": "news",
-  "published": "2026-11-26T21:20:16+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.macrumors.com/2026/11/26/50-best-apple-black-friday-deals",
-  "title": "The 50+ Best Apple Black Friday Deals on AirPods, iPads, MacBooks, and More",
-  "summary": "Black Friday is finally here, and now is the best time of the year to shop online for great deals. This year we're tracking big discounts on popular Apple products like AirPods, iPad, Apple Watch, and much more. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running. Specifically, we're sharing all of the Apple products that currently have all-time low prices, or discounts that are at least very close to their record-low prices. Now that Black Friday is here, we expect t",
-  "source": "RSS: MacRumors: Mac News and Rumors - All Stories",
-  "kind": "news",
-  "published": "2026-11-26T21:19:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis",
-  "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-  "summary": "Article URL: https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/ Comments URL: https://news.ycombinator.com/item?id=50659918 Points: 19 # Comments: 4",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-26T21:16:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.yahoo.co.jp/pickup/6604125?source=rss",
-  "title": "沖縄県本島北部 線状降水帯が発生",
-  "summary": "",
-  "source": "RSS: Yahoo!News Main",
-  "kind": "news",
-  "published": "2026-11-26T21:15:22+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/calculation_quiz-8",
-  "title": "【脳トレ】AIに聞かずに解けるかな? 5秒で計算クイズ 第8回 【脳トレ】AIに聞かずに解けるかな? 5秒で計算クイズ",
-  "summary": "仕事や家事の合間、通勤中などのすきま時間に、頭をちょっと動かしてみませんか? 暗算で解ける計算クイズを、★1～★3の3段階で用意しました。まずは★1から気軽に挑戦して、全問正解を目指しましょう!",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:15:18+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.gizmodo.jp/article/sony-walkman-nw-wm1zm3",
-  "title": "スマホ全盛時代にソニーが発売する65万円超のウォークマン。どこがすごいの？",
-  "summary": "ソニーの新型ウォークマン「NW-WM1ZM3」が11月27日に発売。市場想定価格65万4500円のフラッグシップ機は、純度約99.99％の無酸素銅ボディなど妥協のない設計が魅力です。",
-  "source": "RSS: ギズモード・ジャパン",
-  "kind": "news",
-  "published": "2026-11-26T21:15:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2159706.html",
-  "title": "【やじうまミニレビュー】工具のマキタバッテリがPCの電源に!? 最大100Wの純正アダプタを使ってみた",
-  "summary": "",
-  "source": "RSS: PC Watch",
-  "kind": "news",
-  "published": "2026-11-26T21:13:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nikkei.com/article/DGXZQOFL2701J0X21C26A1000000",
-  "title": "日経平均先物、大取の夜間取引で上昇　540円高の5万7890円",
-  "summary": "",
-  "source": "RSS: 日経新聞 速報",
-  "kind": "news",
-  "published": "2026-11-26T21:12:22+00:00",
-  "deadline": null
- },
- {
-  "url": "https://9to5mac.com/2026/11/26/report-apple-accounted-for-57-of-us-smartphone-shipments-in-q3",
-  "title": "Report: Apple accounted for 57% of US smartphone shipments in Q3",
-  "summary": "Apple’s share of US smartphone shipments jumped from 50% to 57% year over year last quarter, with the company being the only major smartphone maker to buck the broader trend of declining shipments. Here are the details. more…",
-  "source": "RSS: 9to5Mac",
-  "kind": "news",
-  "published": "2026-11-26T21:09:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
-  "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-  "summary": "Article URL: https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/ Comments URL: https://news.ycombinator.com/item?id=50659841 Points: 89 # Comments: 13",
-  "source": "Hacker News",
-  "kind": "news",
-  "published": "2026-11-26T21:08:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVc2RDc5cUxxV01KdkdxbjdXclFYQU53TmgzRTktS2tuNG5FbHV6NFRPNzhHYUppVjQ0cGpZZlc2Umx6cElTSTVUdF90NHdLY3NfeWhpRHJnQlQxVUs3V1BPQmhBcHRjVU5mOTFtNEMwbW1XWkpManJEdWxKekpYeHBJcm9MRkIxckJyc05MRDEyXzhXdUdBZXRlUmxYMUdBaXZ5YmFQNmh2dGE2LUFjemhINNIBswFBVV95cUxQRVc2RDc5cUxxV01KdkdxbjdXclFYQU53TmgzRTktS2tuNG5FbHV6NFRPNzhHYUppVjQ0cGpZZlc2Umx6cElTSTVUdF90NHdLY3NfeWhpRHJnQlQxVUs3V1BPQmhBcHRjVU5mOTFtNEMwbW1XWkpManJEdWxKekpYeHBJcm9MRkIxckJyc05MRDEyXzhXdUdBZXRlUmxYMUdBaXZ5YmFQNmh2dGE2LUFjemhINA?oc=5",
-  "title": "DA temporarily bans poultry from Denmark - The Manila Times",
-  "summary": "DA temporarily bans poultry from Denmark The Manila Times",
-  "source": "Google News: student pack",
-  "kind": "news",
-  "published": "2026-11-26T21:07:15+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.yahoo.co.jp/pickup/6604124?source=rss",
-  "title": "ECB総裁にデコス氏 EU首脳が合意",
-  "summary": "",
-  "source": "RSS: Yahoo!News Main",
-  "kind": "news",
-  "published": "2026-11-26T21:06:20+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/mensetsu_yabai-76",
-  "title": "面接のリアル 第76回 【漫画】面接12戦負け無しの就活生が語る、独特すぎる“必勝法”とは?",
-  "summary": "就活の面接は、多くの学生にとってもっとも緊張し、戸惑いを抱きやすい場面です。文部科学省・厚生労働省・総務省が共同で行う「新規学卒就職者の離職状況」では、**新卒就職者の3年以内離職率は31.5％**にのぼり、入社後のミスマッチが依然として大きな課題であることが示されています。その背景には、面接の場で学生が自分の魅力を十分に伝えられない難しさや、企業側が求める人物像とのすれ違いなど、コミュニケーションの非対称性があります。面接は「正解を言う場」ではなく、「互いを理解し合う場」へと変わりつつありますが――。その転換期にいる学生たちは、なお多くの“見えない壁”に向き合っています。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:02:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://toyokeizai.net/articles/-/965805",
-  "title": "｢買うならトヨタ一択｣日本車好き40代男性が《中国のEV》を長時間ドライブ､運転後に口にした｢正直な感想｣ | ライフ | 東洋経済オンライン",
-  "summary": "日頃から日本ブランドへの信頼が厚い夫と中国BYDのEV｢ラッコ｣に試乗した筆者。夫からの感想とは？",
-  "source": "RSS: 東洋経済オンライン",
-  "kind": "news",
-  "published": "2026-11-26T21:01:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gazyekichi96.com/2026/11/27/im-so-jealous-of-people-overseas-the-pixel-11-512gb-is-on-sale-for-an-unbeatable-365",
-  "title": "海外が羨ましい。Pixel 11（512GB）が破格の365ドル！",
-  "summary": "政府はキャリアの料金を安くさせるためにガイドラインを何回も改正してきましたが、結果ユーザーとしては料金が安くなったメリットよりも、スマホの割引がなくなったデメリットの方が大きかったのかなと思います。 今回Android Policeによると Google Pixel 11 が破格の値段で販売されていると報告しているのでまとめたいと思います。 アメリカが羨ましい。 今回の情報によるとアメリカにおいてGoogle Pixel 11が驚異的な価格設定になっていると指摘しており、まとめると以下のようになります。 項目 セール内容・条件詳細（米国 Mint Mobile ホリデーセール） 1. セール価格の内訳（端末＋1年分無制限プラン） 対象機種 ＆ 料金内訳 端末本体価格： Google Pixel 11（512GBモデル）がわずか $365 通信プラン料金： Mint Mobile 無制限プラン（通話・SMS・データ無制限）1年分が $180 合計支払額： 端末＋1年分の通信費込みで 総額 $545（＋税・手数料）。他店でSIMフリー版単体を買うよりも圧倒的に安価。 2. SIMロック解除条件・回線品質・購入時の注意点 利用条件 ＆ メリット・注意点 SIMロック解除： 購入から60日経過後にSIMロック解除が可能になり、他社キャリアでも自由に利用可能。 回線ネットワーク： Mint ",
-  "source": "RSS: │xPeria lEaker",
-  "kind": "news",
-  "published": "2026-11-26T21:00:20+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/techplus/article/20261127-5416825",
-  "title": "移動平均FIRフィルタを利用して、リチウム・イオン・バッテリの充電完了を判定する",
-  "summary": "本稿では、移動平均FIR (Finite Impulse Response:有限インパルス応答)フィルタを使用して、ノイズの影響を受けるアナログ信号の状態を検証する方法を紹介します。スライディングウィンドウを使用する従来の方法は、演算効率に優れています。ただ、直近のN－1個のサンプルを保存しなければならないので、ウィンドウが大きい場合には大量のメモリが必要になります。本稿で提案するのは、この制約に対処するための代替手法です。その手法では、過去のサンプルをすべて保存するのではなく、新たに入力されるサンプルの情報をフィルタ内部の状態に逐次反映します。本稿では、リチウム・イオン・バッテリ(以下、Li-ionバッテリ)用のチャージャのコントローラに、この手法を適用する例を示します。それにより、Li-ionバッテリの終端電流(充電が完了したか否かを判定するための電流値)の検証を実現します。この例を通して、メモリに対する要件の緩和と実装の簡素化が可能になることを実証します。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:00:20+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/20261127-5416658",
-  "title": "初めて孫ができたさんま、秘蔵ホームビデオ公開へ『誰も知らない明石家さんま 第12弾』",
-  "summary": "今年、初めて孫ができた明石家さんまの新たな一面が明らかに――日本テレビ系バラエティ特番『誰も知らない明石家さんま 第12弾』が、12月13日(19:00～21:54)に放送される。今回は、涙と爆笑の秘蔵ホームビデオを公開するほか、本人や関係者への綿密な取材をもとに制作する恒例の半生ドラマも放送。主人公のさんまを演じる俳優は後日発表される。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.mynavi.jp/article/20261127-5416544",
-  "title": "女性軽視発言が飛び交い…日本初の“セクハラ裁判”島崎遥香が熱演 「絶対勝てない」から劇的勝訴…985日間の闘いに迫る『金曜ミステリークラブ!!!』",
-  "summary": "1989年、日本初の“セクハラ裁判”に挑んだ女性がいた――きょう27日に放送される日本テレビのバラエティ番組『金曜ミステリークラブ!!!』(毎週金曜19:00～ ※関東地区ほか)の2時間スペシャルでは、「絶対に勝てない」と言われた裁判で劇的な勝訴をつかんだ女性の985日間に及ぶ闘いに迫る。",
-  "source": "RSS: マイナビニュース",
-  "kind": "news",
-  "published": "2026-11-26T21:00:00+00:00",
-  "deadline": null
  },
  {
   "url": "https://www.onshape.com/en/education/plans",
@@ -3019,16 +3029,6 @@
   "source": "Google News: 学生無料ツール",
   "kind": "deal",
   "published": "2026-10-26T13:30:41+00:00",
-  "deadline": null,
-  "checked": true
- },
- {
-  "url": "https://group.gmo/news/article/10171",
-  "title": "GMO天秤AI for UTokyo、東大生は40種以上のAIを在学中無料",
-  "summary": "東京大学発行のメールアドレスを持つ学生は、ChatGPT・Claude・Geminiなど有料モデルを含む40種以上のAIの比較利用、画像生成、Deep Researchを在学中（卒業時は卒業月末まで）無料で使えます。認証は東大発行メールアドレスで行い（専用ページか学生向けアプリTICから登録）、対象大学は東京大学のみです。",
-  "source": "調査: GMOインターネットグループ",
-  "kind": "deal",
-  "published": "2026-10-25T22:33:48.390119+00:00",
   "deadline": null,
   "checked": true
  },
