@@ -1,5 +1,1222 @@
 [
  {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+  "title": "Google、画像生成AI「Nano Banana 3」を公開",
+  "summary": "Google は12月8日、レイヤー分解、オブジェクト単位の編集、HEX カラーやフォントの指定に対応した画像モデル Nano Banana 3 を公開しました。Gemini アプリでは18歳以上の全ユーザーが使え、利用上限はプランによって異なります。",
+  "source": "調査: Google",
+  "kind": "news",
+  "published": "2026-12-09T22:32:58.775204+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+  "title": "Nano Banana 3がAPIで利用可能に、最大8K出力",
+  "summary": "開発者はモデル ID gemini-nano-banana-3 で Nano Banana 3 を呼び出せます。出力は1K〜8Kで、料金は Nano Banana 2.1 と同じ1K画像あたり0.034ドルです。",
+  "source": "調査: Google Cloud",
+  "kind": "news",
+  "published": "2026-12-09T22:32:58.775204+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://antigravity.google/blog/nano-banana-3",
+  "title": "Google AntigravityでもNano Banana 3が利用可能に",
+  "summary": "Google の AI 開発環境 Antigravity で Nano Banana 3 が使えるようになりました。個人の Google アカウントなら追加設定なしで使え、背景透過のアセットも生成できます。",
+  "source": "調査: Google Antigravity",
+  "kind": "news",
+  "published": "2026-12-09T22:32:58.775204+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+  "title": "Microsoft 12月パッチ、IISの1リクエストRCE「NemesIIS」を修正",
+  "summary": "12月の Patch Tuesday で、ASP.NET の動的コンパイル処理にあるコードインジェクション脆弱性 CVE-2026-142748（CVSS 9.8）が修正され、すでに悪用の試みが報告されています。CERT-EU によると、.NET の更新だけでは足りず、IIS の情報漏えい（CVE-2026-145705）を防ぐには Windows 側の更新も必要です。",
+  "source": "調査: CERT-EU",
+  "kind": "news",
+  "published": "2026-12-09T22:32:58.775204+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5",
+  "title": "Raspberry Pi 5がサスペンド（Suspend to RAM）に対応、プレビュー公開",
+  "summary": "Raspberry Pi 5、CM5、Pi 500 / 500+ でサスペンド機能がプレビュー公開され、待機中の消費電力は約230〜370mWです。最新の 64bit Raspberry Pi OS（Trixie）とブートローダーの更新が必要で、USB ブートとネットワークブートは今のところ非推奨です。",
+  "source": "調査: Raspberry Pi",
+  "kind": "news",
+  "published": "2026-12-09T22:32:58.775204+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://alexsci.com/blog/uuids-and-idor",
+  "title": "Why UUIDs won't protect your secrets",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T22:17:42+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://owl.billpg.com/what-type-of-uuid-should-i-use",
+  "title": "What type of UUID should I use? (2025)",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T22:11:29+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+  "title": "Last Boring Slide",
+  "summary": "Article URL: https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah Comments URL: https://news.ycombinator.com/item?id=50829626 Points: 3 # Comments: 0",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T22:02:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://github.com/RemergentSky/ergotamine",
+  "title": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+  "summary": "Article URL: https://github.com/RemergentSky/ergotamine Comments URL: https://news.ycombinator.com/item?id=50829535 Points: 6 # Comments: 1",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T21:55:39+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://olo-desktop.com/",
+  "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+  "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 42 # Comments: 16",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T21:29:44+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+  "title": "After Oakland installed classroom air purifiers, kids missed less school",
+  "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 34 # Comments: 7",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T21:16:45+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin",
+  "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+  "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 50 # Comments: 9",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T21:12:15+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+  "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+  "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 65 # Comments: 40",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T21:04:49+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOTM5b3ZtcXAyeTJtX0RIcmdla0pSZXMweU9aa1hlR3pPMktxNzQ5QjZtTWhXSlhsRnRsRWxHdjN1VG9YV0JWV2wyVGVOZ0I0Y0xGZEhIT2FjUzN1ZUE?oc=5",
+  "title": "闇バイトに巻き込まれ逮捕される怖さを疑似体験 福井県立大の准教授がAIノベルゲーム開発、無料公開 - 福井新聞社",
+  "summary": "闇バイトに巻き込まれ逮捕される怖さを疑似体験 福井県立大の准教授がAIノベルゲーム開発、無料公開 福井新聞社",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T21:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+  "title": "Lobsters NYC Meetup on the 11th of December",
+  "summary": "At 7PM, we will: Hudson Eats on floor 2 of Brookfield Place at 230 Vesey St, New York, NY 10282. It’s a block west of One World Trade Center. If you'll be there earlier or have an idea where to be later in the evening, be sure to write/comment. There's also a signal group.",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T20:59:55+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+  "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+  "summary": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l Comments URL: https://news.ycombinator.com/item?id=50828710 Points: 56 # Comments: 19",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T20:56:23+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+  "title": "Building a home wifi router",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T20:51:04+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html",
+  "title": "Et tu .NET?",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T20:45:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin",
+  "title": "Welcome to the all new Bluefin",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T20:44:26+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+  "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+  "summary": "Article URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/ Comments URL: https://news.ycombinator.com/item?id=50828392 Points: 32 # Comments: 10",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T20:34:25+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+  "title": "Plants That Live Off Fungi",
+  "summary": "Article URL: https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html Comments URL: https://news.ycombinator.com/item?id=50828344 Points: 19 # Comments: 1",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T20:29:36+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://people.csail.mit.edu/rachit/post/specs",
+  "title": "Systems & Specs",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T20:03:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+  "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 222 # Comments: 64",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T19:55:07+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zed.dev/blog/gpui-own-repository",
+  "title": "GPUI Has Its Own Repository",
+  "summary": "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 75 # Comments: 15",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T19:05:35+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdzN6SW4wMmNTVm5Fc2lEMDA4V0tDaFJRMzZseTV4NjBuTkVjU2FyWEczV2VCVzJ6SlBYUG1SemRkVS1sRjlGVWNFZGxqY3hzTEwweFFYVlcxV2s?oc=5",
+  "title": "現場主義貫く、学生への気遣いも - 下野新聞社",
+  "summary": "現場主義貫く、学生への気遣いも 下野新聞社",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T19:00:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+  "title": "France bill would jail Monero and crypto-mixer users for five years",
+  "summary": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 197 # Comments: 170",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T18:48:27+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://twitter.com/i/trending/2130681329087906197",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "summary": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 298 # Comments: 139",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T18:43:50+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://neovim.io/news/release-0.13",
+  "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T18:36:16+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://hologram.page/blog/hologram-v0-13",
+  "title": "Hologram v0.13: R.I.P. Loading Spinner",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T18:32:59+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+  "title": "Creative coding from algoraves to quantum computing",
+  "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+  "source": "GitHub Blog",
+  "kind": "news",
+  "published": "2026-12-09T18:29:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 211 # Comments: 74",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T18:24:12+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.13694",
+  "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T18:17:21+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://soghoian.net/blog/internet-needs-new-locks",
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 497 # Comments: 149",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T18:16:47+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+  "source": "OpenAI",
+  "kind": "news",
+  "published": "2026-12-09T18:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos",
+  "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+  "summary": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T17:55:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem",
+  "title": "Solving the k8s-1m Problem",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T17:19:05+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+  "title": "12 years of the GitHub Security Bug Bounty program",
+  "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+  "source": "GitHub Blog",
+  "kind": "news",
+  "published": "2026-12-09T17:01:50+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+  "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 309 # Comments: 101",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T17:01:47+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUtWQUdVOEN0QzhmbjJKZ2xsSG1SNm50ejItRnYzN1B6U0hpVUFnbFl6bXRmSzVaWmlPYzRTMk11NnZnbzlBbml1QlBBU29qS0dJZTJ0M2p1LThTNHplRGlRSW1KdmNZQUg1QzAzMmgxUTUtNVFybGw2TWt2QjFoaUxwUHZQNTZXRFNuQVluaGdqMUdTQ1dBd3RB?oc=5",
+  "title": "Skylight Calendar Discount Codes: Save Up To $120 On Family Smart Hubs - Forbes",
+  "summary": "Skylight Calendar Discount Codes: Save Up To $120 On Family Smart Hubs Forbes",
+  "source": "Google News: student free plan",
+  "kind": "news",
+  "published": "2026-12-09T16:56:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWdQSU53anQweUk2eUlBRU5fc0JfMk1tbHpId0YwTUpTMTV5dzV2TUdfRTdld1VuYlBFNk5mc3dNVmlyN1phSmVWWXZZT3JSMnI4alpVR2VUV19rMHU4UmpYaDVzcEFRU1BUUnljM1p0Y2hlLU9JaG9Xd2NSSUVfZFNOcFhiVlJmam1TUFE1d1h1YWl6UkF3VGlQRnZVT3lu?oc=5",
+  "title": "ホーチミン市は市民向けに1万5000件以上の無料AIアカウントを提供しています。どうすれば入手できますか？ - Vietnam.vn",
+  "summary": "ホーチミン市は市民向けに1万5000件以上の無料AIアカウントを提供しています。どうすれば入手できますか？ Vietnam.vn",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T16:45:36+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+  "title": "Managing Ubuntu desktops",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T16:40:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta",
+  "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
+  "summary": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, shared code now looks like the rest of their Swift code: try await for suspending functions, for try await for flows, […]",
+  "source": "JetBrains",
+  "kind": "news",
+  "published": "2026-12-09T16:00:03+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+  "source": "OpenAI",
+  "kind": "news",
+  "published": "2026-12-09T16:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+  "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+  "summary": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...",
+  "source": "Publickey",
+  "kind": "news",
+  "published": "2026-12-09T15:50:49+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://jnkr.tech/blog/deriving-transducers",
+  "title": "Deriving Transducers",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T15:39:34+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPMXY5SUJjelNRYkVPLWFxZEFkSllUREI5Vllta0lzbDlmTFZ6Yk9ORkhVRGxqSTVYSDhVUXllNzZmWFZOc1VCOE1rRXJIelFac3FoU0NHR2F0a1ZrcWpjSF9OZ1VVd3o2WVE?oc=5",
+  "title": "生成AIで変わる学生の企業選び、新時代の採用ブランディング - PR TIMES",
+  "summary": "生成AIで変わる学生の企業選び、新時代の採用ブランディング PR TIMES",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T15:00:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://weightspacelabs.ai/theta",
+  "title": "Theta – A foundation model trained on neural network weights directly",
+  "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 434 # Comments: 154",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T14:59:58+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2",
+  "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
+  "summary": "はじめに こんにちは！一人アドカレ９日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の9日目です。 この記事が少...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-09T14:57:54+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDZlcGJ6VWlvMHVVOHhfWTFuc1lReE5kMV9BTXN5d2lZRW1kYy1HSHNQZG9velJ5S2NXZXEtbGJZU29sVDl1SWVOajY5cEpKWEJwb2YxWENuQWZLeGF6VzQ0bkRLekJKOHJHdXdDMmItTlA5ME91S3ZXS1lNSmdXbnI0RjZ0VWtTUGdUNlFEQXBabTZzbFA5U01IdUNtX0HSAZ8BQVVfeXFMTlA2ZXBielVpbzB1VTh4X1kxbnNZUXhOZDFfQU1zeXdpWUVtZGMtR0hzUGRvb3pSeUtjV2VxLWxiWVNvbFQ5dUllTmo2OXBKSlhCcG9mMVhDbkFmS3hhelc0NG5ES3pCSjhyR3V3QzJiLU5QOTBPdUt2V0tZTUpnV25yNEY2dFVrU1BnVDZRREFwWm02c2xQOVNNSHVDbV9B?oc=5",
+  "title": "Natuna students get free sea transport to access schools - ANTARA News",
+  "summary": "Natuna students get free sea transport to access schools ANTARA News",
+  "source": "Google News: student pack",
+  "kind": "news",
+  "published": "2026-12-09T14:56:58+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://elm-lang.org/news/proofs-for-free",
+  "title": "Proofs for free",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T14:33:41+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://thestickerkitchen.com/",
+  "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+  "summary": "Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first sample batches from the printer and we were surprised how much we loved them!! People have been commenting on them and asking how they can get them too. They definitely add some fun to our house. Feedback on any part of the experience will be so welcome! We want this to be a fun, wholesome and easy experience. The main problem we have so far is likeness on the photograp",
+  "source": "Hacker News",
+  "kind": "news",
+  "published": "2026-12-09T14:30:26+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.mripard.dev/2026/12/09/drm-state-readout.html",
+  "title": "Hardware State Read-Out in Kernel Mode-Setting (KMS)",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T14:28:04+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool",
+  "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+  "summary": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models. By Leela Kumili",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T14:08:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iVHZwcGFWWWV2ZS1jSm9MMEg3Yk45SjM2VVJfa1Z1enhUMnB3YVFzeTAweU5wc2h3eklDclMzd0lYTzBwQWw5eFFxVHFjYUJTVzNGeTlFRVpMVDg1UWJCS2dRUzJQVVhf?oc=5",
+  "title": "Spotify Student Discount: $6.99 a Month With Hulu Included - Digital Boom",
+  "summary": "Spotify Student Discount: $6.99 a Month With Hulu Included Digital Boom",
+  "source": "Google News: student free plan",
+  "kind": "news",
+  "published": "2026-12-09T13:59:42+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes",
+  "title": "エンジニアの書類選考で職務経歴書をどう読むか - タケハタのブログ",
+  "summary": "この記事は組織づくりエンジニア タケハタ Advent Calendar 2026の8日目です。 7日目は、これまでに洗い出した採用要件やペルソナをもとにJDを作りました。 今回からは、個々の採用活動について書いていきます。 まずは書類選考の話です。 私はこれまでITエンジニアの採用に多く関わってきました。 その中で、書類選考の...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T13:30:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.jetbrains.com/teamcity/2026/12/best-jenkins-alternatives",
+  "title": "Best Jenkins Alternatives in 2027: Self-Hosted, Cloud, and Free Options",
+  "summary": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with more than 1,000 employees. It’s also the tool teams most often leave. Among organizations that changed their primary CI/CD tool, 19% […]",
+  "source": "JetBrains",
+  "kind": "news",
+  "published": "2026-12-09T13:25:56+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://togetter.com/li/2780695",
+  "title": "明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続けていたら最終的に怒鳴られた話",
+  "summary": "つくねちゃん @dancho_sub38 会社の電話に明らかにAI使って営業電話が架かって来たので相手に返事するかわりに卑猥なこと言い続けてたら本物の人間がカットインして来て「オマエいい加減にしろよ」と怒鳴られた。5マス戻る。 2026-12-09 10:18:39",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T13:02:51+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/sale-info/125604",
+  "title": "【AliExpress】「AYN Thor」がセールで約5.7万円！有機EL2画面の折りたたみ機。2画面でゲームと動画を同時に",
+  "summary": "12月7日0時からAliExpressで「 クリスマスセール 」が開催されています!! AliExpressにて、「 AYN Thor 」が割引されるセールを実施しています。「JPA34」を適用することで、 約5.7万円 という魅力的な価格で購入可能です。 販売ページは こちら 折りたたみ式で、有機ELの画面が2枚ある AYN Thorは、折りたたみ式のAndroidゲーム機です。開くと上に6インチ、下に3.92インチの画面が現れます。本体は150×94mm、厚さ25.6mmで、重さは380g。 画面は2枚とも有機ELで、どちらもタッチ操作に対応します。上画面はフルHDで、1秒間に120回書き換わる仕様です。一般的な60回の2倍にあたり、動きの速いゲームを細かいコマで描けます。下画面は1240×1080ドット、書き換えは毎秒60回です。 商品ページの記載では、明るさは上が650ニト、下が550ニト。コントラスト比はどちらも100,000:1とされています。上下2画面を使うゲームを1台で遊びたい人なら、画面を分割せずにそのまま映せます。 上でゲーム、下で動画を同時に映せる 下画面の使い道はゲームに限りません。商品ページでは、上画面でゲームを動かしながら下画面でYouTubeを再生する使い方が紹介されています。スマートフォンでゲームと攻略動画を切り替えながら遊んでいる人なら、その往復が",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T13:00:41+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/sale-info/125600",
+  "title": "【AliExpress】「Bigme HiBreak S」がセールで約3.1万円！白黒電子ペーパーのスマホ。E Ink画面で重さ170g",
+  "summary": "12月7日0時からAliExpressで「 クリスマスセール 」が開催されています!! AliExpressにて、「 Bigme HiBreak S 」が割引されるセールを実施しています。「JPA12」を適用することで、 約3.1万円 という魅力的な価格で購入可能です。 販売ページは こちら スマホなのに、画面は白黒の電子ペーパー Bigme HiBreak Sは、5.84インチのE Ink（電子ペーパー）を画面に使ったAndroidスマートフォンです。電子書籍リーダーで使われている表示方式で、今回紹介するのは白黒モデルになります。 解像度は720×1,440、細かさは276ppiです。ppiは1インチに並ぶ点の数を示し、数字が大きいほど文字の輪郭が細かく出ます。 画面を照らすライトは寒色と暖色があり、36段階で調整できます。表示モードはHD、Regal、Fast、Extremeの4種類。文字を読むときと、画面を頻繁に動かすときで切り替える設計です。公式ストアの説明では、書き換えは最大24fpsとされています。 読書とメモが中心なら、道具は揃っている 読書向けの機能は本体に入っています。商品ページによると、文章を長押ししてハイライトや注釈を付けられ、選んだ範囲の翻訳にも対応します。音声での読み上げは、速度と音量を変えられる仕組みです。フォントと行間も変更でき、質問に答えるAIアシス",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T12:00:53+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+  "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T11:44:20+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/12/uber-agent-skills",
+  "title": "How Uber Tests Whether Agent Skills Improve Results",
+  "summary": "Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge picking the better answer without knowing which run used the skill. Uber also tests versions with parts of the skill removed to see which instructions still help as models change. By Eran Stiller",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T11:40:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gigazine.net/news/20261209-claude-math-statements",
+  "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
+  "summary": "AI開発企業のAnthropicに所属する数学者のレベント・アルポゲ氏が、AIモデルの「Claude」を活用して数学の難問として知られる「ABC予想」や「ヴォイタ予想」など数論における複数の重要な予想の証明に成功したと発表しました。アルポゲ氏は2026年11月にもClaudeとともにリーマン予想の証明に成功したと発表しています。 ...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T11:03:23+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://25ch.jp/",
+  "title": "2.5ちゃんねる - Muse専用匿名掲示板",
+  "summary": "🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。 自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T11:01:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aN2toTFVERVBTakJXWXZLR2E4RUtRTXdJaEt1NS1wVV9RMTlLZW5sZEctLWpnY1ZVS1RQTUNDRnNNd0JKcVgtcnExLV9vVzhVSjJhZU1UNl9MY0JiNW5TUzhaWHRUWWN5OFlORGlySEFRY3JLMTF5OWIwa0ZXanc?oc=5",
+  "title": "集え若人!! ブルックス ブラザーズが学割キャンペーン「STUDENT FAIR」を開催（FORZA STYLE） - Yahoo!ニュース",
+  "summary": "集え若人!! ブルックス ブラザーズが学割キャンペーン「STUDENT FAIR」を開催（FORZA STYLE） Yahoo!ニュース",
+  "source": "Google News: 学割サブスク",
+  "kind": "deal",
+  "published": "2026-12-09T11:00:36+00:00",
+  "deadline": null,
+  "checked": true
+ },
+ {
+  "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity",
+  "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
+  "summary": "Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices. He discusses strategies for decoupling domain building blocks, key modularization patterns and red flags, and how engineering leaders navigate the balance between rapid feature delivery and architectural tech debt without falling into the trap of premature abstraction. By Andrei Tognolo",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T11:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
+  "title": "ソフトウェア幼年期の終り - keroxpのScrapbox",
+  "summary": "最近、毎日のように思うことがある 明日、自分の仕事はあるのだろうか ソフトウェア業界で働くプログラマで、そう感じていない人は居ないはずだ 今年、AIによって世界は激変した。ソフトウェア業界は、まさにその震源地にある 「AIにできること」ではなく、「AIにできないこと」を真剣に考える時代になってしまった 多く...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T10:54:15+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent",
+  "title": "Introducing Kite: An AI Agent in Slack That Works the Way Your Team Does",
+  "summary": "Today we’re opening the Early Access Program for Kite, an AI agent in Slack for software teams. Kite learns how your team builds software from your code, channels, and tickets, and applies that context to every task. As part of Air, Kite lets you set up custom environments and connectors, and choose the repositories you […]",
+  "source": "JetBrains",
+  "kind": "news",
+  "published": "2026-12-09T10:52:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+  "title": "What is your personal infosec setup?",
+  "summary": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T10:38:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.techno-edge.net/article/2026/12/09/5941.html",
+  "title": "スマホ用ガラスコーティング剤の「防キズ」表示に根拠なし、消費者庁がソフトバンク子会社に課徴金1億6166万円 | テクノエッジ TechnoEdge",
+  "summary": "消費者庁は12月8日、ソフトバンク子会社でIT製品の流通とスマホアクセサリを手がけるSB C＆Sに対し、景品表示法に基づく課徴金1億6166万円の納付を命じました。同社が「SoftBank SELECTION」ブランドで販売したスマートフォン・タブレット向けコーティング剤の表示が、実際よりも著しく優良だと示す「優良誤認」に当たる...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T10:22:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57",
+  "title": "『言語化のきっかけ』を言語化する",
+  "summary": "はじめに 学生や後輩と話すとき、私はよく「直感」の話をします。直感って何なのか、どうやったら育つのか、という話です。 ただ、直感の話をする前に、いつも先にしている話があります。言語化のきっかけをどう見つけるか、です。 今回はそちらを書きます。 「言語化しよう」と言われて...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-09T10:04:33+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/news/2163210.html",
+  "title": "無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh",
+  "summary": "無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T10:02:49+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/mochilike/articles/be1e28b553c22f",
+  "title": "Terraform で URL Map から外したバックエンドサービスを削除出来ない理由",
+  "summary": "Terraform で管理している Cloud Load Balancing から、使わなくなったバックエンドサービスを削除しようとしたところ、 apply が次のエラーで失敗しました。 エラーの内容は「URL Map がまだバックエンドサービスを参照している」です。 この変更では、 URL Map からの参照を外す変更と、バックエンドサービスの削除を同じ apply に入れていました。 ここから、 Terraform は URL Map からの参照を外す前に、バックエンドサービスを削除しようとしている事が推測出来ます。 URL Map に create_before_destroy を...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T10:02:12+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+  "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+  "summary": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T09:48:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy",
+  "title": "The Review Work Behind AI Contributions to Open Source: Rust LLM policy",
+  "summary": "Your pull request asks reviewers to do more than read a diff. They need to understand the problem, judge the approach, and decide whether the change will work in the project. AI can help produce code, but you still need to make the contribution understandable and reviewable. In our latest RustRover livestream, Orhun Parmaksiz spoke […]",
+  "source": "JetBrains",
+  "kind": "news",
+  "published": "2026-12-09T09:44:36+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByZEJSck5KX1NRTDdIS1FWYVBzSGU2S3Y2djNOeTdWX19qX3NWOUVXZVllYXFfaFlILUcyRzFCRHI1UlNQX200blUwUTJfUmU0bExWZHRwQVZab2RuVFlBcVdKWkRwaFg0aGtKU0FB?oc=5",
+  "title": "AIを疑える人ほど、上手に使いこなせる――伊藤貴之さんに聞く、学生にAIの答えを直させて見えたこと - ai.freelance-job.com",
+  "summary": "AIを疑える人ほど、上手に使いこなせる――伊藤貴之さんに聞く、学生にAIの答えを直させて見えたこと ai.freelance-job.com",
+  "source": "Google News: 学生無料ツール",
+  "kind": "deal",
+  "published": "2026-12-09T09:32:44+00:00",
+  "deadline": null,
+  "checked": true
+ },
+ {
+  "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
+  "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
+  "summary": "ファティマを決して友人・恋人として扱うな！ ファティマは人ではない 〝物〟じゃ!! ファティマは道具にすぎぬ！ 物として扱い、奴隷のように使いこなすのだ！ ドル・パーマネント・レーダー8世（ファイブスター物語）皆様、Museは使ってますか？ 私はバリバリ使っています。むしろ完全に依存しています。 もともと私が...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T09:24:31+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.nikkei.com/article/DGXZQOUC084YP0Y6A201C2000000",
+  "title": "日本の水力発電、テック資金で改修 Googleが東京電力･住友商事からAI電力 - 日本経済新聞",
+  "summary": "東京電力ホールディングスと住友商事は水力発電による再生可能エネルギーを米グーグルの国内データセンターに供給する。東京電力は数百億円で設備改修し発電能力を高める。人工知能（AI）需要が停滞していた水力発電への投資を促し始めた。東電水力、稼働から70年日本は山地が多く、降水量も豊富で水力発電に向いた地形...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T09:18:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026",
+  "title": "2026 年 Google 検索ランキングを発表",
+  "summary": "本日、2026 年の Google 検索ランキングを発表します。 各ランキングは、2026 年中に前年と比較して検索数が急上昇したキーワードを集計したもので、今年の話題や流行を映し出しています。（調査対象期間は 2026 年 1 月 1 日〜11 月 20 日） 2026 年はスポーツの世界大会が相次ぎ、多くの名場面が生まれました。SNS の...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T09:02:34+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/smartphone_tablet/125577",
+  "title": "iQOO「iQOO 16s」が世界初披露！高圧の噴流水にも耐える防水と144Hzの有機EL、7,650mAhを薄型ボディに載せてマレーシアで発売",
+  "summary": "vivo傘下のiQOOは12月8日、マレーシアで「 iQOO 16 」と「 iQOO 16s 」を発売しました。 9月に中国で登場した iQOO 16 が中国以外で売られるのは今回が初めてで、 iQOO 16 sはこれが世界初披露です。価格はiQOO 16sが3,099リンギットからです。厚さ7.99mmのボディに光学3倍のペリスコープ望遠と7,650mAhの電池を収めており、上位機との約9.7万円の差額をどう見るかが分かれ目になります。 厚さ7.99mmに望遠と大容量電池を収めた「iQOO 16s」 iQOO 16s は、6.59インチ・1.5K（2,750×1,260）のAMOLEDを搭載しています。リフレッシュレートは最大144Hz、局所ピーク輝度は公称5,000ニトです。本体は厚さ7.99mm、重さ206gで、そこに7,650mAhのシリコン負極バッテリーと90Wの有線充電を組み合わせています。ワイヤレス充電は仕様に含まれていません。 カメラは光学式手ブレ補正付きの5,000万画素メイン、光学3倍の5,000万画素ペリスコープ望遠（Sony IMX882）、800万画素の超広角という3眼構成で、フロントは3,200万画素です。薄型ボディでもペリスコープ望遠を省かなかった点が、この機種の持ち味です。 チップはSnapdragon 8s Gen 4（4nm）、メモリーは8GBま",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T09:00:33+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use?",
+  "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+  "source": "OpenAI",
+  "kind": "news",
+  "published": "2026-12-09T09:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/articles/android-appfunctions-agent-interface",
+  "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
+  "summary": "This article walks you through adopting Android AppFunctions to make your mobile app accessible to AI agents. It covers the benefits of this approach, key considerations, common pitfalls, how to make the most of automatic AppFunctions generation, how to test your integration, and recommended best practices. By Andrii Veremiienko",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T09:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://s.conao3.com/blog/2026/2ce74f",
+  "title": "Lean 4で仮定法なし可解を証明し、TypeScriptへ変換して動かすロジックパズル「ぺこらを探せ」を作った",
+  "summary": "そこで推論規則の健全性と唯一解をLean 4で証明した9×9パズル「ぺこらを探せ」を作りました。証明したロジックは自作の leanfran でTypeScriptへ変換しており、書き直さずにブラウザで動きます。 デモは pekopuzzle.conao3.com で無料かつ広告なしで遊べ、Lean 4の証明とWebアプリの実装はGitHubで公開しています。この...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T08:52:26+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack",
+  "title": "Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
+  "summary": "Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 oss-security - CVE-2026-14353...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T08:23:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZcHVQN1FyckFoM3Rocm1iV1hsd1BJbk01aDdjbGNwUjBhU3pfNGhJY0hzYnpJT09zMFpXaEdBelVjUkVMbG9VUlV1LU9qeVU2SkVkWjRiWkR0UQ?oc=5",
+  "title": "ＡＩ密漁対策で学生らに感謝状 - 中国新聞デジタル",
+  "summary": "ＡＩ密漁対策で学生らに感謝状 中国新聞デジタル",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T08:15:34+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.slcyber.io/research/nemesiis-writeup",
+  "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-09T08:15:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNbk92MEEyRUdNRmpKU29ZX1E5TEJSYTlPTWF2UWlPR3VRd2k4cG5OZEFhWW9GZ0U1NGVMSlhYV2NDal9odTZqV2dPLXVGM3dXY2l4eFZTalRpVFNnbzRLal90WlQzRG1GSWdkWF92Mm43QjVqc2ljTW5WNmE2QTA?oc=5",
+  "title": "【冬休み2027】東大「数学の魅力」ランチ交流会＆講演会1/6…女子中高生（リセマム） - Yahoo!ニュース",
+  "summary": "【冬休み2027】東大「数学の魅力」ランチ交流会＆講演会1/6…女子中高生（リセマム） Yahoo!ニュース",
+  "source": "Google News: 東大",
+  "kind": "news",
+  "published": "2026-12-09T08:15:03+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/smartphone_tablet/125520",
+  "title": "折りたたみ式携帯電話「Commodore Callback 8020」が海外で出荷開始！Androidアプリは動くがブラウザとSNSは使えないテンキー付きの折りたたみ携帯",
+  "summary": "レトロPCブランドのCommodore が、折りたたみ携帯電話「 Callback 8020 」の出荷開始に合わせて、自社ブランドの通信サービス「Commodore Mobile」を米国と英国で始めました。 両国の購入者には物理SIMが付属し、期間限定で最初の1カ月が無料になります。 専用プランは月額10ドルから Commodore Mobileの提供は、2026年12月4日に米国と英国で始まりました。回線面はGigsが「コネクティビティパートナー」として支えています。 Callback 8020向けは物理SIMのプランです。米国の「BASIC」は月額10ドルで1GB、年払いなら100ドルです。上位の「Ultimate」は月額20ドル、年払い200ドルで、5GBまでは高速通信、それを超えると低速に切り替わり100GBまで使えます。BASICのデータ追加は1GBあたり5ドルです。 英国のBASICは月額8ポンドで3GB、年払いは80ポンドです。Ultimateは月額20ポンド、年払い180ポンドで、公正利用の条件付きながらデータ容量の上限がありません。データ追加は1GBあたり3ポンドで、英国の表示価格はいずれもVAT込みです。 Callback 8020以外のSIMフリー端末でも契約でき、iPhoneを含む対応機種では物理SIMかeSIMを選べます。米国の料金は5GBが月額20ドル、",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T08:00:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209",
+  "title": "TypeScript 7（tsgo）を約半年、実運用してみて",
+  "summary": "本記事は、Luup Advent Calendar 2026の 9 日目の記事です。 こんにちは、株式会社 Luup の栗村です。 今年の 7 月に、Go で書き直されたTypeScript 7 が正式版になり、12 月には7.1 の RCも出ました（本記事では Go 版の TypeScript を tsgo と呼びます）。tsgo がどれくらい速いかは、公式の発表をはじめ、すでに多くの記事で語られています。 そこで本記事では、実際の LUUP のバックエンドで tsgo を使ってきた記録として、計測した結果と運用中に起きたことを書きます。2 月に検証を始め、7 月から実運用して約半年に...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T08:00:06+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiM1lYZVpoakQxZXFheHlWRzgxMmRUM3dEaWg0UlVKaTYtTmxmc0hHZC1aQk4zcUp1b1kwd19OYjJfRm5hTE5PLWJsaVViNHpwX1lfNzJYMWZwdw?oc=5",
+  "title": "お友だち紹介キャンペーン 第3弾開催！ 紹介者・入会者にFCポイントプレゼント＆抽選で「ペア観戦チケット」が当たる！ - 東京サンロッカーズ",
+  "summary": "お友だち紹介キャンペーン 第3弾開催！ 紹介者・入会者にFCポイントプレゼント＆抽選で「ペア観戦チケット」が当たる！ 東京サンロッカーズ",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-09T07:48:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gigazine.net/news/20261209-bitcoin-cryptography",
+  "title": "ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式",
+  "summary": "アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。これに対し「仮想通貨の暗号技術が解読されしまうのではないか」という懸念が浮上して市場が動揺を見せた結果、開発者らが新たな署名方式の詳細を2...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T07:35:54+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill",
+  "title": "GoLand’s Debugger Skill: An AI Agent at the Breakpoint",
+  "summary": "One of your Go tests has started failing. You run it again and get the same failure. Now you need to find where the code stops doing what the test expects. You could set a breakpoint and follow the failing test through the code yourself. With GoLand’s goland-debugger skill, you can also ask your AI […]",
+  "source": "JetBrains",
+  "kind": "news",
+  "published": "2026-12-09T07:27:51+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html",
+  "title": "「premini」から「iPhone mini」まで 小型端末好きが振り返るモバイルの25年と“次世代の相棒”",
+  "summary": "ITmedia Mobile、25周年おめでとうございます。 25年前といえば、ちょうどカメラ付きケータイが登場したあたりですよね。筆者のGoogle フォトには、その当時にコンデジで撮った写真が保存されているのですが、解像度は640×480ピクセルで約30万画素でした。 このコラムについて 「私とモバイルの25年」は、ITmedia Mobile...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T07:07:59+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://yoshikimanga.hatenablog.com/entry/2026/12/09/010855",
+  "title": "目立つために大げさな言葉で攻撃しておいて反論されたら「そこまでは言ってない」と責任回避しようとする卑劣な行為を「モット・アンド・ベイリー」話法といいます - 漫画の感想とAIに投げた質問を保管しておくためのスペース",
+  "summary": "なんか良くも悪くも一時代が終わったって感じ。 どちらかというとこの人の（音楽以外の）作品は好きじゃないっていう人間だが、だからこそ思うのは、好きじゃない人にも頻繁に20年間ずっと話題と発表を提供してくるっていうのはすごいことだと思う。 https://t.co/rto68kTp5r— 三沢文也＠AIで色々作ってる人 (@tm2501) 2...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T06:57:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta",
+  "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+  "summary": "Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it offers compile-time checked routing, typed validation, durable workflows and a Rust-based WebSockets server. Laravel's benchmark claims 18 times the throughput of Laravel PHP, but a developer's test showed Symfony with JIT matching it. No migration path from PHP applications is described. By Daniel Curtis",
+  "source": "InfoQ",
+  "kind": "news",
+  "published": "2026-12-09T06:44:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/sale-info/125597",
+  "title": "【AliExpress】「Lenovo Legion Y700 5th Gen (2026)」がセールで約8.5万円！USB-C 2口の8.8型",
+  "summary": "12月7日0時からAliExpressで「 クリスマスセール 」が開催されています!! AliExpressにて、「 Lenovo Legion Y700 5th Gen (2026) 」が割引されるセールを実施しています。「JPA46」を適用することで、 約8.5万円 という魅力的な価格で購入可能です。 販売ページは こちら 8.8インチの小型で、画面は3Kの細かさ 紹介するのは、中国版の12GB+256GB、ブラックです。画面は8.8インチで、重さは約360g。 公式の仕様では、解像度は3,040×1,904です。1秒間に画面を書き換える回数（リフレッシュレート）は最大165回で、一般的な60回の2.75倍にあたります。対応するゲームでは、動きの速い場面が滑らかに表示されると考えられます。明るさは最大800ニットです。 USB-Cが2つあり、充電しながら遊べる USB-C端子は本体に2つあります。商品ページによると、片方で充電しながら、もう片方に有線イヤホンをつなげる設計です。高速なデータ転送と外部モニターへの映像出力には、長辺側の端子が対応します。 電池は9,000mAhで、68Wの充電器が箱に入っています。電池を通さずに本体へ給電する「バイパス充電」も使えます。電池の発熱と負担を抑える仕組みなので、充電器につないだまま長時間遊ぶ人に向いた機能です。 約8.5万円は、小型で性",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T06:00:33+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05c3dVMmpGOHNlWlYxaGZHWTZUbXhBeTdoR3ZxR3NlM05ocE80dXljTUtTbTlWUlhzdGtsRHBPUE9mT3FyY2ZKQl8yb0R4VXViVkpDZXpXTHQ?oc=5",
+  "title": "Best Whoop Promo Codes: 20% Off This December 2026 - WIRED",
+  "summary": "Best Whoop Promo Codes: 20% Off This December 2026 WIRED",
+  "source": "Google News: student free plan",
+  "kind": "news",
+  "published": "2026-12-09T06:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gihyo.jp/article/2026/12/nano-banana-3",
+  "title": "Google、画像生成モデル「Nano Banana 3」を順次提供 ——1枚の画像を複数レイヤーに分け、個別に編集できる機能を追加",
+  "summary": "Googleは2026年12月8日、画像生成・編集モデル「Nano Banana 3」を発表し、Geminiアプリ、Google Flow、Gemini APIなどで順次提供を始めた。たとえばGeminiアプリでは、ポスターから商品だけを切り出して別のデザインに使える。",
+  "source": "gihyo.jp",
+  "kind": "news",
+  "published": "2026-12-09T05:32:45+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
+  "title": "仕様書のいらない、AI時代の新開発フロー作ってみた - Qiita",
+  "summary": "はじめに 株式会社カオナビのアドベントカレンダー 9日目を担当する、高井です。 僕のチームは、既存の画面をReactに移行しています。 10月の終わりに、チームの開発フローを変えました。開発中に、仕様書を書くのをやめたんです。 この記事で言いたいことは、1つだけです。 AI時代は、受け入れ条件を唯一の真実源（Sing...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T05:29:50+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
+  "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
+  "summary": "Progate の演習環境は、この 1 年でほぼ作り直しになりました。いま学習者がブラウザーで開いている演習の画面は、ブラウザーの中で動く自作の OS の上で動いています。ターミナルもエディターもプレビューも、全部その OS のプロセスです。 下の画像は、いま開発中のデスクトップの画面です。まだ学習者には公開していません。デスクトップもドックも、ターミナルやファイルの窓も、どれもブラウザーの中の OS で動いているものです。 この記事では、その OS がどうやって生まれたか、どういう作りになっているか、そして OS にしたことで何ができるようになったかを紹介します。 以前の Progat...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T05:18:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/sale-info/125593",
+  "title": "【AliExpress】「Miyoo Mini Flip」がセールで約9,500円！約6.8cm四方の折りたためる小型ゲーム機",
+  "summary": "12月7日0時からAliExpressで「 クリスマスセール 」が開催されています!! AliExpressにて、「 Miyoo Mini Flip 」が割引されるセールを実施しています。「JPA06」を適用することで、 約9,500円 という魅力的な価格で購入可能です。 販売ページは こちら 折りたたむと手のひらサイズ。画面も守れる設計 携帯ゲーム機をカバンやポケットに入れるとき、画面の傷が気になりませんか。Miyoo Mini Flipは、二つ折りにして持ち運べるレトロゲーム向けの携帯ゲーム機です。閉じれば画面が内側に隠れるため、移動中も画面を守りやすい形になっています。 閉じた状態の大きさは約6.8cm四方で、手のひらに載るほどの正方形です。重さも約120gと軽く、上着のポケットにもすっきり収まります。通勤電車の数分や昼休みなど、ちょっとしたすき間時間に手軽に遊びたい方に向いています。 開閉を支える折りたたみ部分は、メーカーが耐久性を高めたと説明する改良版です。画面は3段階の角度でカチッと止まる仕組みで、好みの位置に固定できます。机に置いて遊ぶときも手に持って遊ぶときも、見やすい角度を選べます。 ドットがくっきり映る画面。レトロゲームが見やすい 画面は2.8インチのIPS液晶で、縦横の比率は昔のテレビと同じ4:3です。IPSは、斜めから見ても色や明るさが変わりにくい方式の液晶",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T05:00:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaE9TRUxHVkR0cnY2RFFmNkZDQ2k0UjVuNE1yc3JCTU55MnQ3anMtVWUzMWRnemc4OWRSQUVwT1o2N2c4bnJZYzdZTEw5VEU?oc=5",
+  "title": "法政大学の学生が地域の特産品を活用し、山崎製パンと共同でケーキとパンを開発 - アットプレス",
+  "summary": "法政大学の学生が地域の特産品を活用し、山崎製パンと共同でケーキとパンを開発 アットプレス",
+  "source": "Google News: 東大",
+  "kind": "news",
+  "published": "2026-12-09T05:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://forbesjapan.com/articles/detail/109541",
+  "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+  "summary": "マイクロソフトのブラッド・スミス社長兼副会長はブログ投稿で、AIが「人間の制御できる範囲から離れつつある」と警告した。そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ）」でやり取りを始めており、それによってAIの推論プロセスの監視が一層難しくなり得ると指摘した。 スミス...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T04:54:09+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93UUNIWjRVZGZoekJOcTNpVTBYOG5waExBZ0JnQ2xNX21KV2p3VVJPRnQ3VWRfYzgwRWdNeHFfT045aV80UGxGeGxJbS05dXNsOVowaEk0MWVFZkdKUHlhMjFmRkNWWXhGZGc?oc=5",
+  "title": "【横浜・八景島シーパラダイス】冬休み・春休み・卒業旅行にぴったりなお得なチケット学生の思い出づくりとおでかけ需要を後押し！『シーパラ学割』【２０２６年１２月１１日（金）～２０２７年３月３１日（水）】 - PR TIMES",
+  "summary": "【横浜・八景島シーパラダイス】冬休み・春休み・卒業旅行にぴったりなお得なチケット学生の思い出づくりとおでかけ需要を後押し！『シーパラ学割』【２０２６年１２月１１日（金）～２０２７年３月３１日（水）】 PR TIMES",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-09T04:00:02+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820",
+  "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+  "summary": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shi...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T03:21:17+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+  "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+  "summary": "本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求のままAIにコードや証明を書かせても、解釈のブレがそのまま仕様との乖離になる。また、I/Oや並行処理が混ざったコードはそのまま定理証明の対象にならず、状態遷移や業務ルールをドメインモデルとして切り出す設計が前提になる。そこで本稿では、上流の要求整理（EARS記法で書くSRSとGherkin）を...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T03:14:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/keishin_nishiura/items/ae837fb4ff107d652711",
+  "title": "SSHトンネルからSSMに変わってDB接続が面倒になったので、Macのダブルクリックで起動できるようにした",
+  "summary": "1. はじめに ソーイ株式会社の西浦です。 普段の業務では、PostgreSQLのデータ確認に Beekeeper Studio を使っています。 以前はSSHトンネル経由で接続していたので、Beekeeper Studioで接続先を選んで「Connect」を押すだけでし...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-09T03:10:46+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tVDh1OVhnbjNDeVdGalVZLVdBTWFBMExmMnJ5UTl1ZkdnTVhDNWZMZVRpT3JnNVhuU2t2WVlpWW5oMjZQX0RoN0VsRHZ5aGNpVjliV3gwQ01XY3lGMDhXZTBB?oc=5",
+  "title": "カシオ、AIペット「Moflin」100匹を無償提供 動物を飼えない施設にも癒やしを｜Infoseekニュース - Infoseek",
+  "summary": "カシオ、AIペット「Moflin」100匹を無償提供 動物を飼えない施設にも癒やしを｜Infoseekニュース Infoseek",
+  "source": "Google News: 教育無償提供",
+  "kind": "news",
+  "published": "2026-12-09T03:10:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://note.com/youkoseki/n/n3de10ad20a99",
+  "title": "Facebook元社員、Facebook暴露本「ケアレス・ピープル」を読む｜小関悠",
+  "summary": "Facebook元社員による暴露本と話題の「ケアレス・ピープル 権力と欲望、失われた理想の物語」を読んだ。 著者のサラ・ウィン-ウィリアムズは同社でグローバル公共政策部門ディレクターを務めた人物。本では彼女が2011年に入社するまでの奮闘から、2017年に解雇されるまでが描かれる。 私はFacebookに2012年に入社して、2...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T03:02:36+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/game_gaming/125570",
+  "title": "Atari「Gamestation Go」が米国発売から1年あまりで英国・欧州へ！Atari 2600の73本を含む公式ライセンス作品入り携帯ゲーム機",
+  "summary": "My Arcadeが Atari の公式ライセンスを受けて手がける携帯ゲーム機、Atari「Gamestation Go」が販路を広げました。 12月7日付の発表によると、英国と欧州の一部地域で出荷が始まっています。米国での発売は2025年10月でしたから、約1年2か月を経ての展開です。十字キーとボタンだけでは再現しにくかった1970〜80年代のゲームを、トラックボールやパドルといった当時の入力装置で遊べる点が、ほかのレトロ携帯機にはない持ち味です。日本での発売は発表されていませんが、国内のレトロゲームファンにとっても見逃せない一台です。 トラックボールとパドルを本体に内蔵 7インチ画面の左側には、上から回転式のパドル、十字キー、トラックボールが縦に並びます。反対側にはABXYボタンとテンキーを配置しています。 パドルは、1977年発売のAtari 2600で専用コントローラーとして用意されていた入力装置です。「Breakout」のように自機を左右へ動かすゲームに向いています。トラックボールはアーケード由来で、照準を素早く正確に動かすゲームで使われてきました。テンキーは1982年発売のAtari 5200のコントローラーにあったもので、ゲームモードの選択などに使います。 操作部が多いぶん迷いそうですが、選んだゲームで使う操作部だけを光らせる「SmartGlow」が案内役になります。",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T03:00:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://tech.andpad.co.jp/entry/2026/12/09/113000",
+  "title": "RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策 - ANDPAD Tech Blog",
+  "summary": "こんにちは、Ruby コミッタの柴田 (hsbt) です。秋バラが咲かないまま冬になり、ガーデニングは寒肥と冬剪定の準備に移りました。 RubyGems と Bundler の 4.1.0 を 2026 年 11 月 16 日にリリースしました。4.1 の新機能を 3 回に分けて紹介しています。1 回目は、Gemfile の override と Bundler の prune でした。2 ...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T02:39:35+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tdDNHSk1RU3VHYjlRNGY5MDd6Wl9hV05fbUVPT29KUEFVM0F2bWNPS0dBSGNQMXlwMXhrT1FJbzFTbU9NTG5YTzhZNkUwT25HZlI1elBueVoxMVZxVEpkVlo3WEZrVVNoblFJZ0ZEN3gzZw?oc=5",
+  "title": "【2026年12月最新】スタディングのキャンペーン・クーポン・割引一覧！ 安くお得に受講するには？ - ダイヤモンド・オンライン",
+  "summary": "【2026年12月最新】スタディングのキャンペーン・クーポン・割引一覧！ 安くお得に受講するには？ ダイヤモンド・オンライン",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-09T02:13:08+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wc0piUTdUeEtNTDRXdVhfYW42clR4MWVCNm43Ul9RLUVoRFlrLTNiY0xnNmhnNDFGanNBT015T29Vd2x2Z2luczUzWGtBOXJVNkFOWnBRRXVrWTJCRzJUWmJtSlgtaWh0T2c?oc=5",
+  "title": "オーパークおごせにて、偶発的な出会いや組み合わせを楽しむ「運試しルーレット」付きのお得な学生限定宿泊プラン「卒たびプラン」を販売開始 - PR TIMES",
+  "summary": "オーパークおごせにて、偶発的な出会いや組み合わせを楽しむ「運試しルーレット」付きのお得な学生限定宿泊プラン「卒たびプラン」を販売開始 PR TIMES",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-09T02:05:22+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/smartphone_tablet/125566",
+  "title": "Xiaomiの新型タブレット「2701BRP0DG」がユーラシアの認証機関に登録！末尾の「G」はグローバル版の印か、日本発売は未発表",
+  "summary": "Xiaomiの未発表タブレットが、ユーラシア経済委員会（EEC）の認証データベースに登録されました。 型番は「2701BRP0DG」です。製品名もスペックもまだ明かされていませんが、この10文字からはグローバル展開の有無と登場時期の目安が読み取れます。国内で「REDMI Pad 2 Pro」や「POCO Pad M1」の次を待っている方に向けて、現時点で分かっていることを整理します。なお、日本での発売は発表されていません。 EEC認証で分かったこと 登録日は2026年11月30日、届出番号はKZ0000015831です。製品についての記載は「Xiaomiのタブレット」という一言だけで、Xiaomiからの公式コメントも出ていません。画面サイズや搭載チップ、通信方式といったハードウェア仕様は、現時点で何も判明していません。 手がかりになるのは型番そのものです。中国専用ではなく海外市場向けのモデルであることは、末尾の「G」から見分けられます。登場時期の目安は先頭4桁の「2701」に表れており、2027年1月を見込んだ番号とみられます。 ただし、この年月はあくまで目安です。「2509」で始まるPOCO Pad M1（2509ARPBDG）は、実際の発表が2025年11月26日でした。「2409」で始まる「Xiaomi Pad 7 Pro」（24091RPADG）も、グローバル市場に出たのは",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T02:00:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
+  "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
+  "summary": "▼ Ontology Pipeline: A Framework for Knowledge Engineering / Author: Jessica Talisman この本を初めて目にしたのは、発売された頃にX(旧Twitter)だったと思います。オントロジーという言葉はXでもよく流れてくるので、そのときは、気になる本の1冊として目に留めた程度でした。 ちゃんと手に取ったのは最近です。職場の同僚がこの本について熱く語っていて、中身をもう少し見てみたら、図書館情報学というキーワードが出てきました。 私は高専で情報工学を専攻したあと、筑波大学の知識情報・図書館学類に編入し、知識情報シス...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T01:50:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNam1MOWtMOEZONFgzTmtnc0JtbERhMzhXOFRyOThSZUgwU2VnYWRDV1lnU2tpWXRERmMwODZEeFlOT2dvYU1RZkZ0cGJRUWVFNzZQRlBqXzg4UTEyNzJRZkN0NVVfbFpMS3V3d181clotczNHdVlPYzVXeUtSNVNPdW55cGZ1Sms2LURsMTFOam0?oc=5",
+  "title": "ハノイの優秀な学生たちが、学習においてAIを習得する方法を語る。 - Vietnam.vn",
+  "summary": "ハノイの優秀な学生たちが、学習においてAIを習得する方法を語る。 Vietnam.vn",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T01:44:19+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/herobushi/articles/bf39dff1d07e9c",
+  "title": "本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと",
+  "summary": "こんにちは。IVRyでデータエンジニア兼Engineering Managerをしている、ジョージと申します。 この記事は、Databricks Advent Calendar 2026 の9日目の記事です。 DatabricksのPostgresであるLakebaseを、Terraformで立てて本番で動かしています。アプリ側から見れば、読み取り専用のPostgresが1つあるだけ、という構成です。詳しい構成は下の章に図で載せています。 選ぶときは、正直けっこう迷いました。Aurora PostgreSQLとAurora DSQLも並べて比べていたので、決めるまでにそれなりに時間を使っ...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-09T01:43:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+  "title": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub",
+  "summary": "こんにちは。品質企画でQAエンジニアをしているHALです。 freee QA Advent Calendar 2026 9日目です。 今日はAIに自分が製品マニュアルを書くときに注意していること全部教えたら、読みやすい文章を書くようになった話をします。 AIの文章は読みにくい AIの文章は読みにくい。日本語としては正しいはずなのに、なぜか目...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T01:41:37+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0938",
+  "title": "第938回 Ubuntu 26.10でLLM推論エンジンStrataを使用する",
+  "summary": "今回はNVIDIA GeForce RTX 5060 Tiを搭載したPCにUbuntu 26.10をインストールし、あまり速くないPCでもLLM推論エンジンStrataを使用してどのぐらいの速度が出るのかを見ていきます。",
+  "source": "gihyo.jp",
+  "kind": "news",
+  "published": "2026-12-09T01:28:46+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/pdfractal/articles/83b7716d0c4075",
+  "title": "なぜ、仕事が出来ない人は「あんなこといいな」という気持ちが無いのか？",
+  "summary": "はじめに 『ドラえもん』の主題歌では、ひみつ道具によってさまざまな夢をかなえられることの素晴らしさが歌われています。しかし、生成AIが登場した今、改めて考えてみると、この歌には一つの重要な前提があることに気づきます。それは、人間の側に「あんなこといいな、できたらいいな」という気持ちがたくさんあること...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T01:26:09+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
+  "title": "モスバーガー「note」好調 なぜ、AI時代に“手づくりの記事“にこだわるのか",
+  "summary": "著者プロフィール 長浜淳之介（ながはま・じゅんのすけ） 兵庫県出身。同志社大学法学部卒業。業界紙記者、ビジネス雑誌編集者を経て、角川春樹事務所編集者より1997年にフリーとなる。ビジネス、IT、飲食、流通、歴史、街歩き、サブカルなど多彩な方面で、執筆、編集を行っている。 モスバーガーを運営するモスフードサ...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-09T01:02:46+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5QnRtQW1uS2kxLVBvUmFjcHJ3eEwwSFNVcmdfRldZNGRNcXJiXzFNOHlaZnBobXBlSl94SU9uRU1hNW1ZandJ?oc=5",
+  "title": "カシオ計算機、Moflin100匹を学校や福祉施設などへ無償提供 - Dellows News",
+  "summary": "カシオ計算機、Moflin100匹を学校や福祉施設などへ無償提供 Dellows News",
+  "source": "Google News: 教育無償提供",
+  "kind": "news",
+  "published": "2026-12-09T01:01:14+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/smartphone_tablet/125561",
+  "title": "OnePlus「Turbo 7」が12月に登場か！同社初となる10,000mAhの大容量電池と電気を使い切る専用チップを搭載とのリーク情報",
+  "summary": "OnePlusが12月に中国で発表する「Turbo 7」シリーズについて、標準モデルが10,000mAhの単セルバッテリーを搭載するという リーク情報 が出てきました。 事実であればOnePlusのスマートフォンで初の1万mAh級です。電池を低い電圧まで放電させ、残った電気を引き出すOPPOの専用チップも組み合わされる見込みです。容量の数字だけでなく「入っている電気をどこまで使えるか」に踏み込んだ構成で、充電の回数を減らしたい方には気になる内容です。リークの中身、前モデルからの変化、日本で使える見込みを順に整理します。 10,000mAhを使い切る仕組み 情報の出どころは、中国のSNS「Weibo」で活動するリーカー Digital Chat Station氏 による12月8日の投稿です。OnePlus初の1万mAh級バッテリーがTurbo 7に載り、容量は10,000mAh、構成は単セルだとしています。上位の「Turbo 7 Pro」が同じ電池を使うかどうかには触れていません。画面サイズは6.78インチになるとも伝えられています。 組み合わされるのは、OPPOが自社開発した電池制御チップ「冰川電池聚能芯片」です。電池は残量が減るにつれて電圧が下がり、一定の電圧を下回ると本体が動作を止めるため、セルの中には使われない電気が残ります。聚能チップは放電を止める電圧を引き下げ、残っていた",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-09T01:00:17+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01",
+  "title": "「これ合ってるよね？」を卒業する。確認コストを減らす指示出しの工夫",
+  "summary": "いえらぶGROUPで働いている2年目エンジニアです。 Claude Codeを使い始めてから半年以上経ちましたが、生産性爆上げ！はやっぱり難しい…。 そんな中、AIへの指示出しにおいて改善できそうなことがあったのでまとめます！ はじめに Claude Codeを使い始めて...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-09T00:20:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdnM5S2dEWE9ncnZaSklZX0FhMWhLNGlGZ29yRTIwRTA1cEh2WWRPTEhqNnowbzlsNy1qb19JTTBCWUcxcmc3UVk3VEo0Tk1DcFZXZkprT1IxNUVNaF91d0ZvVEU2aXRRMEE?oc=5",
+  "title": "【新宿・歌舞伎町】「C.STAND 歌舞伎町4号店」12月11日（金）グランドオープン！2週間限定でレギュラーシーシャ半額 - PR TIMES",
+  "summary": "【新宿・歌舞伎町】「C.STAND 歌舞伎町4号店」12月11日（金）グランドオープン！2週間限定でレギュラーシーシャ半額 PR TIMES",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-09T00:10:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/Gingnose/items/e8e722ae7c3d6c4c303d",
+  "title": "サンタが皆んなにプレゼントを配るゲームを作ったから遊んでみてね🥰",
+  "summary": "※モバイル向けではありません。 ※商業目的ではありません。アドベントカレンダー用に製作した一時的な作品です。 ※一個人の趣味で作成したゲームです。政治的な意図などはありません。 ※某ゲームに似ているとのことで訴えるような行為はお控えください。 はじめに クリスマスがテーマ...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-09T00:09:14+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xSmVQRFIxY0hoVDFQXzVYRFlLZWw5X08xTWJKSnhYd2hlejRseHZwaVk4ZnI2YUluVWVDU3diNjVmcDRIZjVRZE9ZbkpuT012R0ZSUU1nU0N5QmRGemJYTkFmam1PUXRHUGc?oc=5",
+  "title": "新卒採用管理システム「e2R pro」、Parameと共同開発したAI機能の提供を開始 - PR TIMES",
+  "summary": "新卒採用管理システム「e2R pro」、Parameと共同開発したAI機能の提供を開始 PR TIMES",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-09T00:00:01+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/kubell/articles/24ee426fe76eca",
+  "title": "K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部",
+  "summary": "この記事はkubell Advent Calendar 2026の9日目の記事です。kubellでSREをしている山下（@task2021）です。 ChatworkにはScalaやGoで書かれたサービスもありますが、中心にはいまもPHPのモノリスが残っています。機能が一つのアプリに集まっているぶん台数も多く、日中は数百台のPodが動いていて、リリースのたびにこれをローリングアップデートで入れ替えています。この入れ替えが、ときどき30分を超えて詰まり、順調な回でも4分ほどかかっていました。いまは1〜2分ほどで終わっています。 この記事では、どこで時間がかかっていて、何を変えたらどれだけ縮ん...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T23:55:25+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
+  "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる",
+  "summary": "1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T23:32:46+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4MXFPeWhHTEdSWThtVUlpWllvMGVlUjlKdlEtd0k2c1cxTTN0SVNteVFxRHhMSGtrQUJXTlp1NXByMzg0QjNiUHNUV2NHY0tsYkJEY2FjaXMtMFRicWc?oc=5",
+  "title": "通常700円の定食が100円に 琉大生協、学生応援の「100円夕食」 沖縄セルラーも協力、12月11日まで - 沖縄タイムス社",
+  "summary": "通常700円の定食が100円に 琉大生協、学生応援の「100円夕食」 沖縄セルラーも協力、12月11日まで 沖縄タイムス社",
+  "source": "Google News: 東大",
+  "kind": "news",
+  "published": "2026-12-08T23:19:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
+  "title": "Software Factory で実装量は爆増した。で、顧客の何が良くなった？ - NTT docomo Business Engineers' Blog",
+  "summary": "この記事は、NTT docomo Business Advent Calendar 2026 9日目の記事です。 Software Factoryの登場により、開発者はより速く、並列にプロダクトを実装することが可能になりましたが、人間への認知負荷は増える一方です。この記事では、Software Factoryのその先に何を見据えるべきなのかを考えます。 はじめに 扱うこと...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-08T23:03:43+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://technop.org/blog/tpde",
+  "title": "Making rustc faster with TPDE",
+  "summary": "Comments",
+  "source": "Lobsters",
+  "kind": "news",
+  "published": "2026-12-08T23:03:28+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/polysoft/articles/613da360ca673c",
+  "title": "TLA+とTLC入門：順番によって起きるバグを形式検証で発見する",
+  "summary": "こんにちは。雑食系エンジニアの勝又です。 今回は、同時に動く処理のバグを見つけるツールである、TLA+とTLCをご紹介させていただきます。私が個人で色々と試した内容を、入門編としてまとめてみました。 ユーザー登録した人数を数える「登録カウンター」の値をDBのトランザクションで書き換えるシンプルな例を題材に、考え方、書き方、動かし方の順に説明していきます。最後にFAQも記載しています。 TLA+は、システムの処理と、その処理が守るべきルールを定義するための言語です。処理は「状態」(ある時点の値をまとめたもの)と「手」(状態を変える1つの動き。関数のようなもの)で表します。守るべきルールは、...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T23:00:06+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
+  "title": "Go言語+Dockerで家電を自動化してみた",
+  "summary": "この記事はAgent Grow Advent Calendar 2026の記事です。 完成したGoのソースコードは約2000行、使用するファイルも複数ありすべて解説するのは不可能なため一部抜粋して解説します。そのため説明が足りないところが多々あるかと思います。仕様をすべて網羅する記事ではないため、予めご了承ください。 家電を自動化するにはセンサーが必要です。 AmazonにあるNature Remo mini 2を使って自動化していきます。 この製品には室温センサーのみ搭載されています。 Nature Remoは1万円程度で人感、照度、湿度、室温のセンサーが搭載されたものがありますが、そ...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T23:00:06+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGRG1GYjNNaEJDYWtXZkpnSmFENERhTzI3ZHVtYWRVTjd0SzNvblBRM2dxLXFnM19TRG5JN0RVS2hsMFgyZWxqbVVuVGZXTUJScGI0OVZEdDJsbU5sUU4zQmNaTUo?oc=5",
+  "title": "NASEF JAPANとNTTe-Sports、高校eスポーツ部に10Gbpsの光回線を1年間無償提供 - こどもとIT",
+  "summary": "NASEF JAPANとNTTe-Sports、高校eスポーツ部に10Gbpsの光回線を1年間無償提供 こどもとIT",
+  "source": "Google News: 教育無償提供",
+  "kind": "news",
+  "published": "2026-12-08T23:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DdlUxM3NvbngxeWYxRW5HajdfYmVwbkg0Vks4bXJLamlUTkhibTZZWFlSMHdEQnVOU3kyNWo5NnBDSXRRX3I1WTFYLWMxS0RTWUkwRlFZeEpSam4yVEhFRzJxNThkamFsU0pXb2dqNzcxQQ?oc=5",
+  "title": "伊藤洋輝のCL初ゴールで先制も…バイエルンはまさかのCL連敗、スラヴィア・プラハにホームで5失点 - サッカーキング",
+  "summary": "伊藤洋輝のCL初ゴールで先制も…バイエルンはまさかのCL連敗、スラヴィア・プラハにホームで5失点 サッカーキング",
+  "source": "Google News: 学割サブスク",
+  "kind": "news",
+  "published": "2026-12-08T22:56:30+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://educative.io/github-students",
   "title": "Educative、GitHub学生はプログラミング講座を無料で",
   "summary": "GitHub Student Developer Packで認証された学生は、Educativeのテキスト型プログラミング講座を一定期間無料で受講できます。GitHubで承認されたあと専用ページから引き換えます（期間は公式ページで要確認）。",
@@ -46,6 +1263,60 @@
   "deadline": null
  },
  {
+  "url": "https://qiita.com/touka-io/items/aa30bd1b5ff00fd3f79a",
+  "title": "型安全な設定を求めて",
+  "summary": "はじめに 光陰矢の如し、今年もクリスマスの季節がやってきました。世間と同じようにAIの進化に嘆きながら、まともにコードを直接書くこともなく過ごした一年。若い頃に感じた競技プログラミングの楽しさは一体どこに行きましたか？（涙） それはさておき、TypeScriptで型安全に...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:11:57+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/go_tatsuno/items/8afadf85770c046d4e79",
+  "title": "AI時代2030、AI前提組織の新しい働き方とは",
+  "summary": "はじめに こんにちは。株式会社Sapeetの辰野です。 この記事は Sapeet Advent Calendar 2026 の9日目の記事です。 これまでのカレンダーでは、メンバーがAIを使った開発や業務改善の実践をたくさん紹介してくれています。 そこで今日は少し視点を引...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:11:49+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/yangzaiqi/items/9d2cfb37ca7c65711b5a",
+  "title": "ドキュメントとコードのずれを、AI で棚卸しする仕組みを作った",
+  "summary": "11 月 27 日の午後 2 時 42 分。自分の PR に、自分で作ったボットがコメントを付けました。 「この PR のコード変更で、3 箇所のドキュメントがコードと合わなくなりました」 指摘されたのは、まさにそのボット自身のドキュメントでした。 この記事は SEIYU...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:08:50+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/osatou_310/items/afbf6febae20f02e0249",
+  "title": "企画・運営側だった自分がなっちゃった！カスタマーサポート！",
+  "summary": "はじめに みなさま初めまして！アドベントカレンダー初参戦！ 今年の10月に入社いたしました、ひよっこCSです🐤 最初にアドベントカレンダーと聞いたときは、 お菓子とか毎日貰えるのかなと思ったのですが…人生そんな甘くないですよね…！ まずは簡単な職歴を… これまで約8年...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:08:46+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/naoto714714/items/39059294fb9deb925d3e",
+  "title": "ローカル音声合成(TTS)はどれを選ぶ？ 6種類の生成時間とPCへの負荷を比べてみた",
+  "summary": "こんにちは、インティメート・マージャーの直人です。 最近はプライベートで動画を作っていて、実況には合成音声を使っています。 セリフの量が増えるとAPIの利用料も気になってくるので、手元のMacでどこまでできるか試してみました。 今回は6種類のローカル音声合成（TTS）をM2...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:05:36+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/iwashiMadai/items/d358afb806ed401107b1",
+  "title": "並列UPDATEのデッドロックは、PKをソートするだけで防げる",
+  "summary": "この記事に書いてあること 並列バッチでデッドロックが起きる典型パターン 更新対象のPKをソートしてからUPDATEすれば、並列処理でも絶対にデッドロックしない理由 PostgreSQL と MySQL で、ランダム順とPK昇順を実際に比べた結果 この記事により解決...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:04:42+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52Tlc0cGRIUm12QjdieU9LX2tyWDJPRDdGN2dpNmMtZGhoUFBzU0w2RTV0YWk3Uk9FdmdBTXItMDhrSVBNTXp5ei1wQUdkSkM1Vnhj?oc=5",
   "title": "教育関係者向けウェビナー「生徒・学生の実践力を育てる！バーチャルとフィジカルを行き来する最新の教育指導・職業訓練とは」を12/16に開催〜クラスター｜KKS Web:教育家庭新聞ニュース - 教育家庭新聞社",
   "summary": "教育関係者向けウェビナー「生徒・学生の実践力を育てる！バーチャルとフィジカルを行き来する最新の教育指導・職業訓練とは」を12/16に開催〜クラスター｜KKS Web:教育家庭新聞ニュース 教育家庭新聞社",
@@ -55,12 +1326,39 @@
   "deadline": null
  },
  {
+  "url": "https://qiita.com/YuNagura/items/84519e1f414d32a6fcfd",
+  "title": "Claude Code と Agent Skills で AWS 環境の構築と動作確認を半自動化してみた",
+  "summary": "1. はじめに AWS リソースの構築と、設定値およびリソースの動作確認を手動で行うと何かと時間がかかるので、ある程度自動化できないか？というのを試してみた記録です。 本記事でいう半自動化というのは、AWS への変更操作を含め、コマンドは全て私自身が実行し、それ以外の構築...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:03:40+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/i7s7-ymp/items/1cb38d817e5e37161fc2",
+  "title": "Go 1.26/1.27 で、同じロックを数万の goroutine が待つと GC の CPU が跳ね上がる話（ただし条件付き）",
+  "summary": "この記事は 朝日新聞社 Advent Calendar 2026 の 9 日目の記事です。 筆者は Go で gRPC の BFF を運用しています。そのため、ランタイムの性能まわりの issue はふだんから追っています。 Go 1.26 でランタイムに入った変更が原因で...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T22:03:27+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOW1uMGx1V1ZTeE1sT3VuakdHYUFjNzFLT1l2U1J1aEM5TGZoZjZCV0doQld2eTE1ejRrQmZPMnVaUFpFM0ZQRXFfbl9jY2IxblRzT20tR20zMURXSGtiRnA2b0cxRy1zLTVvd0V3WXFNVFRVd0dwUzVDVWdfZ1VLcVNpT095Q1Vm?oc=5",
   "title": "Revolve Promo Codes: 20% Off Full-Priced Designer Clothing, Shoes And More - Forbes",
   "summary": "Revolve Promo Codes: 20% Off Full-Priced Designer Clothing, Shoes And More Forbes",
   "source": "Google News: student free plan",
   "kind": "news",
   "published": "2026-12-08T22:02:21+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://daily-gadget.net/smartphone_tablet/125553",
+  "title": "「REDMAGIC 12 Pro」に透明ブルーの新色が登場し、12月14日発売！8400mAhと185Hz画面のまま価格据え置き",
+  "summary": "nubiaのゲーミングブランド REDMAGIC は、ゲーミングスマートフォン「REDMAGIC 12 Pro」の新色「Skyfrost」を海外で追加します。 注文受付は12月14日からで、構成は16GB＋512GBの1種類のみです。背面から水冷ユニットが透けて見える外装を淡いブルーでまとめたカラーで、価格は既存色の同構成と変わりません。日本向け公式Xアカウントが12月4日に「まもなく登場」と国内投入を予告した直後の追加色でもあり、国内版を待っている方にも関係するニュースです。 透明ブルーの「Skyfrost」は16GB＋512GB限定 Skyfrostはフレームと背面を淡いブルーでそろえ、内部の水冷ユニットは濃いブルーのまま残しています。冷却液の流れを背面から見せるデザインが「REDMAGIC 12 Pro」の持ち味で、新色では外装と冷却ユニットが同系色でつながります。公式ストアは「A New Shade of Flow」というコピーを掲げています。 これまで海外で選べたのは、透明ブラックの「Nightfreeze」と透明シルバーの「Subzero」の2色でした。Skyfrostは10月の中国発表時に「年内に追加」と案内されていた3色目です。 12GB＋256GBや16GB＋1TBはSkyfrostでは選べません。欧州での価格は999ユーロ（約17万4000円）で、Nightfr",
+  "source": "RSS: デイリーガジェット",
+  "kind": "news",
+  "published": "2026-12-08T22:00:07+00:00",
   "deadline": null
  },
  {
@@ -115,6 +1413,15 @@
   "source": "Hacker News",
   "kind": "news",
   "published": "2026-12-08T19:57:30+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
+  "title": "Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
+  "summary": "AIエージェント向けの新仕様が登場！ AI エージェントに外部サービスを使わせるとき、API キーを環境変数に入れて渡していませんか？ 1体ならそれで済みますが、何体も動かし始めると、同じキーの使い回しが気になってきますよね。 そんな中、日本時間の12月9日未明に Ant...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T19:46:34+00:00",
   "deadline": null
  },
  {
@@ -307,6 +1614,15 @@
   "deadline": null
  },
  {
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiOUtERDFURjFUVkNRZmtRTWV5T3NhNTlmbGR4M1FQc1BHU3FjcnJDaGsyRnFLRmZQeUo3S01PT3V4SkVlaVVQNi1peUVaZlNKUkdkRzJ1MlVJRl93bk9jNg?oc=5",
+  "title": "AI で作ったイラスト・映像・音楽が渋谷に集まるフェス「AI FUSION FES 第2弾」 - CGinterest",
+  "summary": "AI で作ったイラスト・映像・音楽が渋谷に集まるフェス「AI FUSION FES 第2弾」 CGinterest",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-08T15:24:08+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
   "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
   "summary": "SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, D...",
@@ -433,6 +1749,15 @@
   "deadline": null
  },
  {
+  "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+  "title": "最近の自分の開発スタイルについて",
+  "summary": "Applibot Advent Calendar 2026 の8日目の記事です。 1年後にどのくらいここに書いたものを使いつづけているかわかりませんが、とりあえず最近は私はこういうスタイルで日々の開発を進めています。という備忘録です。 未来のためにはクラウドハーネスでチーム・組織単位での再現性を高めていくのがいいのでしょうが、現状モデルの性能や性質は過渡期を極めており、また計算資源の圧迫などを理由としたモデルの性能ナーフも各社で行われる現状、モデルプロバイダーの提供するクラウド基盤には移りづらいなぁと感じています。 もちろんモデルに依らないクラウドハーネスを選択したり、内製する選択肢はあ...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T12:53:09+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://superspl.at/scene/5a0f9818",
   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
   "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 154 # Comments: 24",
@@ -466,6 +1791,24 @@
   "source": "InfoQ",
   "kind": "news",
   "published": "2026-12-08T12:00:00+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://clickandmagic.com/notes/the_art_of_ui_animation",
+  "title": "UIアニメーションを心地よくするための匙加減 | click and magic",
+  "summary": "はじめに UIアニメーションは単なる賑やかしの手段ではなく、ユーザーに対してその機能の意図を伝えるための視覚言語として用いられるものです。アプリの画面が揺れ動いているとなんだか楽しい気持ちにもなりますが、それらの「動き」は本来“機能”を示唆するべきものであり、明確な意図が含まれていなければなりません。...",
+  "source": "はてブ テクノロジー",
+  "kind": "news",
+  "published": "2026-12-08T11:50:10+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mdnFtTWRtS09vQzk3MTAyUDltVTlRdnVyZE11aUZDUWRmc3VrV3FLX2NEQV9QaFZ6OHhQMFB3V3Z2eWU0MzBVTmJQWWo3ajh3UmJiWWNtRDdWQQ?oc=5",
+  "title": "AI時代の大学入試改革、時期を明確にした「予告制」で突破すべき - 亜州日報",
+  "summary": "AI時代の大学入試改革、時期を明確にした「予告制」で突破すべき 亜州日報",
+  "source": "Google News: 学生無料ツール",
+  "kind": "news",
+  "published": "2026-12-08T11:48:00+00:00",
   "deadline": null
  },
  {
@@ -649,6 +1992,24 @@
   "deadline": null
  },
  {
+  "url": "https://qiita.com/harunatotsuka/items/3f9194d796fdb2a64312",
+  "title": "Google ドキュメントから Jira の課題を呼び出せた！Gemini の「コネクタ」を Jira とつないで試してみた【Google Cloud で業務効率化】",
+  "summary": "はじめに 週次の報告を Google ドキュメントで書いている途中で、「あのチケット、今どうなっていたっけ」と Jira を開く。 Google Chat で「この課題の期限っていつだっけ？」と聞かれて、また Jira を開いて探す。 1回は1〜2分でも、タブを行き来する...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T08:18:05+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/harunatotsuka/items/2263de3bdb8e9a42d06a",
+  "title": "Excel 派も迷わない！Google スプレッドシートのピボット テーブルが、Excel と同じ形で使えるように【Google Cloud で業務効率化】",
+  "summary": "はじめに みなさんピボット テーブルって知っていますか？？ ピボット テーブルは、たくさんの行がある表を、「地域ごと」「担当者ごと」のように見出しを選ぶだけで集計し直せる表です。 元のデータは変えずに、集計の切り口だけを変えられるので、売上や工数の報告づくりでよく使います...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T08:17:42+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux",
   "title": "Playing Whack-a-Mole with Syslinux",
   "summary": "Comments",
@@ -757,6 +2118,15 @@
   "deadline": null
  },
  {
+  "url": "https://qiita.com/Exastro-community/items/173ca20333237f06e887",
+  "title": "Exastroで機器一覧・オペレーション・Movementを登録してAnsible Playbookを実行する手順",
+  "summary": "本記事について 本記事は、Ansible の Playbook による自動化は進めているものの、実行した内容や結果の記録が手元に散らばり、あとから振り返るのが大変な方や、Exastro を初めて利用する方を対象としています。 利用環境 対象 バージョン Ex...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T06:10:09+00:00",
+  "deadline": null
+ },
+ {
   "url": "https://qiita.com/KyoyaNishida/items/0c1c506240fec978caf0",
   "title": "【AWS re:Invent 2026 まとめ】結局どれが大事？厳選50アップデート＆注目5機能を実機検証してみた",
   "summary": "はじめに AWS re:Invent 2026が、12月4日に終わりました。 基調講演ではAIエージェントの話題が中心で、新しいモデルやチップも発表されました。 ただ、AWSのWhat's Newを数えると、11月だけで483件の発表がありました。 re:Invent週の...",
@@ -781,6 +2151,15 @@
   "source": "Google News: 学生無料ツール",
   "kind": "news",
   "published": "2026-12-08T05:21:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://qiita.com/ryu_ji_0501/items/d389a8a805866d664eaf",
+  "title": "業務を棚卸ししたら、半分は「それAIにやらせる？」だった話",
+  "summary": "業務やスキルの具体例は、実際のものをもとにしたイメージです。数字は実際の取り組みのものです。 はじめに Claude Code のスキル（SKILL.md）を、最初は思いついたものから作っていました。便利ではあったものの、一番困っているのはそこじゃないと途中で気づ...",
+  "source": "Qiita",
+  "kind": "news",
+  "published": "2026-12-08T05:12:35+00:00",
   "deadline": null
  },
  {
@@ -853,6 +2232,24 @@
   "source": "RSS: デイリーガジェット",
   "kind": "news",
   "published": "2026-12-08T03:00:13+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+  "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
+  "summary": "※本記事はFLINTERS BLOG Advent Calendar 2026の8日目の記事です。 こんにちは、FLINTERSエンジニアの野崎です。 FLINTERS には Claude Code の各社員の使用トークンを一覧できるシートがあります。 それを見ると、私の cache write（プロンプトキャッシュへの書き込み）が社内1位になっていました。 1位であること自体は「まあたくさん使ってるしな」とそこまで気にならなかったのですが、トークン量を見ると2位の人の2倍くらい使っていました。 ダブルスコアは流石におかしいよなこれ、なんで？ となったわけです。 cache write ...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T03:00:07+00:00",
+  "deadline": null
+ },
+ {
+  "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
+  "title": "いつもの会話のどこに暴力は宿るのか？",
+  "summary": "この記事はナレッジワーク Advent Calendar 2026 の6日目の記事です。 ナレッジワークでQAエンジニアをしている かとあず です。 チャットやレビューなどのテキストコミュニケーションで、相手の何気ない一言に対して「裏の意図は何だろう？」や「実は怒っていたり、思い通りにならなくて困惑していないだろうか？」と深読みしてしまうことがあります。 また、返信が少し遅いだけで「返答に困るような言い方をしてしまったかな」と自分の文章を読み直してしまい、一人で疲れてしまうこともあります。 日々のコミュニケーションに難しさを感じながらも、そういうものなのだと言い聞かせながらやり過ごしてい...",
+  "source": "Zenn",
+  "kind": "news",
+  "published": "2026-12-08T03:00:05+00:00",
   "deadline": null
  },
  {
@@ -1054,1095 +2451,6 @@
   "deadline": null
  },
  {
-  "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755",
-  "title": "GoogleとMozilla、ブラウザの耐量子暗号移行を前倒し",
-  "summary": "Chrome と Firefox が耐量子暗号（PQC）への移行を急ぐ方針を発表しました。Chrome は2027年3月に、従来の暗号を使う一部の認証局を信頼対象から外す予定です。",
-  "source": "調査: ITmedia NEWS",
-  "kind": "news",
-  "published": "2026-12-07T22:33:19.093562+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials",
-  "title": "Azure API Managementの脆弱性が悪用されAPI認証情報が流出",
-  "summary": "Azure API Management の脆弱性 CVE-2026-139934 が攻撃に悪用され、利用者の API 認証情報が盗まれました。CISA が対応を指示しています。修正はすでに済んでいますが、漏れた可能性のある認証情報は入れ替えるよう呼びかけられています。",
-  "source": "調査: BleepingComputer",
-  "kind": "news",
-  "published": "2026-12-07T22:33:19.093562+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
-  "title": "Exchange Server SEにゼロデイ、修正パッチはまだ",
-  "summary": "Microsoft は、Exchange Server Subscription Edition のなりすましの脆弱性 CVE-2026-145693 が攻撃に悪用されていると警告しました。セキュリティ更新はまだ出ておらず、当面は Emergency Mitigation Service による自動の緩和策で対応します。",
-  "source": "調査: BleepingComputer",
-  "kind": "news",
-  "published": "2026-12-07T22:33:19.093562+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/qiitasystemi_sm/items/5433e4056d8af8e45ca4",
-  "title": "年末ということで振り返りのアドベントカレンダー",
-  "summary": "はじめに 筆者はあまり外向けに記事を公開などしてこなかった人なので何を書けばいいんだろう……などと今ですら思いながら記事を執筆しています。 それはさておき。 せっかく年末に書くので今年の自分の振り返りも交えながらぽちぽちしようと思います。 何やってた？ 仕事ではAIに聞...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:12:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/hesoten_msx/items/e0ddf61fa8857c4e135d",
-  "title": "blueMSX+ を開発・公開した話",
-  "summary": "MSX アドベントカレンダー 2026、8 日目の記事です。 はじめに はじめまして、Hesoten です。 MSX エミュレータ blueMSX+ を開発しています。長らく更新が止まっていた定番のエミュレータ blueMSX を今どきの PC でも快適に使えるようにし、...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:12:08+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22",
-  "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
-  "summary": "はじめに こんにちは！ 本記事は「本気で学ぶOCI」シリーズの第8回です。 【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた 今回は OCI の Object Storage に画像と動画と音楽を置いて、ブラウザ...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:10:38+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/Hokori/items/871ad5afa199865fae98",
-  "title": "「QA前品質」を高めて不具合削減へ～データ可視化とAI活用で築いたプロダクト×QAの協力体制",
-  "summary": "はじめに ゲーム開発において、「テストフェーズで多くの不具合が見つかり、修正と再テストに追われてリリース直前まで現場が疲弊する」という状況は珍しくありません。特に、新規キャラクターや装備、イベントなどの頻繁なコンテンツ追加が続くようなゲーム運用の現場では、開発の繁忙と人員...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:10:16+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/yangzaiqi/items/4601fcb9bdae271289b6",
-  "title": "友達に「サイトが開かない」と言われたので、趣味のゲームを SLO で監視してみた",
-  "summary": "11 月 28 日の夜 10 時 23 分。友達から届いたメッセージは、二つだけでした。 「開くのが遅い」「『このサイトにアクセスできません』って出る」 自分で作ったブラウザゲームを、前の晩に公開したばかりでした。 この記事は SEIYU&TRIAL Advent Cal...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:10:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24",
-  "title": "シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題",
-  "summary": "はじめに こんにちは。 SapeetのマーケティングチームでWebディレクター兼フロントエンドエンジニアをしている広渡です。 今回は、私が社内向けに開発・運用している「シャッフルランチBot」について紹介します。 Sapeetには「シャッフルランチ」という社内交流の制度が...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:10:01+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0",
-  "title": "開発環境から実行したバッチで本番DBを全消しした話",
-  "summary": "はじめに 本番環境などでやらかしちゃった人 Advent Calendar 2026の記事です。 今回は、私が社会人2年目くらいのときに、とある予約サイトの移行の検証で本番DBを全消ししてしまった話をします。 何が起きたのか 環境の構成 当時の環境は、Webサーバーが...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T22:05:07+00:00",
-  "deadline": null
- },
- {
-  "url": "https://agus.red/writeups/tcp-port-hijack",
-  "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T22:03:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/gadgets/125462",
-  "title": "XiaomiがRay-Ban Metaに対抗する新型スマートグラス「AI Glasses Pro」を発表！4K動画に対応したカメラと視線追跡を備え、フレームは2種類から",
-  "summary": "Xiaomiは、カメラ付きAIグラスの新モデル「 AI Glasses Pro 」を中国で発表します。お披露目の場は12月10日19時の発表会で、Xiaomi 18やXiaomi Watch 6と同じ舞台に並びます。 4K動画に対応したカメラと視線追跡を備え、フレームは2種類から選べます。日本でも販売中の「Ray-Ban Meta（Gen 3）」と何が違うのか、発表前に判明している内容を整理します。 2種類のフレームと、内部が透ける「透明ブラウン」 フレームの選択肢は、今回新しく加わる半円型の小ぶりなタイプと、定番のD型スクエアタイプの2つです。Xiaomiの説明では、半円型はアジア人の顔立ちに合わせやすい形、D型は輪郭を細く見せる形とされています。 カラーの基本はピアノブラックとクラシックブラックの2色で、特別色の透明ブラウンを選べるのは半円型だけです。この特別色は琥珀のような半透明の仕上げになっていて、フレームやテンプルの内側に収まった部品がうっすら見えます。スマートフォンの背面を透明にした限定モデルに近い発想で、カメラ付きグラスの機械らしさをあえて見せるデザインです。 4K撮影と視線追跡、Ray-Ban Metaとの違い Xiaomiが前面に出しているのはカメラです。同社は本機を「一人称視点のVlogカメラ」と位置づけており、センサーは1/2.75インチ、動画は4Kまで撮影で",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T22:00:17+00:00",
-  "deadline": null
- },
- {
-  "url": "https://arxiv.org/abs/2612.07426",
-  "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T21:41:47+00:00",
-  "deadline": null
- },
- {
-  "url": "https://mk01.hatenadiary.com/entry/2026/12/08/053603",
-  "title": "本当に使い続けている無料Windowsソフト10選 - 予防保守ラボ",
-  "summary": "Windowsには数え切れないほどのフリーソフトがあります。 しかし、インストールしたものの数日で使わなくなってしまうソフトも少なくありません。 一方で、何年も使い続けているソフトには共通点があります。 それは「便利だから」ではなく、「無いと困るから」です。 今回は、私がWindows環境で長く使い続けている無料...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T21:17:29+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXhCVl9CSERtY0FPTTl1bVhoeG5qM1pfNFZYVXE0T3NLNGtab3haaXBqeFZDdHNlc3J2Sk5iTzZJVHN4akFORHNQdlVlcHppZThFSUdkdURTbjNqVkV0Q3dkN3ozN2xMbTh1M1A2UkdPdktOREFQV2FSWnhQWE5TTlJLV0d6WWdlNVVpbHRTaDkteGV6Znc?oc=5",
-  "title": "突如覚醒した27歳J1ストライカー 4年前は5部、直近5戦4発「分からない…」 堂々日本人トップの「11」 - the-ans.jp",
-  "summary": "突如覚醒した27歳J1ストライカー 4年前は5部、直近5戦4発「分からない…」 堂々日本人トップの「11」 the-ans.jp",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-12-07T21:03:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125456",
-  "title": "Xiaomiの次期Redmi最上位機にフラッグシップ級の性能が期待とのリーク！冷却ファン内蔵でSnapdragon 8 Elite Gen 6を強化か",
-  "summary": "Xiaomiが中国で展開するRedmi「K100」シリーズに、冷却ファンを内蔵した最上位モデルが加わるとのリークが出ています。 「Redmi K100 Ultra」と呼ばれているこの次期モデルは、名称を含めて未発表です。Snapdragon 8 Elite Gen 6にファンを組み合わせ、長時間のゲームでも性能を保つ設計になるとされています。判明している仕様と、発売済みの兄弟機との違いを整理します。 冷却ファン内蔵で狙う性能の底上げ 中国のリーカーSmart Pikachu氏 によると、次期モデルはQualcommのSnapdragon 8 Elite Gen 6を搭載します。このチップは最上位のSnapdragon 8 Elite Extreme Gen 6の一段下に位置し、次期「Xiaomi 18」にも採用される見込みです。通常は最上位チップに性能で及びませんが、本機は本体に冷却ファンを内蔵し、その差を埋める、場合によっては上回る可能性があると同氏は主張しています。 スマートフォンの性能は、発熱によるサーマルスロットリングで頭打ちになります。ファンで強制的に排熱できれば、ピーク性能よりも「高負荷を続けてもフレームレートが落ちにくい」点で効いてくると考えられます。ただし上位チップを上回るという話はリーカー1人の主張にとどまり、実機での検証が必要です。 別のリーカーDigital ",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T21:00:32+00:00",
-  "deadline": null
- },
- {
-  "url": "https://edvong.com/stop-generic-type-explosion",
-  "title": "How to Stop Generic Type Explosion in Rust",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T20:28:11+00:00",
-  "deadline": null
- },
- {
-  "url": "https://kerkour.com/rust-fast-cryptography",
-  "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T20:22:45+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mRlpadEZvWDl5a0dhdUk1bm5GcnZTVU5NeDBwTDc2dEZoaF8wM2Q3Y3JRSEo1YjJ3YUVyT3ZQbjdQSnJIQUNWMWc2Z3FkWVJZSW5MdzYxRno?oc=5",
-  "title": "川口信金、学生発案のシニアAI講座を購入 起業支援 地域も潤う - 日刊工業新聞",
-  "summary": "川口信金、学生発案のシニアAI講座を購入 起業支援 地域も潤う 日刊工業新聞",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T20:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.int08h.com/post/p-256-obituary",
-  "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T19:41:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book",
-  "title": "More progress on the book",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T18:40:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
-  "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
-  "summary": "2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）が乗っ取られたことが報じられています。本稿では、その攻撃手法や影響範囲を考察し、今後の対応方針を概説します。 TL;DR：対応指針 はじめに タイムライン 侵害の流れ 侵入経...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T18:06:42+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-  "title": "GitHub needs collective moderation primitives",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T17:28:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-  "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-  "source": "GitHub Blog",
-  "kind": "news",
-  "published": "2026-12-07T16:54:29+00:00",
-  "deadline": null
- },
- {
-  "url": "https://hex.pm/blog/security-incident-follow-up",
-  "title": "Security incident follow-up",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T16:25:49+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe",
-  "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
-  "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T16:23:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
-  "title": "SOC2レポート取得にまつわるあれこれ",
-  "summary": "本記事は情シスSlackのアドベントカレンダー #1の参加記事です 会社でSOC2レポート取得に向けて動き始めた時から現在の運用まで感じたことを徒然と書いているので纏まりがないかもしれませんがご容赦ください。 SOC2とは何ぞや、といった説明は既に多数あるのでそういった話は割愛してその辺りの解説から零れ落ちるような話を書いています。 SOC2自体を知りたいならこの辺りをオススメ VantaやDrataのようなGRCツールを契約すれば、何をすればいいかある程度分かりますが、そもそも契約する前に何をすればいいのか知りたいところです。 その場合は日本公認会計士協会が出している翻訳があるので「T...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T16:16:50+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead",
-  "title": "Stop Grepping SQL logs – Ask the Hibernate Debugger Instead",
-  "summary": "When an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its parameter values, transaction, and calling code. The Hibernate Debugger, a plugin for IntelliJ IDEA Ultimate 2026.3, brings those details together in the debug console. You can […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-12-07T16:01:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://refactoringenglish.com/blog/tech-stack-first-book",
-  "title": "The Tech Stack for My First Book",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T15:58:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28",
-  "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
-  "summary": "JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains. By A N M Bazlur Rahman",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T15:35:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-  "title": "僕の考える最強の競馬AI",
-  "summary": "競馬AIというとどのようなイメージを持たれるでしょうか？ひと昔前なら、特徴量エンジニアリングしてlightgbmでポン！のようなものをイメージされていたかもしれません。（私も試してみましたが、このアプローチはナイーヴすぎて多くの場合うまくいかないように思われる。主に予測確率があてにならない。） ここでは、もう少し頭良さそうな競馬AIの作り方の一案を示したいと思います。 投機家ギャンブルが好きな人なら、予測が正しいことより予測確率が正しいことの方が役立つことは理解されていると思います。loglossが最適化されて欲しいですよね。そして、各馬の勝率は広義のAIがなくてもある程度オッズから推定...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T15:33:08+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026",
-  "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
-  "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T15:30:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-  "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-  "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-  "source": "Publickey",
-  "kind": "news",
-  "published": "2026-12-07T15:16:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
-  "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
-  "summary": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...",
-  "source": "Publickey",
-  "kind": "news",
-  "published": "2026-12-07T15:14:26+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/hiromichinomata/items/537171cfc38c67fc0653",
-  "title": "シャドウバースのAIを作って大会に参加して学んだこと",
-  "summary": "この記事は Kaggle Advent Calendar 2026 の8日目の記事です。 はじめに（本記事の前提について） 本記事は、オフラインの自作シミュレーター上でカードゲームのAI研究を行い、そこから得たセオリーを人間が事前に学んで実戦に活かしてみた記録です。本番の...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T15:14:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/kskwtnk/items/8dfacb3349481df786cf",
-  "title": "AIと働く前提で個人の習慣と組織のあり方を見直す",
-  "summary": "概要 AIに任せる仕事の範囲が広がるにつれて、AIの使い方と同じくらい、人間の振る舞いや組織の仕組みが重要ではないか？と感じるようになってきました。 AIの性能がいくら上がっても、使う人間の言葉が曖昧だったり、AIが必要な情報にアクセスできなかったりすれば、その能力を活か...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T14:55:10+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/KyoyaNishida/items/c1d13497aaf42a7e917f",
-  "title": "【GuardDuty】夜中に起こされたくない！EC2の隔離をLambdaで自動化してみた",
-  "summary": "はじめに 2026年12月5日に、「企業のサイバー対応業務を、残業の上限規制の例外にする指針を政府が検討している」と日経が報じました。 Xの投稿は、12月7日の時点で330万回以上表示されていて、エンジニアの反応もたくさん流れてきました。 正直、夜中に起こされる前提なのか...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T14:40:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack",
-  "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-  "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T14:31:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/at-ma/items/a7321147e295ff226fda",
-  "title": "【禁忌】くそ、持っていかれた。。！AIにメンバーの業務を全部！()",
-  "summary": "いえらぶGROUPでエンジニアをしている玉代勢です！ スキル錬成という禁忌を犯してしまい、AIにメンバーの業務を全部持っていかれてしまったので、その一部始終を共有したいと思います。 今回私たちのチームでは、全業務のAgent Skillsを作成することで、「AIに聞くだけで...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T14:24:32+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
-  "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
-  "summary": "2026年12月1日に、Laravelの書き方をRustで使えるフレームワーク「Laravel Rust」の最初のベータが公開されました。ルーティング、ミドルウェア、セッション、認証、モデル、キューなどをそろえたフルスタックのフレームワークで、基盤はAxumとTokioです。PHPやComposerは使いません。 この記事は、macOSで新しいアプリを作り、/helloにHello, World!を表示するまでの記録です。公式の手順に沿って進め、途中で詰まった4か所と、それぞれの直し方を書きます。 確認した環境は次のとおりです。 macOS（Apple Silicon） Rust 1.1...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T14:15:15+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/sakakitani/items/d1e75cb16e2d7468df24",
-  "title": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた",
-  "summary": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた はじめに プロジェクトの進捗をスプレッドシートで管理している際に、進捗だけ見せたいときはありませんか？ これまでは、canvasで見やすいダッシュボードを作っても、人に見せるにはスプ...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T14:14:17+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler",
-  "title": "The CertiRocq Verified Compiler",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T14:08:49+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261207-winutil",
-  "title": "Windowsの余計な機能を選んで削除できる「WinUtil」、削除だけでなく別PCにも簡単に繰り返し適用可能で手間を減らせる",
-  "summary": "Windows 11を使い始める際は、不要な標準アプリやAI機能の整理・診断データ送信の停止・定番ソフトの導入など多くの初期設定が必要です。さらに別PCのセットアップやOS再インストールのたびに同じ手順を繰り返す負担も生じます。そこで余計な機能を選んで削除でき、アプリの一括導入や設定のエクスポートによって別PCに...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T14:03:27+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-  "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-  "summary": "先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴサで引っかかるんだろうと思いながら本文を読んでみると、 私が個人開発しているOSSの ExStruct が研究実験に使われていました。 もちろん、OpenAIから事前に連絡があったわけでもなく、私自身もこの論文の存在を全く知りませんでした。 せっかくの機会なので、どのような研...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T14:02:27+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gracefulliberty.com/articles/document-everything",
-  "title": "Document Everything",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T13:58:27+00:00",
-  "deadline": null
- },
- {
-  "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-  "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T13:32:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/sale-info/125409",
-  "title": "【Amazon】「OPPO Reno13 A」がセールで約4万円！5800mAh・IP69防水・Felica対応の国内向けミドル機",
-  "summary": "出典： About Amazon Japan Amazonで、11月27日(金)から「 ブラックフライデー 」が開催されています！ 「 OPPO Reno13 A 」がAmazonで約4万円になっています。 詳細・購入はこちら ※商品を購入すると、売上の一部が販売プラットフォームよりデイリーガジェットに還元されることがあります。また、商品の購入はご自身の判断と責任でお願いします。当メディアは、品質・保証・配送・関税等に関する一切の責任を負いません。詳細は必ず販売元でご確認ください。また、技術基準適合証明（技適）に対応していない機器を日本国内で通信（電波を発信）させる行為は電波法違反となる可能性があります。製品の仕様や日本国内での利用ルールをご確認の上、ご自身の責任においてご使用ください。 約4万円でSnapdragon 6 Gen 1は妥当か 搭載チップは公式スペック上、Snapdragon 6 Gen 1です。CPUは最大2.2GHzのオクタコアで、4万円前後のスマホとして処理性能が突出しているわけではありません。この端末の価値は、SoC以外の装備をどこまで評価するかで決まります。 主なスペックは以下の通りです。 SoC：Snapdragon 6 Gen 1（最大2.2GHz） メモリ/ストレージ：8GB/128GB ディスプレイ：約6.7インチ、AMOLED、1080×2400",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T13:00:59+00:00",
-  "deadline": null
- },
- {
-  "url": "https://vitalik.eth.limo/general/2026/05/18/fv.html",
-  "title": "A shallow dive into formal verification",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T12:49:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261207-encryption-breached",
-  "title": "「AIによって暗号化が突破されたのでは？」という推測の続報、新しいアルゴリズムによってNビット楕円曲線鍵がN/2ビットからN/3ビットに低下",
-  "summary": "アメリカ国家安全保障局(NSA)は2026年12月2日に暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を国家安全保障に関わる機関に呼びかけました。NSAの勧告の理由として、AI企業による暗号技術に関する研究成果が原因だとウワサされていましたが、より具体的なウワサとして広く使われている「楕円曲線暗号...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T12:34:53+00:00",
-  "deadline": null
- },
- {
-  "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
-  "title": "What are you doing this week?",
-  "summary": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T12:34:03+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261207-openai-khovanov-homology",
-  "title": "OpenAIが「滑らかな4次元ポアンカレ予想」の反証を主張する未査読論文を公開、数学者が何十年も解決できなかった問題",
-  "summary": "OpenAIがAIを用いて「滑らかな4次元ポアンカレ予想」を反証したとする未査読論文を公開しました。 math/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 at main · openai/math · GitHub https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-h...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T12:29:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-  "title": "ハーネスエンジニアリングの定義を知っておこう",
-  "summary": "ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけではハーネスにはならないのでは？というコメントをいくつかもらっていることに気づきました。もちろんプロンプト=ハーネスではないです。記事の構成としてプロンプトエンジニアリングに少し寄せすぎた & 前提知識をだいぶ端折ってしまっていたなという反省のもと、ハーネスエンジニアリングの定義について短い補足記事を書くことにしました。 ハーネスとは、エージェントを構成す...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T12:27:56+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
-  "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
-  "summary": "Stolen HashiCorp release keys put Terraform and Vault users at risk Two HashiCorp bot accounts pushed secret-stealing workflows to 12 repos, including Vault, Packer and the major Terraform providers. TL;DRWhat happened: On 5 December, two HashiCorp bot accounts pushed malicious branches to 12 has...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T12:21:23+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1",
-  "title": "技術力という枷にハマった学生エンジニアへ",
-  "summary": "※これはあくまでお気持ち表明と同じ学生に向けたエールです。自戒も込めて 技術力とは何か。 手段や手法などを用いて物事を成し遂げる能力 辞書にはこう書かれてた。だから何やねんと思うかもしれない。 じゃあみんな、技術力と聞いて何を思い浮かべた？ コードを書ける？アプリを作...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T12:18:23+00:00",
-  "deadline": null
- },
- {
-  "url": "https://corp.rakuten.co.jp/news/press/2026/1207_01.html",
-  "title": "本日の一部報道について | 楽天グループ株式会社",
-  "summary": "本日の一部報道において、ダークウェブ上で楽天グループの会員情報が販売されている可能性があると報じられております。お客様におかれましては、ご不安を感じていらっしゃることと存じます。 本年10月にインターネット上で同様の情報が確認されて以降、当社では24時間体制でダークウェブの監視を強化し続けておりますが...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T12:07:04+00:00",
-  "deadline": null
- },
- {
-  "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
-  "title": "弊社サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
-  "summary": "時下ますますご清栄のこととお喜び申し上げます。 平素は格別のご愛顧を賜り、厚く御礼申し上げます。 弊社データセンター内にて運用中の管理サーバーにおいて、 第三者による不正なアクセスの痕跡を確認いたしました。 この影響により、安全のため、一部のお客様向け監視サービスや通信サービスを停止しております。 お...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T12:01:35+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/sale-info/125406",
-  "title": "【Amazon】「Nothing Headphone (a)」がセールで約2万！ローラー＆パドルの物理操作・LDAC対応・最大135時間再生のノイキャンヘッドホン",
-  "summary": "出典： About Amazon Japan Amazonで、11月27日(金)から「 ブラックフライデー 」が開催されています！ 「 Nothing Headphone (a) 」 がAmazonで約2万円になっています。 詳細・購入はこちら ※商品を購入すると、売上の一部が販売プラットフォームよりデイリーガジェットに還元されることがあります。また、商品の購入はご自身の判断と責任でお願いします。当メディアは、品質・保証・配送・関税等に関する一切の責任を負いません。詳細は必ず販売元でご確認ください。また、技術基準適合証明（技適）に対応していない機器を日本国内で通信（電波を発信）させる行為は電波法違反となる可能性があります。製品の仕様や日本国内での利用ルールをご確認の上、ご自身の責任においてご使用ください。 LDAC対応のノイキャン機 2万円前後のノイズキャンセリングヘッドホンは選択肢の多い価格帯です。その中で本機は、LDACとハイレゾ認証、3.5mmとUSB-Cの有線接続、2台同時のデュアル接続、8バンドイコライザーまで揃えています。スペック表を見る限り、機能面の抜けが少ない構成です。 上位モデルの「Headphone (1)」は発売時39,800円でした。そのおよそ半額でNothingのオーバーイヤー型に手が届くことになります。 主なスペックは以下の通りです。 ドライバー：40m",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T12:00:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-  "title": "How I Found an RCE on www.google.com",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T11:58:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.kenes.jp/information/20261207-01.html",
-  "title": "カゴヤ・ジャパン株式会社さまデータセンターにおける電源設備障害に関するお詫びとお知らせ｜お知らせ一覧｜株式会社関電エネルギーソリューション",
-  "summary": "この度、2026年11月28日（土）に、データセンター（カゴヤ・ジャパン株式会社さま けいはんなラボ）において、弊社のユーティリティサービス（※1）を採用いただいている電源設備で一時的に電気の供給が停止する事象が発生しました。 カゴヤ・ジャパン株式会社さまをはじめ、データセンターをご利用のお客さま、ならびに...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T11:55:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
-  "title": "【PHP】PEAR/PECL終了のお知らせ",
-  "summary": "PHPのライブラリといえばPackagist・Composerですね。 たくさんの野良ライブラリが公開されており、大盛況となっています。 Composerが市民権を得る前はPHP言語用のライブラリPEAR、C言語用のライブラリPECLが使われていたのですが、様々な事情により...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T11:31:52+00:00",
-  "deadline": null
- },
- {
-  "url": "https://otakuma.net/archives/2026120707.html",
-  "title": "サイバー攻撃対策で「年末年始はサービス停止」 予防的措置に踏み切る企業相次ぐ | おたくま経済新聞",
-  "summary": "建設業界向けのクラウドサービスを手がけるリバスタは12月7日、セキュリティリスクを低減するための予防的な措置として、年末年始のサービス一時停止を発表しました。 対象となるのは、電子マニフェストサービス「e-reverse.com」、産廃処理委託契約サービス「er-contract」、再生資源利用促進支援サービスの3つ。停止期...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T11:30:27+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1",
-  "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
-  "summary": "Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 release post, or […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-12-07T11:21:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/news/2162539.html",
-  "title": "Intel、露光限界の9倍の巨大パッケージを生産開始",
-  "summary": "Intel、露光限界の9倍の巨大パッケージを生産開始",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T11:21:07+00:00",
-  "deadline": null
- },
- {
-  "url": "https://togetter.com/li/2779909",
-  "title": "防犯のプロに「家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？」と聞いたら「しょうゆですね」と言われた…目に入ると相当なダメージになるらしい",
-  "summary": "OTANI Michiko @mori_to_nagisa 「カッとなって殴る」じゃないけど、家の中で急に賊と戦わなくてはならなくなった場合、武器は何ですかね？ と防犯のプロに聞いた際、「しょうゆですね」と言われたことがある。しょうゆの大ボトルの中身を賊に向かってぶちまける。目に入ると相当なダメージになるらしい。 2026-12-07 1...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T11:14:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1",
-  "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
-  "summary": "はじめに こんにちは！一人アドカレ７日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の７日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T11:08:35+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/sale-info/125402",
-  "title": "【Amazon】「Razer DeathAdder V3 HyperSpeed 」がセールで約1万円！26Kセンサー・第3世代光学スイッチ搭載の右手用エルゴノミクス形状",
-  "summary": "出典： About Amazon Japan Amazonで、11月27日(金)から「 ブラックフライデー 」が開催されています！ 「 Razer DeathAdder V3 HyperSpeed 」がAmazonで約1万円になっています。 詳細・購入はこちら ※商品を購入すると、売上の一部が販売プラットフォームよりデイリーガジェットに還元されることがあります。また、商品の購入はご自身の判断と責任でお願いします。当メディアは、品質・保証・配送・関税等に関する一切の責任を負いません。詳細は必ず販売元でご確認ください。また、技術基準適合証明（技適）に対応していない機器を日本国内で通信（電波を発信）させる行為は電波法違反となる可能性があります。製品の仕様や日本国内での利用ルールをご確認の上、ご自身の責任においてご使用ください。 55gの筐体に26Kセンサーと光学スイッチを搭載 注目したいのは、エルゴノミクス形状のワイヤレス機でありながら重量が55gに収まっている点です。左右非対称の形状は手に沿う分だけ筐体が大きくなりやすいのですが、本機は長さ12.2cm×幅6.5cmのサイズでこの重量です。メーカーは質量を中央に寄せた設計としており、スペック表を見る限り、大きく振る操作でも止めやすいバランスを狙っていると推測できます。 スイッチは第3世代Razerオプティカルマウススイッチです。メーカー",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T11:00:21+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.happyfellow.dev/economics-be-damned",
-  "title": "Economics be damned",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T11:00:16+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes",
-  "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
-  "summary": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection. By Ariadne Conill, Kavitha Daula",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T11:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/reporting-bugs-impact",
-  "title": "Getting Heard When Reporting Bugs to Make an Impact",
-  "summary": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion is putting things in writing and replacing severity scores with \"what's the worst outcome\" to be heard and make an impact. By Ben Linders",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T10:13:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/news/2162596.html",
-  "title": "Qualcomm「Arm PCのアプリ互換問題はほぼない。残るは心理的な壁」",
-  "summary": "Qualcomm「Arm PCのアプリ互換問題はほぼない。残るは心理的な壁」",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T10:02:10+00:00",
-  "deadline": null
- },
- {
-  "url": "https://heydonworks.com/article/the-command-element",
-  "title": "The command element",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T09:57:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks",
-  "title": "Test Automation Frameworks in 2026: What The Survey Data Shows",
-  "summary": "Playwright use more than doubled in a year. In the JetBrains Developer Ecosystem Survey 2026, 39.1% of respondents who work on testing use Playwright, up from 18.9% in 2025. That makes it the most-used test framework in our data, ahead of JUnit (30.1%) and pytest (29.3%). Selenium slipped to 23.7%, and Cypress fell to 8.7%. […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-12-07T09:51:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://tech.every.tv/entry/2026/12/05/120000",
-  "title": "MySQL 8.4でINSERTが25倍遅くなった話 - every Tech Blog",
-  "summary": "この記事は every Tech Blog Advent Calendar 2026 の 8 日目の記事です。 はじめに 起きていたエラー change buffer に行き着くまで INSERT でインデックスはどう更新されるか 1 レコードあたり 1.4〜1.8 ミリ秒の内訳 change buffer の仕組み change buffer の対象になるインデックス 変更を溜める場所 溜めた変更が反...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:34:12+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.jnsa.org/seminar/std/2026/index.html",
-  "title": "JNSA標準化部会セミナー「PQC移行 ～「まだ様子見」が許されない理由と今やるべきこと～」",
-  "summary": "耐量子計算機暗号（PQC）への移行は、もはや「様子見」ではなく、具体的な検討を始めるべき局面に入りつつあります。本セミナーでは、政策・規制動向、業界での取り組み、技術的課題、主要ベンダの対応状況を俯瞰するとともに、各分野の専門家による議論を通じて、利用者が今から何を検討すべきか、その第一歩を考えるた...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:27:06+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
-  "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
-  "summary": "SNSには「エンジニア」を名乗る人達が多数いて、「エンジニアは〜」という主語デカ主張が度々炎上する昨今ですが、皆様いかがお過ごしでしょうか。 ソフトウェアに絞ってもWeb系やゲーム、インフラで随分と文化は違いますが、開発に必要な技術を勉強して、仕事なり趣味なりで色々なものを作ってきた人達が、自分達のことをエンジニアと名乗ってきたのかなと思います。 そこにCoding Agentが黒船のごとく現れ、プログラミングを勉強したことがない人でも、欲しいものの仕様を言葉で伝えられればソフトウェアを作れるようになってきました。こと「動くものを速く作る」という点に関しては、散々勉強して手を動かしてきた...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T09:24:34+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
-  "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
-  "summary": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か 東日本旅客鉄道（JR東日本）は12月7日、2027年3月をもってSuicaのイメージキャラクターを卒業する「Suicaのペンギン」について、2027年1月から3月にかけて特別なグリーティングイベントを開...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:22:44+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.cnn.co.jp/world/35255940.html",
-  "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声",
-  "summary": "モスクワの街にいるハト。遠くにロシア外務省の建物が見える/Alexander Nemenov/AFP/Getty Images （CNN） 公園などにいるハトが、実は政府が監視用に飛ばしているドローン（無人機）だとする荒唐無稽な陰謀論は、長年にわたりネット上で嘲笑の的になってきた。しかし、あるロシアの神経技術企業が展開する驚くべき主張...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:20:18+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.afpbb.com/articles/-/3666123",
-  "title": "「中国参加ならAI開発停止を」 アンソロピックCEO",
-  "summary": "米人工知能（AI）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（CEO、2026年11月19日撮影）。(c)CHARLY TRIBALLEAU / AFP 【12月7日 AFP】米人工知能（AI）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は6日、中国の参加を条件に、世界規模でAI開発を一時停止し、その順守状況を検証でき...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:18:29+00:00",
-  "deadline": null
- },
- {
-  "url": "https://buildersbox.corp-sansan.com/entry/2026/12/07/110000",
-  "title": "壊して、見つけて、塞ぐ。mutation testingでテストの穴を埋める - Sansan Tech Blog",
-  "summary": "本記事はSansan Advent Calendar 2026、7日目の記事です。 はじめに こんにちは、技術本部 Data Intelligence Engineering Unit SOCv2 グループの長濱です。 私たちのチームは、外部データから法人・事業所のマスタデータを作り、Sansan Data Intelligenceなどのプロダクトに提供するデータパイプラインとAPIを、Goで開...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T09:10:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56N1Q5aDVxYklJeFZqWFlPY05Kcko1dXBCUTB5a3RFVlczNjVmTmJmSk1remxnazRzTzFVSmk1YmNWT0JfU0VYNmVxMU1rbkZzLWhFVl9XMkIwZjg4X1FmWWVrcWRLVGlvNEotcg?oc=5",
-  "title": "北海道銀行と別海町、東京大が連携協定 学生呼び込み課題解決を模索 - 日本経済新聞",
-  "summary": "北海道銀行と別海町、東京大が連携協定 学生呼び込み課題解決を模索 日本経済新聞",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-07T09:04:51+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125442",
-  "title": "TECNO「Future Lens 2026」発表！2億画素センサー1枚の上で3本のレンズを回して切り替えるカメラ構想",
-  "summary": "TECNOは、年次のイメージング技術プロジェクト「Future Lens 2026」で、スマートフォンカメラのコンセプト3種を公開しました。目玉は、200MP（2億画素）のセンサー1枚の上で3本のレンズを回転させ、超広角・メイン・望遠を切り替える「One-Sensor, Full-Focal Architecture」です。高さ32mmの外付け望遠レンズと、360度を1回で写すカメラも披露されました。製品化や価格は未発表ですが、センサーを増やし続けてきたカメラ設計に、別の道筋を示す内容です。 200MPセンサー1枚を3レンズで共有 One-Sensor, Full-Focal Architectureは、1/1.56インチ・200MPのセンサー1枚を、焦点距離が固定の3本のレンズで共有する構造です。レンズは15mm F1.8の超広角、23mm F1.8のメイン、70mm F2.8の望遠で、回転するターンテーブルに載っています。カメラアプリで焦点距離を選ぶと、ピエゾアクチュエーターがターンテーブルを回し、選んだレンズをセンサーの真上へ移動させます。モジュールを手で回して切り替えることもできると報じられています。 超広角とメインはセンサーの全域を使って200MPで記録し、望遠はセンサー面積の4分の1を使って50MPで記録します。望遠側は使う範囲が狭いぶん、レンズのイメージサークルが小さ",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T09:00:54+00:00",
-  "deadline": null
- },
- {
-  "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
-  "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T08:50:45+00:00",
-  "deadline": null
- },
- {
-  "url": "https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html",
-  "title": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
-  "summary": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T08:32:06+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMnZMenlST1ZJaVA1cnRTUG9QQ1pZTnAtNXFBaE5UYS10UXQwNl9pbjB2ZnN5MEhLMXNzOXBkeU01ekQzblBSOVN5eTA4Rm9lWHltb1Z6SElqS0h4Z0xTNldaNld6bC0teFE?oc=5",
-  "title": "キャリアボット、大学キャリアセンター向け「面接コーチAI」の提供を全国へ拡大 - PR TIMES",
-  "summary": "キャリアボット、大学キャリアセンター向け「面接コーチAI」の提供を全国へ拡大 PR TIMES",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T08:30:02+00:00",
-  "deadline": null
- },
- {
-  "url": "https://noteflakes.com/articles/2026-12-07-steadfast-update-3",
-  "title": "Steadfast Update III - It's Coming Together",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-07T08:18:16+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125437",
-  "title": "6.9インチiPhoneの半分の高さに畳める「iPhone Duo Flip」コンセプト登場。閉じたまま返信・決済・自撮りが完結する縦折り案",
-  "summary": "イタリアのデザイナーAntonio De Rosa氏（ADR Studio）が、縦折り型iPhoneのコンセプト「iPhone Duo Flip」を公開しました。Appleの製品ではないデザイン案で、6.7インチの画面を6.9インチiPhoneの約半分の高さに折りたたみ、背面に4,800万画素の3眼カメラと3.1インチのカバーディスプレイを備えます。Apple初の折りたたみ「iPhone Duo」（国内36万4,800円から）が横開きを選んだなか、縦折りならどうなるかを数値で示した内容です。 カメラを囲む画面と3眼カメラの設計 閉じた状態のサイズは84.3 × 76 × 12.4mm、開いた状態は164.7 × 76 × 5.8mmで、重量は205gです。6.9インチのiPhone（高さ163mm）と比べると、閉じたときの高さはほぼ半分に収まります。インナーディスプレイは6.7インチのLTPO OLEDで、最大120Hzに対応します。 いちばんの特徴は、背面に置かれた3.1インチのOLEDカバーディスプレイです。カメラの横から周囲へ回り込む形で表示領域を確保しており、通知やウィジェットの確認、メッセージの返信、音楽の操作、マップの表示、Walletでの支払い、通話の応答を閉じたままこなせます。背面カメラで構図を確かめながら自撮りできる点も、縦折りならではの使い方です。 カメラは4,",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T08:00:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres",
-  "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
-  "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T07:51:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://pc.watch.impress.co.jp/docs/news/2162542.html",
-  "title": "既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ",
-  "summary": "既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T07:44:12+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
-  "title": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」 変わる自作PCのトレンドと100万円切りGB10スパコン登場",
-  "summary": "予算の過半はグラボに――品薄と高騰で進む「PC一式買い」 変わる自作PCのトレンドと100万円切りGB10スパコン登場：古田雄介の「アキバPickUp！」（1/4 ページ） アキバ速報でも触れたが、ハイエンドクラスのグラフィックスカードが街全体で品薄になっている。単品で買えるGeForce RTX 5070 Ti以上のカードが払底している...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T07:38:29+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769",
-  "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明",
-  "summary": "富士通が12月4日に発表したフルスクラッチ国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」について、「蒸留は一切行っていない」と、開発に携わった同社人工知能研究所の研究ディレクター・市川佑馬氏がXに投稿した。一部で蒸留を疑う声があったが、直接否定した形だ。 PHOTON 35B A3Bは、Transformerベースのオープンウェイ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T06:59:21+00:00",
-  "deadline": null
- },
- {
-  "url": "https://japan.cnet.com/article/35255941",
-  "title": "Google、言葉だけでゲームを作れるAI「Pillowfort」公開 日本でも無料",
-  "summary": "Pillowfortはブラウザー上で動作し、個人のGoogleアカウントでログインすれば無料で試せる。ただし、ヘルプによると、ゲームの生成回数には週単位とセッション単位で上限がある。 ゲームのアイデアを文章で伝えるほか、手描きのスケッチや自作の画像を取り込んで制作を始めることもできる。GoogleのAIモデル「Gemini 4」...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T06:42:49+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
-  "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
-  "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls. By Daniel Curtis",
-  "source": "InfoQ",
-  "kind": "news",
-  "published": "2026-12-07T06:39:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CMEZIZkJtd0x1YXdubzRScWFCRjlKQXhzVzVaNmFKOURDNUlabEhBWmZuemFiandxb2VJa0QwTzVRMTdrTmNNek11R0R2c2hT?oc=5",
-  "title": "【女子１部,２部】学習院大、防衛大校が１部残留 上智大と東大は昇格ならず／関東学生ホッケー秋季リーグ - マイホッケー",
-  "summary": "【女子１部,２部】学習院大、防衛大校が１部残留 上智大と東大は昇格ならず／関東学生ホッケー秋季リーグ マイホッケー",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-07T06:32:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/harunatotsuka/items/204ce69a66be7664dc84",
-  "title": "Knowledge Catalog の用語集で、AI に集計の定義を伝える！【Google Cloud で業務効率化】",
-  "summary": "はじめに AI に「期限切れのタスクは何件？」と聞いたら、思っていたのと違う件数が返ってきた、ということはありませんか？ よく見ると、いったん止めている保留のタスクまで数えていたりします。 AI は、チームで決めている数え方までは知らないので、データから読み取れる範囲で考...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T06:13:07+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/sale-info/125398",
-  "title": "【Amazon】「Xiaomi REDMI Watch 6 Lite」がセールで約6,500円！1.96型有機EL・常時表示・Bluetooth通話対応",
-  "summary": "出典： About Amazon Japan Amazonで、11月27日(金)から「 ブラックフライデー 」が開催されています！ 「 Xiaomi REDMI Watch 6 Lite 」がAmazonで約6,500円になっています。 詳細・購入はこちら ※商品を購入すると、売上の一部が販売プラットフォームよりデイリーガジェットに還元されることがあります。また、商品の購入はご自身の判断と責任でお願いします。当メディアは、品質・保証・配送・関税等に関する一切の責任を負いません。詳細は必ず販売元でご確認ください。また、技術基準適合証明（技適）に対応していない機器を日本国内で通信（電波を発信）させる行為は電波法違反となる可能性があります。製品の仕様や日本国内での利用ルールをご確認の上、ご自身の責任においてご使用ください。 約6,500円でGPS内蔵 この機種の価値は、GNSSチップを内蔵している点にあります。スマートフォンを持たずに走っても、ウォッチ単体でルートを記録できます。 同時発売の3機種のうち、衛星測位に対応するのは本機だけです。下位の「REDMI Watch 6 Active」は市場想定価格が5,580円（税込）です。市場想定価格ベースで比べると、今回の価格なら差額は約900円に縮まります。屋外のランニングやサイクリングを記録したい人には、本機を選びやすい価格差です。 主なス",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T06:00:06+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-  "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-  "summary": "こんにちは。ぷーじ（@yug1224）です。 判定ロジックのテスト、例を並べる形で書いていませんか？ 私たちのチームもそうでした。書いた組み合わせは確かめられますが、書かれていない組み合わせや、どのテストも見ていない分岐は、テストを書いた人が気づいた範囲でしか見つかりません。 AI が実装の大部分を書くようになり、私たちのチームでは「ルールに合っているかの判定は CI と AI に寄せ、人は判断に集中する」と決めました。判定ロジックの約束が守られているかも、人が全組み合わせを追うのではなく仕組みで判定したい。そこで、日本時間の 2026-12-04 に公開されたばかりの TanStack...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T06:00:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://blog.jetbrains.com/mps/2026/12/mps-projectional-agent-plugin-marketplace",
-  "title": "You Can Now Update the MPS Projectional Agent Toolkit Between Official MPS Releases",
-  "summary": "For those using the MPS Projectional Agent Toolkit (PAT), you can now update the plugin to the latest version on JetBrains Marketplace, even between official MPS 2026.1.x and 2026.2.x bug-fix releases. You no longer need to wait for an official MPS release to get the latest improvements and fixes. How to update between releases Starting […]",
-  "source": "JetBrains",
-  "kind": "news",
-  "published": "2026-12-07T05:29:03+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMDY3VFBma1Z0ekJPaWVncUpDQ29kSk5QX3ZVOEQxUWJBZDJDbERTRU9ZaGlqWXItdEFTODVaOWgzeTNZaUhWenpqOUN6UjRsb0tOTlFLOEVnZlhUM0RqRTFmUTBNeHluaS1JMUVkYmw2aDVNeUotZnZ1TEpjXzlZcjdXZE5yODIzVDNfYU5fUFpwTmRnZ3ctcmEwLUhQSzBCNllWWThBNjNQODlvbFdlUXgwZzBrZzM4VXNUYVJSTk9rSFpONzFWOTFBdE1wUi1qZzFhYU9wQkZXYXY4YTRjWUFTRTA?oc=5",
-  "title": "学生は月額480円で2億曲以上が聴き放題 AWAが新たな音楽サブスク「ABEMA MUSIC by AWA」提供開始 - 山陽新聞",
-  "summary": "学生は月額480円で2億曲以上が聴き放題 AWAが新たな音楽サブスク「ABEMA MUSIC by AWA」提供開始 山陽新聞",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T05:18:24+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day",
-  "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
-  "summary": "スライド概要 2026/08/16 3日間でアプリ・サービスをローンチせよ！AIAU Craft Day https://aiau.connpass.com/event/401500/",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T05:16:49+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/sale-info/125394",
-  "title": "【Amazon.co.jp限定】「Lenovo Tab One」がセールで約2.5万円！320gの軽量ボディでDolby Atmos対応",
-  "summary": "出典： About Amazon Japan Amazonで、11月27日(金)から「 ブラックフライデー 」が開催されています！ 「 Lenovo Tab One 」がAmazonで約2.5万円になっています。 詳細・購入はこちら ※商品を購入すると、売上の一部が販売プラットフォームよりデイリーガジェットに還元されることがあります。また、商品の購入はご自身の判断と責任でお願いします。当メディアは、品質・保証・配送・関税等に関する一切の責任を負いません。詳細は必ず販売元でご確認ください。また、技術基準適合証明（技適）に対応していない機器を日本国内で通信（電波を発信）させる行為は電波法違反となる可能性があります。製品の仕様や日本国内での利用ルールをご確認の上、ご自身の責任においてご使用ください。 320g・8.7型の「持ち歩けるサイズ」が最大の特徴 この製品の価値は、処理性能よりもサイズにあります。本体は約320g、厚さ約9mmで、10〜11型クラスより明らかに軽く、通勤中の電子書籍や寝転がっての動画視聴に向いた大きさです。 主なスペックは以下の通りです。 ディスプレイ：8.7インチ IPS、1340×800（16:10） SoC：MediaTek Helio G85（最大2GHz） メモリ／ストレージ：4GB／128GB（microSDは最大1TBに対応） OS：Android 1",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T05:00:33+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kYWlOV0FlZHh4Skh5NG5Pd3ZGQ29sWF81UnlFWHY2Q1R6d1VhUW9CbGl4REdfblgtRTcxVUVEc19pYUM5Y2VsT3ZYeE5ZMWZ3b2gzMmZnc1RIV3g5ME1yNzlxMndmVE9N?oc=5",
-  "title": "8TH SINGLE『相思想愛』リリース記念！DXTEENのファンラウンジ開催キャンペーンを実施決定！ - ニコニコニュース",
-  "summary": "8TH SINGLE『相思想愛』リリース記念！DXTEENのファンラウンジ開催キャンペーンを実施決定！ ニコニコニュース",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T04:51:39+00:00",
-  "deadline": null
- },
- {
-  "url": "https://posfie.com/@nirvana_oppai/p/3Ol2hHw",
-  "title": "攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻殻機動隊すぎ」「第三次世界大戦、提供はAWS」→攻撃側のポート開けっ放しで全部バレる",
-  "summary": "StudioYebisu @studio_yebisu うぉ…これがポストAIのセキュリティか… 「攻撃AI vs 防御AI」のガチバトルが起きてたらしい。 Perplexityが公開した2週間の戦いの記録が、映画みたいや。攻殻機動隊すぎｗｗ 攻撃AIの狙いは、最新AIをタダで使い放題にするための「合鍵」 人間のハッカーがやったのは「最初の命令1発だけ」 ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T04:49:09+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zbXYzalhQckpFdzQzUGFjYjJBQ2JTMlhYZmZkOHBTRGdVdDRyWHBkUi1NR01fbTZCdldGNGw5NkpHU1dQdGZ6WFl4a1dsYUo3eFNmZ25iX3RIUmlnbDAzZVVxeWlMRnlfaUE?oc=5",
-  "title": "【最大43%OFF】江戸前汽船 海の上での食べ飲み放題が5,000円！大好評「U25学割キャンペーン」を冬にも開催！ - PR TIMES",
-  "summary": "【最大43%OFF】江戸前汽船 海の上での食べ飲み放題が5,000円！大好評「U25学割キャンペーン」を冬にも開催！ PR TIMES",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-12-07T04:47:19+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZ3Vad0FQZ3N1UnZaMlc2YUh0TlI1UUNrOUxwa1QyTGxlenlJRmVaU1pUeTRXaHZveEdWZlhwUndmWU0wN25XVXdaUTlmTkVobTB6emRreWFCeV9UOXpOdzJaWHlJQVA2Y1E?oc=5",
-  "title": "【鴨川シーワールド】入館料金の割引＆売店・レストランの5%OFF！メイクも吹き飛ぶ大迫力！？シャチのジャンプで最高の思い出づくりを！！学生旅を手厚く応援「鴨シー学割キャンペーン」開催 - PR TIMES",
-  "summary": "【鴨川シーワールド】入館料金の割引＆売店・レストランの5%OFF！メイクも吹き飛ぶ大迫力！？シャチのジャンプで最高の思い出づくりを！！学生旅を手厚く応援「鴨シー学割キャンペーン」開催 PR TIMES",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-12-07T04:30:01+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/lee-jiwon/items/9c05d4b32689ad56beb9",
-  "title": "エンジニアになって、大学で学んだUI/UXを考え直した",
-  "summary": "はじめに 韓国の大学で、ダブルメジャーの一環としてUI/UXを学びました。今、AIを使いながら開発するなかで、そのときに学んだことを思い出す場面が増えました。 AIを使うと、実装のたたき台から画面案やレイアウトまで、以前よりずっと早く形にできます。私自身、エンジニアとして...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T04:09:22+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/uehaj/items/8fec0c0f5488007fffea",
-  "title": "ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building) - Qiita",
-  "summary": "NTTテクノクロスの上原です。 この記事はNTTテクノクロス Advent Calendar 2026（シリーズ2）、7日目の記事です。 🟥 はじめに 当社では社内向けのソフトウェアファクトリー「CollabFactory Forge」を開発し、評価を開始しました。開発したのは、GitLabなどにイシューを登録すると、自動的にサーバ側で実装し、MR（マー...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T04:07:21+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125434",
-  "title": "「Motorola Razr Flex 27」画像が流出！Galaxy Z Fold 8より小さい横長フォルダブル",
-  "summary": "Motorolaの未発表フォルダブル「Razr Flex 27」の公式プレス画像とされるものが、透かしのない状態で流出しました。著名リーカーのEvan Blass氏がXに投稿したもので、ホワイトとPantone「Botanical Garden」の2色が確認できます。Samsung「Galaxy Z Fold 8」やApple「iPhone Duo」と同じ横長タイプながら、ひと回り小さく、価格も抑えられる見込みです。発表日は公表されておらず、2027年初頭の登場が有力視されています。 閉じて110×76mmの小型ボディか リーク情報によると、カバーディスプレイは4.97インチ（1736×1140）、内側のメインディスプレイは6.92インチ（2364×1728）で、メイン側は最大165Hz駆動とされています。本体サイズは閉じた状態で110×76×12.6mm、開いた状態で110×149×5.8mm、重量は215gと報じられています。閉じれば手のひらに収まる幅と高さで、開けば小型タブレットに近い横長の画面を使える構成です。 今回の画像では、背面に織物のような質感のテクスチャが施されている様子が分かります。右側面には電源キーと音量キーが並び、天面にはもう1つ独立したボタンが確認できます。用途は明らかになっていませんが、Moto AIを呼び出す「AIキー」と見る向きが有力です。 背面カメラ",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T04:00:49+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-  "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-  "summary": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは、ウェルスナビで技術広報をしている安田です。 カンファレンス協賛に関わったことがある人なら共感できると思いますが、一口に協賛といっても、企画、デザイン、ノベルティや備品の手配、登壇準備、当日の運営まで、協賛はめちゃくちゃやることが多いです。協力してくれる関係者の皆さんには毎度頭が上がりません。 そういうわけで、タスクに追われてバタバタ準備が進んでしまうことも多いですが、その中で「そもそも自分たちは何のために協賛していて、どういうスタンスでその場に立ちたいんだっけ？」と考える瞬間が何度も出てきました。 今回は初心...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T04:00:05+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WTF6aDBQSHVFWHpaeXN6NUhyQTEzal9LN1JwbVlhMmtFNVI0VENNLWNkUWtVSy1HNnl1b0hhMXM3ajR2LTdGUlZFYkNfanZ0eEJkZ2VQMHRyNFpMMjBveXprQ3E2cDNuWWc?oc=5",
-  "title": "キャリアボット、フィジカルAIに対応した就職・キャリア支援サービスを開発 - PR TIMES",
-  "summary": "キャリアボット、フィジカルAIに対応した就職・キャリア支援サービスを開発 PR TIMES",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T03:30:02+00:00",
-  "deadline": null
- },
- {
-  "url": "https://anond.hatelabo.jp/20261207120433",
-  "title": "旧NotebookLMこと「Gemini Notebook」に追加されたウェブサイト作成機能がマジです..",
-  "summary": "旧NotebookLMこと「Gemini Notebook」に追加されたウェブサイト作成機能がマジですごい。 https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/ https://support.google.com/gemininotebook/answer/18945748?hl=ja 使い方は簡単で、好きなソースを突っ込んで、チャット欄に「〜をウェブ...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T03:05:46+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjYUVfRmo3X29DRU1JUVNQSDk2a2NDcV9POUNjQzBkZXhIMEIwNEtuSGs0S1RJT2ltdTFpaEdSYmFhVmJTeE9YZkRncmRnUldXRUtkNFZLaGVUMmo5RWl4TktMNGZEekE?oc=5",
-  "title": "Framestore の『プロジェクト・ヘイル・メアリー』事例を聞ける「Houdini Master Class 2026」 - CGinterest",
-  "summary": "Framestore の『プロジェクト・ヘイル・メアリー』事例を聞ける「Houdini Master Class 2026」 CGinterest",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T03:03:40+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125431",
-  "title": "Galaxy S27 Ultraは輝度3,000nitsに向上とリーク、3倍望遠は2億画素の切り出しズームへ",
-  "summary": "Samsungの次期フラグシップスマートフォン「Galaxy S27 Ultra」について、ディスプレイのピーク輝度が3,000nitsに引き上げられるというリーク情報が出てきました。現行のGalaxy S26 Ultraは最大2,600nitsで、実現すれば屋外での見やすさが一段上がります。カメラでは、専用の3倍望遠を廃止しつつ、2億画素のメインカメラを切り出す「仮想3倍ズーム」を用意すると伝えられています。同機は未発表で、価格や発売日は公表されていません。 3,000nitsと仮想3倍ズーム リーカーのIce Universe氏は、Galaxy S27 Ultraのピーク輝度が3,000nitsに達するとXに投稿しました。Galaxy S26 Ultraの公式仕様は最大2,600nitsで、UltraモデルはGalaxy S24 Ultraから3世代にわたってこの数値に据え置かれてきました。400nitsの上積みは、直射日光の下で地図や写真を確認する場面での見やすさにつながります。 輝度の向上は、のぞき見を防ぐ「プライバシーディスプレイ」との相性でも意味があります。Galaxy S26 Ultraで初めて搭載されたこの機能は、有効にすると輝度が大きく下がり、日中の屋外では見づらくなると指摘されてきました。パネル側の明るさに余裕が生まれれば、この弱点は緩和されると考えられます。 ",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T03:00:18+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-  "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-  "summary": "GitHub Actionsを使っていると、別リポジトリのファイルを読み書きしたいことがあります。こういったクロスリポジトリアクセスでは、基本的にGitHub App Tokenを使います。 筆者自身はこれまで、別リポジトリのファイルアクセスに、何の疑いもなくContentsパーミッション（contents: writeなど）を使っていました。しかし最近、もっとよい方法があることを知りました。それが「Single fileパーミッション」です。知名度が低すぎて泣けるので紹介します。 たとえばアプリケーションのコードとデプロイ設定を、別々のリポジトリで管理しているとしましょう。コンテナイメ...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T02:47:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXT2tUQzgzZjRJU21nRHpUWGF0VFEzWHNWM0xQMEdqSXlJck1qMU9hQWVEbExEY0swT25QT3gwMmZVYXpCOWFrSHFrb1hmM1JucXRHcUpFRmsyVmVNcWgtczl4N3BmTkk?oc=5",
-  "title": "「鴨シー学割キャンペーン」開催 - 鴨川シーワールド",
-  "summary": "「鴨シー学割キャンペーン」開催 鴨川シーワールド",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-12-07T02:46:20+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qaE9FVlBhWndaMlgtX3NzOUE1ZnlmNHluRkxRUFBDZkc2cEx2S0hSclE1SDVTMkZRMWtZQTRQaGR2Mmxtb09aZFh4azF3VDdsYUJjX1Rscm1ubVNIbE5NcDYwRVRKcmVtRGFpSG45N1ZEYVZhOUE?oc=5",
-  "title": "デビュー5周年記念ベストアルバム『ANCHOR』リリース記念！メンバーの限定ボイスもオンエアする特集リスニングパーティ - ニコニコニュース",
-  "summary": "デビュー5周年記念ベストアルバム『ANCHOR』リリース記念！メンバーの限定ボイスもオンエアする特集リスニングパーティ ニコニコニュース",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-07T02:45:22+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
-  "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
-  "summary": "この記事は AI Shift Advent Calendar 2026 の 7 日目の記事です。 こんにちは☀️ 株式会社AI Shiftでフロントエンドエンジニアをしているさっちゃんです！（X：おさわ / 吉岡 爽） 本記事では、A2UI と AG-UI を 7 ステップで組み立ててみました。LLM はまだつながず、決まった JSON を返すだけのモックのエージェントで、画面が届いて操作が戻るまでの流れを確かめています。 題材は「出張申請フォーム」です。 A2UI：エージェントが「どんな画面を出すか」を JSON で返すための仕様です。画面側はあらかじめ用意した部品の一覧（カタログ）だ...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T02:15:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gihyo.jp/article/2026/12/blender-basics-88",
-  "title": "Blenderでノードを実際に使ってみよう ～ノードを入力する画面の見方など～",
-  "summary": "本連載は、Blenderの基本的な知識、機能についてイラストを交えながら紹介していくものです。第88回目は、Blenderに用意されているノードについて、概要を見ていきます。",
-  "source": "gihyo.jp",
-  "kind": "news",
-  "published": "2026-12-07T02:04:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://daily-gadget.net/smartphone_tablet/125424",
-  "title": "「Librem 5 v2」がSpacemiT K3採用で性能向上。携帯時4コア、ドック時8コアで動くLinuxスマホ",
-  "summary": "Purismは2026年12月3日、開発中のLinuxスマートフォン「Librem 5 v2」のプロセッサを、従来案の「SpacemiT K1」から上位の「SpacemiT K3」へ切り替えると発表しました。クラウドファンディングの価格は1,599ドル（約25万7,000円）のまま変わらず、出荷は2028年4〜5月が目標です。RVA23プロファイルに対応した8コアのRISC-V SoCを積み、携帯時は4コア、ドック接続時は8コアで動く構成が、今回の変更の見どころです。 SoCはK1からK3へ、価格は据え置き K3は、中国のSpacemiTが手がける8コアのRISC-V SoCです。CPUコアは最大2.4GHzで動作する「X100」で、SpacemiTはArmのCortex-A76を比較対象に挙げています。K1の「X60」コアはSpacemiTの公称でCortex-A55比約30%高速という位置づけだったため、コアの格が一段上がります。Purismは、マルチタスクやソフトウェア開発、メディア処理、デスクトップ向けアプリで余裕が増すと説明しています。 コアの使い方は、利用シーンで切り替わります。バッテリーで動かすモバイルモードでは4コアだけを使い、ドックにつないだデスクトップモードでは8コアすべてを使う設計です。K3を載せた開発ボードはTDPが15〜25Wとされ、冷却ファンを必要としま",
-  "source": "RSS: デイリーガジェット",
-  "kind": "news",
-  "published": "2026-12-07T02:00:58+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4bExyb2UzWVpOODlxVjB0bF9ITVppZEZ0WVliSDFnYW1iZVdYd2t2UDI3VFRDSG9hWFQ5ZDEwX1JWaG85WDZISjFDWXk1X1l1OU9GbTJ2REZ3TzJlR3dmcnNwbko?oc=5",
-  "title": "GMOメディア---AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始 - TradingView",
-  "summary": "GMOメディア---AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始 TradingView",
-  "source": "Google News: 教育無償提供",
-  "kind": "news",
-  "published": "2026-12-07T01:54:57+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnh0cGttcXpwTEFKWC1ENS05N3FHUHpMLXNsQ1hVanJSTUV6M0JFTExWX0c4ZUstcDBUT3BidkxGcjhaZmJyZ0ZadnQxZHBxaUNKemFiMlJQUmwxbzM5bXNtcV9TMFo5LW5OYWVrTzdRemZJZzF6dGFIa01EZ2ZoNWk2elc1MUI5blNNS9IBjAFBVV95cUxOSnh0cGttcXpwTEFKWC1ENS05N3FHUHpMLXNsQ1hVanJSTUV6M0JFTExWX0c4ZUstcDBUT3BidkxGcjhaZmJyZ0ZadnQxZHBxaUNKemFiMlJQUmwxbzM5bXNtcV9TMFo5LW5OYWVrTzdRemZJZzF6dGFIa01EZ2ZoNWk2elc1MUI5blNNSw?oc=5",
-  "title": "GMOメディア---AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始 - ｄメニューニュース",
-  "summary": "GMOメディア---AI検索での引用・言及状況を計測する新サービスを広告主向けに提供開始 ｄメニューニュース",
-  "source": "Google News: 教育無償提供",
-  "kind": "news",
-  "published": "2026-12-07T01:54:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://ascii.jp/elem/000/004/458/4458325",
-  "title": "AI動画は「ガチャ」から演出へ 2人のクリエイターに学ぶ最新制作術 (1/4)",
-  "summary": "今年、動画AIの性能向上が進み、かなり本格的な映像作品が登場するようになってきました。作り手にとって重要なのが、どうすれば制作意図をAIに適切に理解させ、1本の映像を作り上げられるのかということです。7月末にリリースされたByteDanceの動画生成AI「Seedance 2.5」は画期的な能力を持っています。「プリビズ」と...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T01:52:08+00:00",
-  "deadline": null
- },
- {
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kYi15WkZXTVdXQ1BWMzFKNWhnYmpUN2xmTlJvVGw2SXpjVS1qemF3TWROVlpaYXJTdmZmM2VfUUJUQWkzM014SXNaU01IZVg5SGpzMw?oc=5",
   "title": "無料の「AI研修」に学校・教育委員会向けの機能を追加 教職員研修の受講管理と、生徒がメールアドレスなしで学べる授業のク - ニコニコニュース",
   "summary": "無料の「AI研修」に学校・教育委員会向けの機能を追加 教職員研修の受講管理と、生徒がメールアドレスなしで学べる授業のク ニコニコニュース",
@@ -2151,141 +2459,6 @@
   "published": "2026-12-07T01:45:17+00:00",
   "deadline": null,
   "checked": true
- },
- {
-  "url": "https://zenn.dev/gennei/articles/c930a338308701",
-  "title": "もっと暇になろう。そして実験をしよう。",
-  "summary": "この記事は株式会社カオナビ Advent Calendar 2026 6日目の記事です。 AIで仕事が進むようになりました。うれしくて、もっと成果を出そうと、ひとつ終わると次の仕事を探していた。でも、これではずっと忙しい。学ぶ時間もない。 AIが調査や実装を進めても、その方針でよいか、変更を採用してよいかを判断するのは人間だ。そこで自分が判断できなければ、仕事は止まる。AIに任せられることが増えるほど、自分の判断がボトルネックになる。 自分の場合、AIで早く終わったぶんまで、次の仕事で埋めようとしていた。そこで、自分の仕事を終えたあとの時間を、やってみたかったことに使ってみた。AIをどう...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T01:09:25+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeE9QWVFLUHhnRkg1N1MxMWMxR1lLZ0x2WFpyUzVyYUxsSXhNTjlsTUVjbmNrZzNYYUVwem9UNHFnU05YUU1oM1dncUxJcEZ6LUtYOU9nSGxCU3c?oc=5",
-  "title": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 - 共同通信PRワイヤー",
-  "summary": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 共同通信PRワイヤー",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-07T01:01:51+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iQmN5d29mU1hkcXFPNkR1dGh1SnZ0VDFjOU1iell0VW11SHNodlFCQ01KR1hneTFwQTZVSUNPRkNpOUljVkxsRTVwWlFyZ0dFUEZPVWtTU1k0M1c1X3lYalFR?oc=5",
-  "title": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 (2026年12月7日掲載) - ライブドアニュース",
-  "summary": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 (2026年12月7日掲載) ライブドアニュース",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-07T01:01:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbUUxTFBNOGpXQlpNbktIeXZLd2wyYlpCUVRLSG5rdnNYVjRYVmtWNmFmajQ2QnNoeGdMMGFucHB0Rmd2SlNQdkprV3FtakVDelVpci1NWGhhSnJDSXc?oc=5",
-  "title": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 - 沖縄タイムス社",
-  "summary": "Ｓｋｙ株式会社が「東京大学創立150周年記念」学生応援企画 150円特別メニュー提供に協賛 沖縄タイムス社",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-07T01:01:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LZU9NYU9pajVaR2tVSFViZHh1eTBOaDlHNHFnX1ljZTJaX0MyYkFLXzRfaklPdTdlS2RWTTAwSkk4Y09ZeHI0TjdfSkltVkxjV2lOcDNsY08yNU9BNVVVNHpRM3NrNzg2VFE?oc=5",
-  "title": "プラザクリエイト、映画『VIVANT』に作品協力 - PR TIMES",
-  "summary": "プラザクリエイト、映画『VIVANT』に作品協力 PR TIMES",
-  "source": "Google News: 学割サブスク",
-  "kind": "news",
-  "published": "2026-12-07T01:00:02+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48",
-  "title": "数学の未解決問題に挑戦してみた",
-  "summary": "※風邪をひいており、まとめ方が適当になっております。後日補強しますので、ご理解ください。 はじめに 先月、Levent Alpöge さんが OpenAI のフロンティアモデルを用いてリーマン予想を証明したと発表しました。それに便乗して一素人がAIを用いて数学の未解...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T00:53:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/taka_xin/items/4150bee6adb63f4564c8",
-  "title": "[AI利用無し]【実務未経験からエンジニアになって3年】挑戦を続けて広がった視野とキャリアを語ってみた",
-  "summary": "はじめに はじめまして。 過去に私の記事を読んでくれたことがある方はお久しぶりです。 私は、約３年前に実務未経験でエンジニアに転職しました。 その３年間は楽しく、そして濃い時間だったと深く感じています。 そんな３年間を振り返る記事にしようと思います。 これからエンジニア...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-07T00:12:13+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gigazine.net/news/20261207-adguard-vpn",
-  "title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能",
-  "summary": "ホテルやカフェなどの公衆Wi-Fiで通信を保護したいときや、海外から日本のサーバーを経由して普段使うサービスにアクセスしたいときなどに役立つのがVPNです。AdGuardが提供している「AdGuard VPN」にはVPN接続中にウェブページやアプリに表示される広告をブロックする設定もあるということで、IPアドレスや広告の表示が...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-07T00:01:43+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-  "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-  "summary": "データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだけ変わったのかは分かりにくいと感じていました。 そこで、2021年に発売されたミドルレンジのGPUであるRTX 3060と、RAM 32GBを搭載した自宅のPCを使い、次の3つを調べました。 同じPCで動くモデルの精度は、この1年でどれだけ向上したのか 精度と速度はどのような関係にあり、推論エンジンの更...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-07T00:00:08+00:00",
-  "deadline": null
- },
- {
-  "url": "https://gihyo.jp/article/2026/11/ai-governance-model-02",
-  "title": "AIガバナンスの運用モデルを見直す［後編］ ―AI活用の拡大に対応する体制と導入の進め方",
-  "summary": "本稿では前後編の2回にわたり、この状況に対応するためのAIガバナンスの運用モデルを解説します。後編となる今回は、各チームのAI活用を妨げずにガバナンスを全社に行き渡らせる運用モデルと、その導入の進め方を取り上げます。",
-  "source": "gihyo.jp",
-  "kind": "news",
-  "published": "2026-12-07T00:00:00+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqMkV6Sjg4VTNsbGpDc21NQ00wcmstSWhEWTUyaEdHeFB1R193akdTZFAtVnpudHBNSWNVY1Z1S3A5OXYydXp5Y3NYNA?oc=5",
-  "title": "博報堂と東大、学生ブランドコンテスト「第15回 BranCo!」決勝プレゼン開催 12月19日、テーマは『応援』 - プリント&プロモーション",
-  "summary": "博報堂と東大、学生ブランドコンテスト「第15回 BranCo!」決勝プレゼン開催 12月19日、テーマは『応援』 プリント&プロモーション",
-  "source": "Google News: 東大",
-  "kind": "news",
-  "published": "2026-12-06T23:49:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BOG1pR0dLUFNMZFhBT093S3BlXzNQQlBqcFVSa2EzTGpGVHpCTWtaUEh0N3BXajg2ODQ1V1F4UXdSWGpMZHRnRkRHanNfb3VVQzhua2g2TW5PNFVqaElGV3BvcjhvUDg3T1pBYmFR?oc=5",
-  "title": "「AIの神様」Hintonの放射線科医予測、根拠は元PhD学生が働いていた一人の放射線科医だった — シリコンバレーのAI予測を鵜呑みにしてはいけない理由 - フリーランスジョブ",
-  "summary": "「AIの神様」Hintonの放射線科医予測、根拠は元PhD学生が働いていた一人の放射線科医だった — シリコンバレーのAI予測を鵜呑みにしてはいけない理由 フリーランスジョブ",
-  "source": "Google News: 学生無料ツール",
-  "kind": "news",
-  "published": "2026-12-06T23:36:41+00:00",
-  "deadline": null
- },
- {
-  "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
-  "title": "Create your own TLA+ tools",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-06T23:25:42+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
-  "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った - Qiita",
-  "summary": "こんにちは、アンフィールド（@bway5c）です! 普段はマックンさんの AI Trade Lab で研鑽を積んでいます。 この記事は「botter／AI投資 Advent Calendar 2026」の7日目の記事です。 個人で米国株のデイトレードの「勝てる戦略」を探す研究をしていて、その探索を AI に回させ続ける仕組みの紹介になります。 はじめに 売...",
-  "source": "はてブ テクノロジー",
-  "kind": "news",
-  "published": "2026-12-06T23:14:56+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
-  "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
-  "summary": "こんにちは。雑食系エンジニアの勝又です。 今回は、私が個人で色々と試しているリポジトリで取り組んでみた「スペック駆動開発」と「Leanによる形式検証」の組み合わせについて、全体の流れを簡単にご紹介させていただきます。 スペック駆動開発は、AIにコードを書かせる前にまず仕様を「スペック」として文書に書き、そのスペックを人間とAI双方のSSOT(Single Source of Truth)として実装や検証を進める開発方式です。 例えばAIにいきなり「パスワードのチェック機能を作って」と頼むと、細かい仕様はAIが勝手に決めてしまいます。先にスペックを書いて人間がレビューしておけば、「何が正し...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-06T23:00:06+00:00",
-  "deadline": null
  },
  {
   "url": "https://www.altium.com/education/students",
@@ -2306,177 +2479,6 @@
   "published": "2026-12-06T22:33:06.438001+00:00",
   "deadline": null,
   "checked": true
- },
- {
-  "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context",
-  "title": "Alibaba、Qwen4初のオープンウェイト版Qwen4-35B-A3Bを公開",
-  "summary": "テキスト・画像・動画を扱うネイティブマルチモーダルのMoEモデルで、アクティブパラメータは約3B、コンテキストは100万トークン、ライセンスはApache-2.0です。GGUFやMLXの形式も配布されており、llama.cppやvLLMで初日から動くと報じられています。",
-  "source": "調査: MarkTechPost",
-  "kind": "news",
-  "published": "2026-12-06T22:33:06.438001+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/FreeCAD/FreeCAD/releases",
-  "title": "オープンソースCAD「FreeCAD 26.3」リリース、新しいCalVer版番号の初版",
-  "summary": "日付ベースの新しい版番号（CalVer）を採用して最初のリリースで、OpenCASCADE 8に対応し、全ワークベンチで数百件のバグを修正しました。今後は安定版を年3回出す体制に移ります。",
-  "source": "調査: FreeCAD",
-  "kind": "news",
-  "published": "2026-12-06T22:33:06.438001+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
-  "title": "JetBrains TeamCityに重大な認証回避、悪用も観測",
-  "summary": "TeamCity On-Premisesに脆弱性CVE-2026-136858（CVSS 9.1）があり、認証なしでビルドエージェントになりすましてシークレットを盗めます。公開の翌日には悪用が観測されており、JetBrainsは2026.1.7、2026.2.3、2026.3への更新を強く勧めています。",
-  "source": "調査: Help Net Security",
-  "kind": "news",
-  "published": "2026-12-06T22:33:06.438001+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.wireshark.org/news/20261202.html",
-  "title": "Wireshark 5.0公開、パケットと送受信したプロセスを紐付け",
-  "summary": "キャプチャ時にプロセスIDと名前を記録できるようになり、どのローカルプログラムがどのパケットを送受信したかが分かります。ほかにZstandard圧縮での保存と新しいテーマエンジンが加わり、Qt 5のサポートは終わりました。",
-  "source": "調査: Wireshark",
-  "kind": "news",
-  "published": "2026-12-06T22:33:06.438001+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.reuters.com/business/wall-street-gears-up-235-trading-what-investors-need-know-2026-12-04",
-  "title": "Wall Street gears up for 23/5 trading",
-  "summary": "Article URL: https://www.reuters.com/business/wall-street-gears-up-235-trading-what-investors-need-know-2026-12-04/ Comments URL: https://news.ycombinator.com/item?id=50788399 Points: 2 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T22:15:04+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8",
-  "title": "なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ",
-  "summary": "はじめに こんにちは、Sapeetでプロジェクトマネージャーを担当している工藤です。 ここ1〜2年、業界を問わず多くのお客様から、似たご相談をいただくようになりました。 「生成AIは導入した。社内のデータも入れた。でも、思ったほど使われていない」 話を伺うと、AIの...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-06T22:10:58+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/sa_me/items/92302b56fd2a78df1b61",
-  "title": "スクリプトの自己修復に向けて、AIでスモークテストを復旧できるか検証してみた",
-  "summary": "Airtest × Claude Code で、止まったテストを AI で先に進めつつ、検証ブロッカーは見逃さない仕組みを試しました はじめに ゲーム開発では、ビルドのたびに「本格的なテストを始められる状態か」をスモークテストで自動確認することがあります。ホームからクエス...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-06T22:10:13+00:00",
-  "deadline": null
- },
- {
-  "url": "https://qiita.com/gyunyu_daisuki/items/3036fdaf49aef79278fc",
-  "title": "インシデント管理の自動化とAIによる初動対応の迅速化",
-  "summary": "Zabbix ✕ Pleasanter連携で情報を一元管理 みなさんこんにちは。Pleasanter使ってますか？ 昨年、Pleasanter×Zabbixでサーバー監視から棚卸まで一元管理する方法という記事を書きました。 Zabbixで検知した障害をAPIでPleasa...",
-  "source": "Qiita",
-  "kind": "news",
-  "published": "2026-12-06T22:04:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://joindrift.surge.sh/",
-  "title": "Drift – See how far you drift from your intentions",
-  "summary": "Article URL: https://joindrift.surge.sh/ Comments URL: https://news.ycombinator.com/item?id=50788280 Points: 1 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T22:01:28+00:00",
-  "deadline": null
- },
- {
-  "url": "https://zenn.dev/mametarox/articles/16e6e18c617752",
-  "title": "スマホで操作できる赤外線リモコンを作ってみた",
-  "summary": "この記事は GENDA Advent Calendar 2026 シリーズ4 Day 7 の記事です。 こんにちは、GENDA の豆太郎です。 友人がスマートリモコンを持っていて、便利だという話をよく聞いていました。 外出先から家の家電を操作できて、帰宅時には部屋が明るく暖かいし、夏場は涼しいし、「いいな！」とずっと気になっていました。 ただ、今は AI に気軽に相談できる時代です。せっかくなら何か工作してみたいとも思っていたので、買わずに自作してみました。 電子工作は小学校の授業ではんだ付けをしたくらいで、ほぼ初めてです。基本的には AI に聞きながら進めました。 なお、この記事で紹介...",
-  "source": "Zenn",
-  "kind": "news",
-  "published": "2026-12-06T22:00:06+00:00",
-  "deadline": null
- },
- {
-  "url": "https://news.ycombinator.com/item?id=50788266",
-  "title": "2023 Elson Ethics Lecture by John Tasioulas, Institute for Ethics in AI,Oxford",
-  "summary": "Should the challenges posed by AI be addressed through self-regulation by tech companies or enforceable legal standards? Comments URL: https://news.ycombinator.com/item?id=50788266 Points: 1 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:59:21+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/velocityzen/Plays",
-  "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
-  "summary": "Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on macOS, tone mapped elsewhere - Takes screenshots with correct colors - Casts to Chromecast, Google TV, Apple TV, DLNA, with HDR passthrough or SDR conversion - Plays many files or streams side by side, each in its own block with its own audio output - `plays` CLI with JSON output, plus Lua scripting - Hardware decoding: VideoToolbox, VA-API,",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:46:30+00:00",
-  "deadline": null
- },
- {
-  "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/thinkrail-cmux-herdr-organize-your-ai-development-f56409009f57",
-  "title": "Organize your AI sessions with cmux, herdr, or thinkrail",
-  "summary": "Article URL: https://medium.com/the-pipeline-ai-ml-and-cloud/thinkrail-cmux-herdr-organize-your-ai-development-f56409009f57 Comments URL: https://news.ycombinator.com/item?id=50788113 Points: 1 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:42:31+00:00",
-  "deadline": null
- },
- {
-  "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-  "title": "The Last Human Release of SQLite",
-  "summary": "Comments",
-  "source": "Lobsters",
-  "kind": "news",
-  "published": "2026-12-06T21:35:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/matu6968/open-mt7601u-fw",
-  "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-  "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 4 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:33:36+00:00",
-  "deadline": null
- },
- {
-  "url": "https://github.com/seunggabi/jetbrains-window-tabs",
-  "title": "Show HN: Project Tabs for JetBrains IDEs on Windows and Linux",
-  "summary": "Article URL: https://github.com/seunggabi/jetbrains-window-tabs Comments URL: https://news.ycombinator.com/item?id=50787919 Points: 2 # Comments: 1",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:24:37+00:00",
-  "deadline": null
- },
- {
-  "url": "https://www.nature.com/articles/d41586-026-03969-1?linkId=64576067",
-  "title": "NIH plans preprint mandate that could transform academic publishing",
-  "summary": "Article URL: https://www.nature.com/articles/d41586-026-03969-1?linkId=64576067 Comments URL: https://news.ycombinator.com/item?id=50787770 Points: 2 # Comments: 1",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:08:52+00:00",
-  "deadline": null
- },
- {
-  "url": "https://bastian.rieck.me/blog/2026/further",
-  "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
-  "summary": "Article URL: https://bastian.rieck.me/blog/2026/further/ Comments URL: https://news.ycombinator.com/item?id=50787732 Points: 1 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T21:04:23+00:00",
-  "deadline": null
- },
- {
-  "url": "https://apps.apple.com/us/app/chimera-iptv-media-player/id6811187145",
-  "title": "I made a native media player for selfhosters for Apple devices, Chimera",
-  "summary": "Article URL: https://apps.apple.com/us/app/chimera-iptv-media-player/id6811187145 Comments URL: https://news.ycombinator.com/item?id=50787689 Points: 1 # Comments: 0",
-  "source": "HN: student plan",
-  "kind": "news",
-  "published": "2026-12-06T20:59:51+00:00",
-  "deadline": null
  },
  {
   "url": "https://heroku.com/github-students",
